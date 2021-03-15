@@ -32,7 +32,10 @@ For each dependency can be installed/removed using Advanced Integration in `Asse
 
 ⚠️ Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
 
-> - Follow our integration guides:
->   - [Cross Promotion](Cross-promotion) 
->   - [Include Android](Include-Android)
->   - [Include iOS](Include-iOS)
+***
+> **What’s Next?**  
+> 
+> - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
+> - Follow our integration guides and configure our sdk:
+>   - [Configuring SDK](Configuring-SDK)
+> - [Verify your integration](Verify-Integration)
