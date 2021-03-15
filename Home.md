@@ -1,0 +1,19 @@
+This guide is for publishers who want to monetize an Unity app with [Clever Ads Solutions](https://cleveradssolutions.com/).
+
+Prerequisites:
+- Unity Editor version
+  - 2017.4, 2018.4, 2019, 2020.1
+- Android
+  - Minimum API Level: 4.4 (API level 19)
+  - Target API Level: 10.0 (API level 29) or higher
+  - Gradle 3.4.3 or higher
+- iOS
+  - XCode version 12.2 or higher
+  - Minimum iOS version
+  - Cocoapods 1.10 or higher
+
+Integrating the CAS SDK into an app is the first step toward displaying ads and earning revenue.  
+- [Integration SDK](Project-Setup)
+
+Once you've integrated the SDK, you can choose an ad format (such as banner or rewarded video) and follow the steps to implement it.
+- [Implementation SDK](Implementation) 
