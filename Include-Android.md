@@ -2,7 +2,7 @@
 > Make sure you have correctly [setup project settings](Project-Setup).
 
 - [Configure Gradle](#configure-gradle)
-- [Configure Unity External Dependency Manager](#configure-unity-external-dependency-manager)
+- [Configure EDM4U](#configure-edm4u)
 - [Update AndroidManifest permissions](#Update-androidmanifest-permissions)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
@@ -19,7 +19,7 @@ You can read more about MuliDex on the [Android Deleveloper page](https://develo
 You can read more about fix Gradle plugin with support Android 11 on the [Android Deleveloper page](https://android-developers.googleblog.com/2020/07/preparing-your-build-for-package-visibility-in-android-11.html).  
 5. Select `Custom Gradle Properties Template` to use Jetfier by EDM4U.
 
-## Configure Unity External Dependency Manager
+## Configure EDM4U
 1. Go to: `Assets > External Dependency Manager > Android > Settings`  
 2. Select `Patch mainTemplate.gradle` checkmark
 3. Select `Use Jetfier` checkmark
