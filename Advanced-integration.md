@@ -32,6 +32,8 @@ For each dependency can be installed/removed using Advanced Integration in `Asse
 
 ⚠️ Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
 
+> **(beta)** - Third party mediation SDK in closed beta and available upon invite only. If you would like to be considered for the beta, please contact to Support.
+
 ***
 > **What’s Next?**  
 > 
