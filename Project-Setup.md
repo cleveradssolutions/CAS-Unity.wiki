@@ -32,7 +32,8 @@ Modify `Packages/manifest.json`  to the following form:
 > **What’s Next?**  
 > 
 > - Follow our integration guides:
->   - [Native dependencies](Add-dependencies)
->   - [Cross Promotion](Cross-promotion) 
+>   - [Android solutions](Android-solutions)
+>   - [iOS solutions](iOS-solutions)
+>   - [Advanced integration](Advanced-integration)
 >   - [Include Android](Include-Android)
 >   - [Include iOS](Include-iOS)
