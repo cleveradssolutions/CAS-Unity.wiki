@@ -5,12 +5,12 @@ Cross promotion is an app marketing strategy in which app developers promote one
 
 Start your cross promotion campaign with CAS [here](https://cleveradssolutions.com).  
 
-Dependency of `CrossPromotion` can be disabled/enabled using Advanced Integration in `Assets > CleverAdsSolutions > Settings > Solutions` window.
+Dependency of `CrossPromotion` can be disabled/enabled using Solutions section in `Assets > CleverAdsSolutions > Settings` window.
 
 ***
 > **What’s Next?**  
 > 
 > - Follow our integration guides:
->   - [Native dependencies](Add-dependencies)
+>   - [Advanced integration](Advanced-integration)
 >   - [Include Android](Include-Android)
 >   - [Include iOS](Include-iOS)
