@@ -1,6 +1,8 @@
 [**Project Setup**](Project-Setup)  
-- [Native dependencies](Native-dependencies)
+- [Android solutions](Android-solutions)
+- [iOS solutions](iOS-solutions)
 - [Cross Promotion](Cross-promotion) 
+- [Advanced integration](Advanced-integration)
 - [Include Android](Include-Android)
 - [Include iOS](Include-iOS)
 
