@@ -6,7 +6,7 @@
 - [Mixed Audience solution](#mixed-audience-solution)
 ***
 
-Solution dependency can be installed/removed using Solutions section in `Assets > CleverAdsSolutions > Settings` window.
+Solution dependency can be installed/removed using `Solutions` section in `Assets > CleverAdsSolutions > Android Settings` window.
 
 ## Families Ads solution
 Google is focused on providing a great experience for families on Google Play and wants to help make sure that any ads served to children are appropriate and compliant with our policies. Review our ads and monetization policy in the Developer Policy Center.
