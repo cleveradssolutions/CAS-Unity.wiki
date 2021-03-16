@@ -55,37 +55,12 @@ The changing audience will change the availability of the mediation network depe
 
 # General Ads settings
 ## Banner Size
-Select the banner size to initialize.  
-
-| Size in dp (WxH) |      Description     |    Availability    |  CASSize constant |
-|:----------------:|:--------------------:|:------------------:|:----------------:|
-|      320x50      |    Standard Banner   | Phones and Tablets |      Banner      |
-|      728x90      |    IAB Leaderboard   |       Tablets      |    Leaderboard   |
-|      300x250     | IAB Medium Rectangle | Phones and Tablets | MediumRectangle |
-| Adaptive | Adaptive banner | Phones and Tablets | AdaptiveBanner |
-| 320x50 or 728x90 | Smart Banner | Phones and Tablets | SmartBanner |
-
-- `Adaptive banners` are the next generation of responsive ads, maximizing performance by optimizing ad size for each device.  
-To pick the best ad size, adaptive banners use fixed aspect ratios instead of fixed heights. This results in banner ads that occupy a more consistent portion of the screen across devices and provide opportunities for improved performance. [You can read more in this article.](https://developers.google.com/admob/android/banner/adaptive)  
-
-- `Smart Banners` selects one of the sizes depending on the device: on phones have a `Banner` size or on tablets a `Leaderboard` size.
-
-> We do not recommend resizing your banner frequently while playing as this will result in the loss of expensive ad impressions.  
-
-Change the banner size using the following method:
-```c#
-CAS.MobileAds.manager.bannerSize = bannerSize;
-```
+Select the [Banner Ad size](Banner-Ads#ad-size) to initialize.  
 
 ## Banner Refresh rate
-An ad unit’s automatic refresh rate (in seconds) determines how often a new ad request is generated for that ad unit.  
+An ad unit’s [automatic refresh rate](Banner-Ads##ad-refresh-rate) (in seconds) determines how often a new ad request is generated for that ad unit.  
 > Ad requests should not be made when the device screen is turned off.  
 We recomended using refresh rate 30 seconds. However, you can choose any value you want longer than 10 seconds.  
-
-Change the banner automatic refresh rate using the following method:
-```c#
-CAS.MobileAds.settings.bannerRefreshInterval = refreshInterval;
-```
 
 ## Interstitial impression interval
 You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail.
