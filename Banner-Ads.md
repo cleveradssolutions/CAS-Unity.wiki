@@ -108,6 +108,7 @@ Change the banner automatic refresh rate using the following method:
 ```c#
 CAS.MobileAds.settings.bannerRefreshInterval = refreshInterval;
 ```
+> ⭐ We recommend define the banner ad refresh rate once before mediation manager is initialized to be able to override the value remotely via the web interface.
 
 ***
 > **What’s Next?**  
