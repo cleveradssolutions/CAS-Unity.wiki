@@ -49,6 +49,7 @@ Also you can use the load for cancel current impression and load next ad.
 ```c#
 manager.LoadAd(AdType.Banner);
 ```
+> You can get a callback for the successful loading of the ads with using [OnLoadedAd](Initialize-SDK#subscribe-to-ad-loading-response) event.  
 
 ## Ad Availability
 You can ask for the ad availability directly by calling the following function:
