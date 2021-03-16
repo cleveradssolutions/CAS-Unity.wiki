@@ -24,7 +24,7 @@ manager.LoadAd(AdType.Rewarded);
 
 ## Ad Availability
 You can ask for the ad availability directly by calling the following function:
-```java
+```c#
 bool adLoaded = manager.IsReadyAd(AdType.Rewarded);
 ```
 
