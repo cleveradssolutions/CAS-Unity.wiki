@@ -3,7 +3,7 @@
 
 - [Initialize MediationManager](#initialize-mediationmanager)
 - [Always test with test ads](#always-test-with-test-ads)
-- [Subscribe listener to Ad Loading response](#subscribe-listener-to-ad-loading-response)
+- [Subscribe to Ad Loading response](#subscribe-to-ad-loading-response)
 ***
 
 # Initialize MediationManager
@@ -48,7 +48,7 @@ The easiest way to load test ads is to use `builder.WithTestAdMode(true)`
 
 ⚠️ Key Point: Make sure you replace these test ad mode to `false` before publishing your app.
 
-## Subscribe listener to Ad Loading response
+## Subscribe to Ad Loading response
 The CAS Unity Plugin fires several events to inform you of ad availability and states.
 ```c#
 void OnEnable () {
