@@ -18,7 +18,7 @@ This guide shows you how to integrate banner ads into a Unity app. In addition t
 3. Select [Manager ID](Configuring-SDK#manager-ids) from settings asset for each runtime platform.
 4. Select [Ad position](Banner-Ads#ad-size)
 5. Select [Ad size](Banner-Ads#ad-position)
-6. Invoke `gameObject.SetActive(true)` method to show banner ad.  
+6. Invoke `gameObject.SetActive(true)` method to show the banner ad.  
 
 ![image](https://user-images.githubusercontent.com/22005013/111324084-1fee3d00-8673-11eb-94a2-6cd2b6d001fd.png)
 
