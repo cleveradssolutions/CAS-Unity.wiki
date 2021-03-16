@@ -14,7 +14,7 @@ Interstitial ads are full-screen ads that cover the interface of their host app.
 
 This guide explains how to integrate interstitial ads into a Unity app.  
 
-> For easier ads integration using the Unity Editor, try the new Ad Placements Beta.
+> For easier ads integration using the Unity Editor, try the new [InterstitialAdObject](Interstitial-Ad-object).
 
 ## Load an Ad
 By default, the auto-load ads mode is used and a load method does not need to be called.  
