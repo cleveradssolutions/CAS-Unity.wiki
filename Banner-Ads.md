@@ -76,15 +76,15 @@ To further customize the behavior of your ad, you can hook into a number of even
 void OnEnable () {
     ...
     // Executed when the ad is displayed.
-    manager.OnBannerAdShown += CASBannerShown;
+    manager.OnBannerAdShown += () => Debug.Log("Banner Ad displayed");
     // Executed when the ad is failed to display.
     // The Banner may automatically appear when the Ad is ready again.
     // This will trigger the OnBannerAdShown callback again.
-    manager.OnBannerAdFailedToShow += CASBannerFailedToShow;
+    manager.OnBannerAdFailedToShow += (error) => Debug.Log(error);
     // Executed when the user clicks on an Ad.
-    manager.OnBannerAdClicked += CASBannerClicked;
+    manager.OnBannerAdClicked += () => Debug.Log("Banner Ad clicked");
     // Executed when the ad is hidden from screen.
-    manager.OnBannerAdHidden += CASBannerAdHidden;
+    manager.OnBannerAdHidden += () => Debug.Log("Banner Ad hidden from screen");
 }
 ```
 > ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
