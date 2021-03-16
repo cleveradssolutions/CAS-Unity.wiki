@@ -39,6 +39,8 @@ The event is invoked when the user clicks on the interstitial ad.
 - **On Ad Closed**  
 The event is invoked when the interstitial ad is closed.
 
+> ⭐ Using Ad objects automatically enable [Execute Events On Unity Thread](Configuring-SDK#execute-events-on-unity-thread) and invoke all callbacks in the Unity Thread to safe use of Unity API.
+
 ## Unity Events sample
 You can implement functions that correspond to ad callbacks. For example, if you want to handle when a banner ad fails to load:
 1. Create a function compatible with the ad callback in custom component.
