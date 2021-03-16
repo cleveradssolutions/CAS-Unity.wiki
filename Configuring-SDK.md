@@ -59,7 +59,6 @@ Select the [Banner Ad size](Banner-Ads#ad-size) to initialize.
 
 ## Banner Refresh rate
 An ad unit’s [automatic refresh rate](Banner-Ads##ad-refresh-rate) (in seconds) determines how often a new ad request is generated for that ad unit.  
-> Ad requests should not be made when the device screen is turned off.  
 We recomended using refresh rate 30 seconds. However, you can choose any value you want longer than 10 seconds.  
 
 ## Interstitial impression interval
