@@ -12,7 +12,7 @@ Rewarded ads are ads that users have the option of interacting with in exchange 
 
 This guide shows you how to integrate rewarded ads into a Unity app.  
 
-> For easier ads integration using the Unity Editor, try the new Ad Placements Beta.
+> For easier ads integration using the Unity Editor, try the new [RewardedAdObject](Rewarded-Ad-object).
 
 ## Load an Ad
 By default, the auto-load ads mode is used and a load method does not need to be called.  
