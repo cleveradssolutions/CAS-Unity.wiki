@@ -1,0 +1,88 @@
+> :zap: Before you start  
+> Make sure you have correctly [Initialize SDK](Initialize-SDK). 
+
+- [Load an Ad](#load-an-ad)
+- [Ad Availability](#ad-availability)
+- [Show the Ad](#display-the-ad)
+- [Ad events](#ad-events)
+- [Ad refresh rate](#ad-refresh-rate)
+- [Interstitial impression interval](#interstitial-impression-interval)
+- [Some best practices](#some-best-practices)
+
+***
+
+Interstitial ads are full-screen ads that cover the interface of their host app. They're typically displayed at natural transition points in the flow of an app, such as during the pause between levels in a game. When an app shows an interstitial ad, the user has the choice to either tap on the ad and continue to its destination or close it and return to the app.  
+
+This guide explains how to integrate interstitial ads into a Unity app.  
+
+> For easier ads integration using the Unity Editor, try the new Ad Placements Beta.
+
+## Load an Ad
+By default, the auto-load ads mode is used and a load method does not need to be called.  
+If you use `LoadingManagerMode.Manual` then please call load before each show ad.  
+```c#
+manager.LoadAd(AdType.Interstitial);
+```
+> You can get a callback for the successful loading of the ads with using [OnLoadedAd](Initialize-SDK#subscribe-to-ad-loading-response) event.  
+
+## Ad Availability
+You can ask for the ad availability directly by calling the following function:
+```java
+bool adLoaded = manager.IsReadyAd(AdType.Interstitial);
+```
+
+## Show the Ad
+To display the ad, call the following method with `AdType.Interstitial`:
+```c#
+manager.ShowAd(AdType.Interstitial);
+```
+
+## Ad events
+To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
+
+```c#
+void OnEnable () {
+    ...
+    // Executed when the ad is displayed.
+    manager.OnInterstitialAdShown += () => Debug.Log("Interstitial shown");
+    // Executed when the ad is failed to display.
+    manager.OnInterstitialAdFailedToShow += (error) => Debug.LogError(error);
+    // Executed when the user clicks on an Ad.
+    manager.OnInterstitialAdClicked += () => Debug.Log("Interstitial clicked");
+    // Executed when the ad is closed.
+    manager.OnInterstitialAdClosed += () => Debug.Log("Interstitial closed");
+}
+```
+> ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
+
+## Interstitial impression interval
+You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail.
+> During interval after ad closed display attempts will fire event `OnInterstitialAdFailedToShow`.  
+
+Change the interstitial ad impression interval using the following method:
+```c#
+CAS.MobileAds.settings.interstitialInterval = interval;
+```
+> ⭐ We recommend define the interstitial ad impression interval once before mediation manager is initialized to be able to override the value remotely via the web interface.
+
+That the interval starts only after the Interstitial Ad **closes** `OnInterstitialAdClosed`.  
+If you need to wait for a period of time after the start of the game or after showing a Rewarded Ad until next Interstitial Ad impression then please call the following method:
+```c#
+CAS.MobileAds.settings.RestartInterstitialInterval();
+```
+
+## Some best practices
+- **Consider whether interstitial ads are the right type of ad for your app.**  
+Interstitial ads work best in apps with natural transition points. The conclusion of a task within an app, such as sharing an image or completing a game level, creates such a point. Because the user is expecting a break in the action, it's easy to present an interstitial ad without disrupting their experience. Make sure you consider at which points in your app's workflow you'll display interstitial ads and how the user is likely to respond.  
+- **Remember to pause the action when displaying an interstitial ad.**  
+There are a number of different types of interstitial ads: text, image, video, and more. It's important to make sure that when your app displays an interstitial ad, it also suspends its use of some resources to allow the ad to take advantage of them. For example, when you make the call to display an interstitial ad, be sure to pause any audio output being produced by your app. You can resume playing sounds in the `OnInterstitialAdClosed` event handler, which will be invoked when the user has finished interacting with the ad. In addition, consider temporarily halting any intense computation tasks (such as a game loop) while the ad is being displayed. This will make sure the user doesn't experience slow or unresponsive graphics or stuttered video.
+- **Don't flood the user with ads.**  
+While increasing the frequency of interstitial ads in your app might seem like a great way to increase revenue, it can also degrade the user experience and lower clickthrough rates. Make sure that users aren't so frequently interrupted that they're no longer able to enjoy the use of your app.
+
+
+***
+> **What’s Next?**  
+> 
+> - Try another ad format:
+>   - [Interstitial Ads](Interstitial-Ads)
+>   - [Rewarded Ads](Rewarded-Ads)
