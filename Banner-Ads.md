@@ -19,7 +19,7 @@ Banner ads are rectangular image or text ads that occupy a spot on screen. They 
 
 This guide shows you how to integrate banner ads from CAS into a Unity app. In addition to code snippets and instructions, it also includes information about sizing banners properly.  
 
-> For easier ads integration using the Unity Editor, try the new Ad Placements Beta.
+> For easier ads integration using the Unity Editor, try the new [BannerAdObject](Banner-Ad-object).
 
 ## Ad size
 | Size in dp (WxH) |      Description     |    Availability    |  CASSize constant |
