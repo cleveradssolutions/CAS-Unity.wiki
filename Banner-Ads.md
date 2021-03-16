@@ -44,7 +44,7 @@ Typically, Smart Banners on phones have a `Banner` size. Or on tablets a `Leader
 
 ## Load an Ad
 By default, the auto-load ads mode is used and a load method does not need to be called.  
-If you use `LoadingManagerMode.Manual` then please call load after initialize manager and change banner size.  
+If you use `LoadingManagerMode.Manual` then please call load after initialize manager and **change banner size**.  
 Also you can use the load for cancel current impression and load next ad.
 ```c#
 manager.LoadAd(AdType.Banner);
@@ -71,7 +71,32 @@ manager.HideBanner();
 ## Ad events
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
-**In progress**
+```c#
+void OnEnable () {
+    ...
+    // Executed when the ad is displayed.
+    manager.OnBannerAdShown += CASBannerShown;
+    // Executed when the ad is failed to display.
+    // The Banner may automatically appear when the Ad is ready again.
+    // This will trigger the OnBannerAdShown callback again.
+    manager.OnBannerAdFailedToShow += CASBannerFailedToShow;
+    // Executed when the user clicks on an Ad.
+    manager.OnBannerAdClicked += CASBannerClicked;
+    // Executed when the ad is hidden from screen.
+    manager.OnBannerAdHidden += CASBannerAdHidden;
+}
+```
+> ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
+
+## Ad position
+The position where the banner ad should be placed. The `CAS.AdPosition` enum lists the valid ad position values.  
+By default, the banner ad is centered at the bottom.  
+Changing the position of a banner ad **does not destroy** the current banner and load a new one.  
+
+Change the banner position on screen using the following method:
+```c#
+manager.bannerPosition = AdPosition.TopCenter;
+```
 
 ## Ad Refresh rate
 An ad unit’s automatic refresh rate (in seconds) determines how often a new ad request is generated for that ad unit.  
@@ -89,4 +114,3 @@ CAS.MobileAds.settings.bannerRefreshInterval = refreshInterval;
 > - Try another ad format:
 >   - [Interstitial Ads](Interstitial-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
->   - [App Open Ads](App-Open-Ads)
