@@ -5,7 +5,6 @@
 - [Ad Availability](#ad-availability)
 - [Show the Ad](#display-the-ad)
 - [Ad events](#ad-events)
-- [Ad refresh rate](#ad-refresh-rate)
 - [Interstitial impression interval](#interstitial-impression-interval)
 - [Some best practices](#some-best-practices)
 
