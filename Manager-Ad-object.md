@@ -5,7 +5,7 @@ To display ads, you must initialize the mediation manager with a unique Manager 
 This needs to be done only once for each manager, ideally on first scene.  
 
 1. Add an GameObject to your scene using `GameObject > Create Empty` in the Unity Editor.
-2. Add Component to new GameObject: `CleverAdsSolutions/Initialize Manager Ad Object` in the inspector.
+2. Add Component `CleverAdsSolutions/Initialize Manager Ad Object` in the inspector to new GameObject.
 3. Select [Manager ID](Configuring-SDK#manager-ids) from settings asset for each runtime platform.  
 4. Invoke a `Initialize()` method to begin initialization.
 
