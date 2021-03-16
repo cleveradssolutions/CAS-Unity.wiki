@@ -14,7 +14,6 @@
   - [Banner](Banner-Ads)
   - [Interstitial](Interstitial-Ads)
   - [Rewarded](Rewarded-Ads)
-- [Ad Content Callback](Ad-Content-Callback)
 - [Configuring Last Page Ad](Configuring-Last-Page-Ad)
 - [Verify Integration](Verify-Integration)
 - [Mediation Extras](Mediation-Extras)
