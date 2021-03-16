@@ -150,6 +150,7 @@ CAS.MobileAds.settings.SetTestDeviceIds(testDeviceIds);
 Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread.
 You can use EventExecutor to schedule each calls on the next `Update()` loop:
 ```c#
+CAS.EventExecutor.Initialize();
 CAS.EventExecutor.Add(callback);
 ```
 OR enable `isExecuteEventsOnUnityThread` property to automatically schedule all calls on the next `Update()` loop.
