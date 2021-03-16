@@ -31,7 +31,7 @@ Also you can change some settings at runtime using `CAS.MobileAds.settings` sing
 The quickest way to testing is to enable Test Ad Mode. These ad are not associated with your account, so there's no risk of your account generating invalid traffic when using these ad units.
 
 ## Manager Ids
-An `manager ID` is a unique ID number assigned to each of your ad placements when they're created in CAS.  
+A `manager ID` is a unique ID number assigned to each of your ad placements when they're created in CAS.  
 The manager ID is added to your app's code and used to identify ad requests.  
 If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com).  
 In a real app, it is important that you use your actual CAS manager ID.  
