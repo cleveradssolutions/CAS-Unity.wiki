@@ -6,7 +6,7 @@
 - [Include Android](Include-Android)
 - [Include iOS](Include-iOS)
 
-[**Implementation**](Implementation)  
+**Implementation**
 - [Configuring SDK](Configuring-SDK)
 - [Privacy Laws](Privacy-Laws)
 - [Initialize SDK](Initialize-SDK)
