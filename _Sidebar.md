@@ -7,7 +7,7 @@
 - [Include iOS](Include-iOS)
 
 **Unity Editor implementation**
-- [Ads settings](Ads-settings-asset)
+- [Configuring SDK](Configuring-SDK)
 - Ad objects
   - [Manager](Manager-Ad-object)
   - [Banner](Banner-Ad-object)
