@@ -17,7 +17,7 @@ This guide explains how to integrate interstitial ads into a Unity app.
 1. Add an GameObject to your scene using `GameObject > Create Empty` in the Unity Editor.
 2. Add Component `CleverAdsSolutions/Interstitial Ad Object` in the inspector to new GameObject.
 3. Select [Manager ID](Configuring-SDK#manager-ids) from settings asset for each runtime platform.
-6. Invoke `Present()` method to show the interstitial ad.  
+4. Invoke `Present()` method to show the interstitial ad.  
 
 ![image](https://user-images.githubusercontent.com/22005013/111333835-b45c9d80-867b-11eb-8c80-eca9dace2f7e.png)
 
