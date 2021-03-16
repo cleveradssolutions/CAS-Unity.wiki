@@ -151,8 +151,8 @@ CAS.MobileAds.settings.isMutedAdSounds = mute;
 ***
 > **What’s Next?**  
 >
-> - [Initialize SDK](Initialize-SDK)
+> - Initialize SDK via [Script](Initialize-SDK) or [Unity Editor](Manager-Ad-object).
 > - Follow our integration guides and implement our Ad Units:
->   - [Banner Ads](Banner-Ads)
->   - [Interstitial Ads](Interstitial-Ads)
->   - [Rewarded Ads](Rewarded-Ads)
+>   - Banner Ads via [Script](Banner-Ads) or [Unity Editor](Banner-Ad-object).
+>   - Interstitial Ads via [Script](Interstitial-Ads) or [Unity Editor](Interstitial-Ad-object).
+>   - Rewarded Ads via [Script](Rwarded-Ads) or [Unity Editor](Rewarded-Ad-object).
