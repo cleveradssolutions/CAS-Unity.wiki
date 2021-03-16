@@ -84,5 +84,5 @@ While increasing the frequency of interstitial ads in your app might seem like a
 > **What’s Next?**  
 > 
 > - Try another ad format:
->   - [Interstitial Ads](Interstitial-Ads)
+>   - [Banner Ads](Banner-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
