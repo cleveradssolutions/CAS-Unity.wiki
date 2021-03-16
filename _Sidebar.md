@@ -6,11 +6,19 @@
 - [Include Android](Include-Android)
 - [Include iOS](Include-iOS)
 
-**Implementation**
+**Unity Editor implementation**
+- [Ads settings](Ads-settings-asset)
+- Ad objects
+  - [Manager](Manager-Ad-object)
+  - [Banner](Banner-Ad-object)
+  - [Interstitial](Interstitial-Ad-object)
+  - [Rewarded](Rewarded-Ad-object)
+
+**C# implementation**
 - [Configuring SDK](Configuring-SDK)
 - [Privacy Laws](Privacy-Laws)
 - [Initialize SDK](Initialize-SDK)
-- Ad Units
+- Ad formats
   - [Banner](Banner-Ads)
   - [Interstitial](Interstitial-Ads)
   - [Rewarded](Rewarded-Ads)
