@@ -4,6 +4,7 @@
 - [Ad size](#ad-size)
   - [Adaptive Banners](#adaptive-banners)
   - [Smart Banners](#smart-banners)
+  - [Current size in pixels](#current-size-in-pixels)
 - [Load an Ad](#load-an-ad)
 - [Ad Availability](#ad-availability)
 - [Display the Ad](#display-the-ad)
@@ -41,6 +42,13 @@ To pick the best ad size, adaptive banners use fixed aspect ratios instead of fi
 
 #### Smart Banners 
 Typically, Smart Banners on phones have a `Banner` size. Or on tablets a `Leaderboard` size.
+
+#### Current size in pixels
+You can calculate the actual size of an ad banner in pixels on the screen.
+```c#
+float adHeight = manager.GetBannerHeightInPixels();
+float adWidth = manager.GetBannerWidthInPixels();
+```
 
 ## Load an Ad
 By default, the auto-load ads mode is used and a load method does not need to be called.  
