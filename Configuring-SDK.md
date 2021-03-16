@@ -62,27 +62,10 @@ An ad unit’s [automatic refresh rate](Banner-Ads##ad-refresh-rate) (in seconds
 We recomended using refresh rate 30 seconds. However, you can choose any value you want longer than 10 seconds.  
 
 ## Interstitial impression interval
-You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail.
-> During interval after ad closed display attempts will fire event [OnInterstitialAdFailedToShow](Ad-Content-Callback#interstitial-ad-state-events).  
-
-Change the interstitial ad impression interval using the following method:
-```c#
-CAS.MobileAds.settings.interstitialInterval = interval;
-```
-That the interval starts only after the Interstitial Ad **closes** [OnInterstitialAdClosed](Ad-Content-Callback#interstitial-ad-state-events).  
-If you need to wait for a period of time after the start of the game or after showing a Rewarded Ad until next Interstitial Ad impression then please call the following method:
-```c#
-CAS.MobileAds.settings.RestartInterstitialInterval();
-```
+You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail. More about [Interstitial impression interval](Interstitial-Ads#interstitial-impression-interval).
 
 ## Allow Interstitial Ad when the cost of the Rewarded Ad is lower
-The option will compare ad cost and serve regular interstitial ads when rewarded video ads are expected to generate less revenue.  
-Interstitial Ads does not require to watch the video to the end, but the [OnRewardedAdCompleted](Ad-Content-Callback#rewarded-ad-state-events) callback will be triggered in any case.  
-
-Change the flag at any time using the following method:
-```c#
-CAS.MobileAds.settings.allowInterstitialAdsWhenVideoCostAreLower = allow;
-```
+The option will compare ad cost and serve regular interstitial ads when rewarded video ads are expected to generate less revenue or not ready. More about [Redirect to Interstitial Ad](Rewarded-Ads#allow-interstitial-ads).
 
 ## Loading mode
 Select the Waterfall loading mode.  
