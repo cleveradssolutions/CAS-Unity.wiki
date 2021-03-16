@@ -1,7 +1,7 @@
 > :zap: Before you start  
 > Make sure you have correctly [configure SDK](Configuring-SDK).
 
-To display ads, you must initialize the mediation manager with a unique `managerID`.   
+To display ads, you must initialize the mediation manager with a unique [Manager ID](Configuring-SDK#manager-ids).   
 This needs to be done only once for each manager, ideally on first scene.  
 
 1. Add an GameObject to your scene using `GameObject > Create Empty` in the Unity Editor.
