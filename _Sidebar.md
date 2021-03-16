@@ -14,7 +14,7 @@
   - [Interstitial](Interstitial-Ad-object)
   - [Rewarded](Rewarded-Ad-object)
 
-**C# implementation**
+**Script implementation**
 - [Configuring SDK](Configuring-SDK)
 - [Privacy Laws](Privacy-Laws)
 - [Initialize SDK](Initialize-SDK)
