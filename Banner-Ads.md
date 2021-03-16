@@ -6,7 +6,7 @@
   - [Smart Banners](#smart-banners)
 - [Load an Ad](#load-an-ad)
 - [Ad Availability](#ad-availability)
-- [Display the Ad)(#display the ad)
+- [Display the Ad)(#display-the-ad)
 - [Hide the Ad](#hide-the-ad)
 - [Ad events](#ad-events)
 - [Ad position](#ad-position)
