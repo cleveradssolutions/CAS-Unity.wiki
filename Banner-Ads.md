@@ -118,6 +118,9 @@ CAS.MobileAds.settings.bannerRefreshInterval = refreshInterval;
 ```
 > ⭐ We recommend define the banner ad refresh rate once before mediation manager is initialized to be able to override the value remotely via the web interface.
 
+## Samples
+- [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleController.cs) — a minimal implementation of all ad formats
+
 ***
 > **What’s Next?**  
 > 
