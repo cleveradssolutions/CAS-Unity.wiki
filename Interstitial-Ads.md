@@ -78,6 +78,8 @@ There are a number of different types of interstitial ads: text, image, video, a
 - **Don't flood the user with ads.**  
 While increasing the frequency of interstitial ads in your app might seem like a great way to increase revenue, it can also degrade the user experience and lower clickthrough rates. Make sure that users aren't so frequently interrupted that they're no longer able to enjoy the use of your app.
 
+## Samples
+- [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleController.cs) — a minimal implementation of all ad formats
 
 ***
 > **What’s Next?**  
