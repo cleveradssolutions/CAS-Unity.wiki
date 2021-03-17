@@ -69,6 +69,9 @@ Change the flag at any time using the following method:
 CAS.MobileAds.settings.allowInterstitialAdsWhenVideoCostAreLower = allow;
 ```
 
+## Samples
+- [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleController.cs) — a minimal implementation of all ad formats
+
 ***
 > **What’s Next?**  
 > 
