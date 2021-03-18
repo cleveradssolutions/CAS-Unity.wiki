@@ -21,6 +21,8 @@ Modify `Packages/manifest.json`  to the following form:
 }
 ```
 
+> ⭐ To receive release updates, subscribe to [this repo](https://github.com/cleveradssolutions/CAS-Unity/subscription).
+
 ⭐ Some other SDKs, such as the Firebase SDK, may contain [EDM4U](https://github.com/googlesamples/unity-jar-resolver) in their `.unitypackage`. Check if `Assets/ExternalDependencyManager` or `Assets/PlayServicesResolver` folders exist. If these folders exist, remove them before installing any CAS SDK through Unity Package Manager.
 
 ### Option 2 Manual import package
