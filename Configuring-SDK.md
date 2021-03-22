@@ -151,6 +151,7 @@ CAS.MobileAds.settings.isMutedAdSounds = mute;
 ***
 > **What’s Next?**  
 >
+> - Please see the [Privacy section](Privacy-laws) for ensuring your application is compliant with privacy regulations.
 > - Initialize SDK via [Script](Initialize-SDK) or [Unity Editor](Manager-Ad-object).
 > - Follow our integration guides and implement our Ad Units:
 >   - Banner Ads via [Script](Banner-Ads) or [Unity Editor](Banner-Ad-object).
