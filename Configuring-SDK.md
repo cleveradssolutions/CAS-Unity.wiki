@@ -20,7 +20,7 @@
 - [Targeting Options](#targeting-options)
 - [Test Device IDs](#test-device-ids)
 - [Execute events on Unity Thread](#execute-events-on-unity-thread)
-- [Muted Ad sounds](#muted-ad-sounds)
+- [Muted Ad sounds](#muted-ads-sounds)
 ***
 
 In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to create and modify default settings for each native platform.  
