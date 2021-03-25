@@ -16,12 +16,12 @@ Modify `Packages/manifest.json`  to the following form:
   }
 ],
 "dependencies": {
-"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.0.1"
+"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.1.2"
 }
 }
 ```
 
-> ⭐ To receive release updates, subscribe to [this repo](https://github.com/cleveradssolutions/CAS-Unity/subscription).
+> ⭐ To receive release updates [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Unity?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Unity/subscription)
 
 ⭐ Some other SDKs, such as the Firebase SDK, may contain [EDM4U](https://github.com/googlesamples/unity-jar-resolver) in their `.unitypackage`. Check if `Assets/ExternalDependencyManager` or `Assets/PlayServicesResolver` folders exist. If these folders exist, remove them before installing any CAS SDK through Unity Package Manager.
 
