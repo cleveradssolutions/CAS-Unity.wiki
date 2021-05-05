@@ -28,6 +28,7 @@ If your app's target audience includes children and serves ads using an ad SDK, 
 | SuperAwesome | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.superawesome.com/privacy-hub/privacy-policy/) |    [superawesome.com](https://www.superawesome.com)    |
 
 ## Not Children solution
+**Optimal solutions**  
 The solution contains media networks aimed at users aged 13+ without compatibility with COPPA.
 |      Network     |       Banner       |    Interstitial    |      Rewarded      | Privacy Policy |       Home       |
 |:----------------:|:------------------:|:------------------:|:------------------:|----------------|:----------------:|
