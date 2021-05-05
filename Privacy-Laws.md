@@ -69,7 +69,7 @@ CAS.MobileAds.settings.taggedAudience = Audience.Mixed;
 ## User Consent module
 Every application, except for children, must make certain disclosures to users in the European Economic Area (EEA) along with the UK and obtain their consent to use cookies or other local storage, where legally required, and to use personal data (such as AdID) to serve ads. This policy reflects the requirements of the EU ePrivacy Directive and the General Data Protection Regulation (GDPR).  
 
-The [CAS Unity Consent](https://github.com/cleveradssolutions/CAS-Unity-Consent) provides tools for publishers to request consent for personalized ads as well as to handle [Apple's App Tracking Transparency (ATT)](https://developer.apple.com/documentation/apptrackingtransparency) requirements. Publishers can use the UMP SDK to handle either or both of these requests by showing a single a form, as all of the configuration happens in the unity inspector.
+The [CAS Unity Consent](https://github.com/cleveradssolutions/CAS-Unity-Consent) provides tools for publishers to request consent for personalized ads as well as to handle [Apple's App Tracking Transparency (ATT)](https://developer.apple.com/documentation/apptrackingtransparency) requirements. Publishers can use the SDK to handle either or both of these requests by showing a single a form, as all of the configuration happens in the unity inspector.
 
 ***
 > **What’s Next?**  
