@@ -3,7 +3,7 @@
 
 Solution dependency can be installed/removed using `Solutions` section in `Assets > CleverAdsSolutions > iOS Settings` window.
 
-## Recommended solution
+## Recommended solution (Optimal)
 The solution contains all the recommended mediation networks that will be used for the mixed audience of the application.  
 > ⭐ You can change the target audience for a specific user at runtime and this will limit the behavior of the media networks.
 
