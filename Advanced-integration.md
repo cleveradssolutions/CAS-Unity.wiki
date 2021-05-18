@@ -20,16 +20,15 @@ For each dependency can be installed/removed using Advanced Integration in `Asse
 |     AppLovin     | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.applovin.com/privacy/) |   [applovin.com](https://www.applovin.com)   |
 |     Start.io(StartApp)    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.start.io/policy/privacy-policy/) |   [star.io](https://www.start.io)   |
 |      InMobi     | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.inmobi.com/privacy-policy/) |    [inmobi.com](https://www.inmobi.com)    |
-| Audience Network | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://developers.facebook.com/docs/audience-network/policy/) |   [facebook.com](https://www.facebook.com/business/marketing/audience-network)   |
+| FB Audience Network | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://developers.facebook.com/docs/audience-network/policy/) |   [facebook.com](https://www.facebook.com/business/marketing/audience-network)   |
 |    Yandex Ads    | :white_check_mark: | :white_check_mark: | :heavy_minus_sign: | :white_check_mark: | [Privacy Policy](https://yandex.com/legal/mobileads_sdk_agreement/) |    [yandex.com](https://yandex.com/dev/mobile-ads/)    |
 |       MoPub      | :white_check_mark: | :white_check_mark: | :white_check_mark: | :heavy_minus_sign: | [Privacy Policy](https://www.mopub.com/en/legal/privacy) |     [mopub.com](https://www.mopub.com/)    |
 |       MyTarget      | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://legal.my.com/us/mytarget/privacy/) |     [target.my.com](https://target.my.com/)    |
 |       Chartboost      | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://answers.chartboost.com/en-us/articles/200780269) |     [chartboost.com](https://www.chartboost.com)    |
+|       Fyber FairBid      | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.fyber.com/privacy-policy/) |     [fyber.com](https://www.fyber.com/)    |
+|       Mintegral      | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.mintegral.com/en/privacy/) |     [mintegral.com](https://www.mintegral.com/)    |
 |       Tapjoy(beta)      | :heavy_minus_sign: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.tapjoy.com/legal/players/privacy-policy/) |     [tapjoy.com](https://www.tapjoy.com)    |
-|       Fyber(beta)      | :heavy_minus_sign: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.fyber.com/privacy-policy/) |     [fyber.com](https://www.fyber.com/)    |
-|       Amazon Ads(obsolete)      | :white_check_mark: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | [Privacy Policy](https://advertising.amazon.com/legal/privacy-notice) |     [advertising.amazon.com](https://advertising.amazon.com)    |
-|       Verizon(obsolete)      | :white_check_mark: | :white_check_mark: | :white_check_mark: | :heavy_minus_sign: | [Privacy Policy](https://www.verizonmedia.com/policies/us/en/verizonmedia/privacy/) |     [verizonmedia.com](https://www.verizonmedia.com/advertising/solutions#/mobile)    |
-|       MobFox(obsolete)      | :white_check_mark: | :heavy_minus_sign: | :heavy_minus_sign: | :white_check_mark: | [Privacy Policy](https://www.mobfox.com/privacy-policy/) |     [mobfox.com](https://www.mobfox.com)    |
+
 
 ⚠️ Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
 
