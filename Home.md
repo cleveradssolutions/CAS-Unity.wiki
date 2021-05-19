@@ -8,8 +8,8 @@ Prerequisites:
   - Target API Level: 10.0 (API level 29) or higher
   - Gradle 3.4.3 or higher
 - iOS
-  - XCode version 12.2 or higher
-  - Minimum iOS version
+  - XCode version 12.5 or higher
+  - iOS version 10 or higher
   - Cocoapods 1.10 or higher
 
 Integrating the CAS SDK into an app is the first step toward displaying ads and earning revenue.  
