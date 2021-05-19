@@ -7,6 +7,8 @@ Start your cross promotion campaign with CAS [here](https://cleveradssolutions.c
 
 CrossPromotion dependency can be installed/removed using `Solutions` section in `Assets > CleverAdsSolutions > Settings` window for each native platform.
 
+![image](https://user-images.githubusercontent.com/22005013/118802420-c68ccf00-b8aa-11eb-9419-a6d4a9c6d79a.png)
+
 ***
 > **What’s Next?**  
 > 
