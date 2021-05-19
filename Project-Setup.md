@@ -5,20 +5,9 @@ If you are using Unity 2018.4 or newer then you can add CAS SDK to your Unity pr
 1. Add the **Game Package Registry by Google**  and CAS dependency to your Unity project.  
 Modify `Packages/manifest.json`  to the following form:
 ```json
-{
-"scopedRegistries": [
-  {
-    "name": "Game Package Registry by Google",
-    "url": "https://unityregistry-pa.googleapis.com",
-    "scopes": [
-      "com.google"
-    ]
-  }
-],
-"dependencies": {
-"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.2.2"
-}
-}
+{ "dependencies": {
+"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.2.2",
+} }
 ```
 
 > ⭐ To receive release updates [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Unity?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Unity/subscription)
