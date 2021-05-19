@@ -19,6 +19,8 @@ You can read more about MuliDex on the [Android Deleveloper page](https://develo
 You can read more about fix Gradle plugin with support Android 11 on the [Android Deleveloper page](https://android-developers.googleblog.com/2020/07/preparing-your-build-for-package-visibility-in-android-11.html).  
 5. Select `Custom Gradle Properties Template` to use Jetfier by EDM4U.
 
+![image](https://user-images.githubusercontent.com/22005013/118801877-2afb5e80-b8aa-11eb-8cbf-1a59499c5d5d.png)
+
 ## Configure EDM4U
 1. Go to: `Assets > External Dependency Manager > Android > Settings`  
 2. Select `Patch mainTemplate.gradle` checkmark
