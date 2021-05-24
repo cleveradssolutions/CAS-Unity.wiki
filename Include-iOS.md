@@ -42,7 +42,6 @@ You can also use the settings provided by the Unity `Player Settings > Other Set
 
 ***
 > **What’s Next?**  
+>
+> - Add [iOS solutions](iOS-solutions) to project dependencies.
 > - Make sure you are [Include Android](Include-Android) platform as well.
-> - Follow our integration guides and configure our sdk:
->   - [Configuring SDK](Configuring-SDK)
-> - [Verify your integration](Verify-Integration)
