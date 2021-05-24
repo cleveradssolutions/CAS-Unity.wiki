@@ -1,0 +1,35 @@
+This guide explains how to enable test ads in your ads integration. It's important to enable test ads during development so that you can click on them without charging CAS advertisers. If you click on too many ads without being in test mode, you risk your account being flagged for invalid activity.  
+
+## There are two ways to get test ads:
+- [Enable test ad mode](#enable-test-ad-mode).
+- Disable test ad mode and [enable test devices](#enable-test-devices).
+
+## Enable test ad mode
+The quickest way to enable testing is to use test ad mode. The test ad mode are not associated with your CAS account, so there's no risk of your account generating invalid traffic when using these test ad mode.
+
+> ⚠️ Key Point: Make sure you disable test ad mode and test manager ID with your own ad manager ID before publishing your app!
+
+1. In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to create and modify default settings for each native platform.
+2. Enable Test Ad mode.
+3. Use any no empty Manager ID. For example `demo` or your CAS Manager ID.
+
+![image](https://user-images.githubusercontent.com/22005013/119313804-a418fe00-bc7c-11eb-99f5-295b8902e821.png)  
+
+## Enable test devices
+If you want to do more rigorous testing with production-looking ads, you can now configure your device as a test device and use your own manager id. Test devices can either be added programmatically.
+
+Follow the steps below to add your device as a test device.
+1. Run an app configured with the CAS SDK.
+2. Check the console or logcat output for a message that looks like this:
+```
+To get test ads on this device, set "33BE2250B43518CCDA7DE426D04EE231"
+```
+3. Copy your alphanumeric test device ID to your clipboard.
+4. Add the test device ID to the list and `SetTestDeviceIds` before initialize manager.
+```csharp
+void Start(){
+  var deviceIds = new List<string>();
+  deviceIds.Add("2077ef9a63d2b398840261c8221a0c9b");
+  CAS.MobileAds.settings.SetTestDeviceIds(deviceIds);
+}
+```
