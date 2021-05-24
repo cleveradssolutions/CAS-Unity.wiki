@@ -15,7 +15,8 @@ In the Unity editor, select: `Assets > External Dependency Manager > iOS Resolve
 
 ## Mute Other Audio Sources
 Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option.  
-Please turn off the option in menu `Edit > Project Settings > Player > iOS > Other Settings > Mute Other Audio Source`.  
+Please turn off the option in menu:  
+`Edit > Project Settings > Player > iOS > Other Settings > Mute Other Audio Source`.  
 We will continue to look for ways to solve the conflict.
 
 ## Track Location Enabled
