@@ -8,6 +8,10 @@
 - [Cross Promotion](Cross-promotion) 
 - [Advanced integration](Advanced-integration)
 
+**Test Your Integration**
+- [Enabling test ads](Enabling-test-ads)
+- [Verify Integration](Verify-Integration)
+
 **Unity Editor implementation**
 - [Initialize Manager](Manager-Ad-object)
 - Ad objects
@@ -23,5 +27,4 @@
   - [Interstitial](Interstitial-Ads)
   - [Rewarded](Rewarded-Ads)
 - [Configuring Last Page Ad](Configuring-Last-Page-Ad)
-- [Verify Integration](Verify-Integration)
 - [Mediation Extras](Mediation-Extras)
