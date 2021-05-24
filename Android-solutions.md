@@ -68,9 +68,8 @@ The solution contains all the recommended mediation networks that will be used f
 ***
 > **What’s Next?**  
 > 
+> - Follow [Advanced integration](Advanced-integration) to add more ad partners to your project dependencies.
 > - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
-> - Some partners are not included and you can combine general solution with partners dependencies from [Advanced integration](Advanced-integration).
-> - [Include Android](Include-Android) platform to build project settings.
-> - Follow our integration guides and configure our sdk:
->   - [Configuring SDK](Configuring-SDK)
 > - [Verify your integration](Verify-Integration)
+> - Please see the [Privacy section](Privacy-laws) for ensuring your application is compliant with privacy regulations.
+> - Initialize SDK via [Script](Initialize-SDK) or [Unity Editor](Manager-Ad-object).
