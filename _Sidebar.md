@@ -1,23 +1,23 @@
-[**Project Setup**](Project-Setup)  
-- [Android solutions](Android-solutions)
-- [iOS solutions](iOS-solutions)
+**Integration**
+- [Project Setup](Project-Setup)  
+- [Configuring SDK](Configuring-SDK)
+- [Include Android](Include-Android)  
+  - [Android solutions](Android-solutions)
+- [Include iOS](Include-iOS)  
+  - [iOS solutions](iOS-solutions)
 - [Cross Promotion](Cross-promotion) 
 - [Advanced integration](Advanced-integration)
-- [Include Android](Include-Android)
-- [Include iOS](Include-iOS)
 
 **Unity Editor implementation**
-- [Configuring SDK](Configuring-SDK)
+- [Initialize Manager](Manager-Ad-object)
 - Ad objects
-  - [Manager](Manager-Ad-object)
   - [Banner](Banner-Ad-object)
   - [Interstitial](Interstitial-Ad-object)
   - [Rewarded](Rewarded-Ad-object)
 
 **Script implementation**
-- [Configuring SDK](Configuring-SDK)
 - [Privacy Laws](Privacy-Laws)
-- [Initialize SDK](Initialize-SDK)
+- [Initialize Manager](Initialize-SDK)
 - Ad formats
   - [Banner](Banner-Ads)
   - [Interstitial](Interstitial-Ads)
