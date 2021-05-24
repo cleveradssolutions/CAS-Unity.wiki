@@ -8,23 +8,21 @@
 - [Cross Promotion](Cross-promotion) 
 - [Advanced integration](Advanced-integration)
 
+**Advanced Settings**
+- [Privacy Laws](Privacy-Laws)
+- [Configuring Last Page Ad](Configuring-Last-Page-Ad)
+- [Mediation Extras](Mediation-Extras)
+
+**Implementation**
+- Initialize Ad Manager  
+[UnityEditor](Manager-Ad-object) | [Script C#](Initialize-SDK)
+- Banner Ad unit  
+[UnityEditor](Banner-Ad-object) | [Script C#](Banner-Ads)
+- Interstitial Ad unit  
+[UnityEditor](Interstitial-Ad-object) | [Script C#](Interstitial-Ads)
+- Rewarded Ad unit  
+[UnityEditor](Rewarded-Ad-object) | [Script C#](Rewarded-Ads)
+
 **Test Your Integration**
 - [Enabling test ads](Enabling-test-ads)
 - [Verify Integration](Verify-Integration)
-
-**Unity Editor implementation**
-- [Initialize Manager](Manager-Ad-object)
-- Ad objects
-  - [Banner](Banner-Ad-object)
-  - [Interstitial](Interstitial-Ad-object)
-  - [Rewarded](Rewarded-Ad-object)
-
-**Script implementation**
-- [Privacy Laws](Privacy-Laws)
-- [Initialize Manager](Initialize-SDK)
-- Ad formats
-  - [Banner](Banner-Ads)
-  - [Interstitial](Interstitial-Ads)
-  - [Rewarded](Rewarded-Ads)
-- [Configuring Last Page Ad](Configuring-Last-Page-Ad)
-- [Mediation Extras](Mediation-Extras)
