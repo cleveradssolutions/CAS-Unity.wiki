@@ -7,7 +7,7 @@ This guide explains how to enable test ads in your ads integration. It's importa
 ## Enable test ad mode
 The quickest way to enable testing is to use test ad mode. The test ad mode are not associated with your CAS account, so there's no risk of your account generating invalid traffic when using these test ad mode.
 
-> ⚠️ Key Point: Make sure you disable test ad mode and test manager ID with your own ad manager ID before publishing your app!
+> ⚠️ Key Point: Make sure you disable test ad mode and replace test manager ID with your own ad manager ID before publishing your app!
 
 1. In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to create and modify default settings for each native platform.
 2. Enable Test Ad mode.
