@@ -2,6 +2,7 @@
 > Make sure you have correctly [setup project settings](Project-Setup).
 
 - [Install Cocoapods](#install-cocoapods)
+- [Mute Other Audio Sources](#mute-other-audio-sources)
 - [Track Location Enabled](#track-location-enabled)
 - [App Pause On Background](#app-pause-on-background)
 - [Optional permissions](#optional-permissions)
@@ -11,6 +12,11 @@ The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://gi
 ## Install Cocoapods
 Make sure that [Cocoapods](https://cocoapods.org) is installed.  
 In the Unity editor, select: `Assets > External Dependency Manager > iOS Resolver > Install Cocoapods`  
+
+## Mute Other Audio Sources
+Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option.  
+Please turn off the option in menu `Edit > Project Settings > Player > iOS > Other Settings > Mute Other Audio Source`.  
+We will continue to look for ways to solve the conflict.
 
 ## Track Location Enabled
 The SDK are not collects location data automatically if the user allowed the app to track the location.  
