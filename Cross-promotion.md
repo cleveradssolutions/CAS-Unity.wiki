@@ -12,7 +12,9 @@ CrossPromotion dependency can be installed/removed using `Solutions` section in 
 ***
 > **What’s Next?**  
 > 
-> - Follow our integration guides:
->   - [Advanced integration](Advanced-integration)
->   - [Include Android](Include-Android)
->   - [Include iOS](Include-iOS)
+> - Please see the [Privacy section](Privacy-laws) for ensuring your application is compliant with privacy regulations.
+> - Initialize SDK via [Script](Initialize-SDK) or [Unity Editor](Manager-Ad-object).
+> - Follow our integration guides and implement our Ad Units:
+>   - Banner Ads via [Script](Banner-Ads) or [Unity Editor](Banner-Ad-object).
+>   - Interstitial Ads via [Script](Interstitial-Ads) or [Unity Editor](Interstitial-Ad-object).
+>   - Rewarded Ads via [Script](Rwarded-Ads) or [Unity Editor](Rewarded-Ad-object).
