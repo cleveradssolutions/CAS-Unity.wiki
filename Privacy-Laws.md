@@ -10,6 +10,8 @@ This documentation is provided for compliance with various privacy laws. If you 
 
 A detailed article on the use of user data can be found in the [Privacy Policy](https://cleveradssolutions.com/privacy-policy).
 
+> ⭐ We recommend to set Privacy API before initializing CAS SDK.
+
 ## GDPR Managing Consent
 This documentation is provided for compliance with the European Union's [General Data Protection Regulation (GDPR)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679). In order to pass GDPR consent from your users, you should make use of the APIs and methods discussed below to inform CAS and all downstream consumers of this information.  
 
@@ -63,8 +65,6 @@ By default, the audience is unknown and the mediation ad network will work as us
 ```c#
 CAS.MobileAds.settings.taggedAudience = Audience.Mixed;
 ```
-
-> We recommend to set Privacy API before initializing CAS SDK.
 
 ## User Consent module
 Every application, except for children, must make certain disclosures to users in the European Economic Area (EEA) along with the UK and obtain their consent to use cookies or other local storage, where legally required, and to use personal data (such as AdID) to serve ads. This policy reflects the requirements of the EU ePrivacy Directive and the General Data Protection Regulation (GDPR).  
