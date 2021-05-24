@@ -29,7 +29,7 @@ Also you can change some settings at runtime using `CAS.MobileAds.settings` sing
 # Settings to initialize mediation managers
 ## Test Ad Mode
 The quickest way to testing is to enable Test Ad Mode. These ad are not associated with your account, so there's no risk of your account generating invalid traffic when using these ad units.  
-Read more about [Test ad mode](Enable-test-ads).
+Read more about [Test ad mode](Enabling-test-ads).
 
 ## Manager Ids
 A `manager ID` is a unique ID number assigned to each of your ad placements when they're created in CAS.  
