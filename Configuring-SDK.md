@@ -5,7 +5,6 @@
 - [Test Ad Mode](#test-ad-mode)
 - [Manager Ids](#manager-ids)
 - [Allowed ads types in app](#allowed-ads-types-in-app)
-- [Audience Tagged](#audience-tagged)
 
 [General Ads settings](#general-ads-settings)
 - [Banner Size](#banner-size)
@@ -15,6 +14,7 @@
 - [Loading mode](#loading-mode)
 - [Debug log mode](#debug-log-mode)
 - [Analytics collection](#analytics-collection)
+- [Audience Tagged](#audience-tagged)
 
 [Runtime Ads settings](#runtime-ads-settings)
 - [Targeting Options](#targeting-options)
@@ -28,7 +28,8 @@ Also you can change some settings at runtime using `CAS.MobileAds.settings` sing
 
 # Settings to initialize mediation managers
 ## Test Ad Mode
-The quickest way to testing is to enable Test Ad Mode. These ad are not associated with your account, so there's no risk of your account generating invalid traffic when using these ad units.
+The quickest way to testing is to enable Test Ad Mode. These ad are not associated with your account, so there's no risk of your account generating invalid traffic when using these ad units.  
+Read more about [Test ad mode](Enable-test-ads).
 
 ## Manager Ids
 A `manager ID` is a unique ID number assigned to each of your ad placements when they're created in CAS.  
@@ -48,10 +49,6 @@ The processes of ad types can be disabled/enabled at any time using following me
 ```c#
 CAS.MobileAds.manager.SetEnableAd(adType, enabled);
 ```
-
-## Audience Tagged
-Choose the audience your game is targeting.  
-The changing audience will change the availability of the mediation network dependency. Please follow the instructions provided in the settings window.  
 
 # General Ads settings
 ## Banner Size
@@ -117,6 +114,10 @@ Change the analytics collection flag at any time using the following method:
 ```c#
 CAS.MobileAds.settings.analyticsCollectionEnabled = enabled;
 ```
+
+## Audience Tagged
+Choose the audience your game is targeting.  
+The changing audience will change the availability of the mediation network dependency. Please follow the instructions provided in the settings window. 
 
 # Runtime Ads settings
 ## Targeting Options
