@@ -14,3 +14,11 @@ This URL is not visible in the ad
 CAS.MobileAds.manager.lastPageAdContent = new LastPageAdContent(...);
 ```
 By default, this page will not be displayed while the ad content is NULL. 
+
+Interstitial ad example:  
+
+<img src="https://user-images.githubusercontent.com/22005013/119349526-ebb47f80-bca6-11eb-9253-8e733d01206a.jpg" alt="drawing" width="400"/>
+
+Banner ad example:  
+
+<img src="https://user-images.githubusercontent.com/22005013/119348732-eefb3b80-bca5-11eb-8ba9-59fdb8523158.jpg" alt="drawing" width="350"/>
