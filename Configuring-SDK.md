@@ -161,12 +161,9 @@ CAS.MobileAds.settings.isMutedAdSounds = mute;
 
 ***
 > **What’s Next?**  
->
-
-***
-> **What’s Next?**  
 > 
 > - Follow our integration guides:
 >   - [Include Android](Include-Android) and add [Android solutions](Android-solutions)
 >   - [Include iOS](Include-iOS) and add [iOS solutions](iOS-solutions)
 >   - [Advanced integration](Advanced-integration)
+>   - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
