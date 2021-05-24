@@ -69,7 +69,6 @@ Or Unity 2019.3+ makes it possible to activate in `Player Settings > Publishing 
 
 ***
 > **What’s Next?**  
+>
+> - Add [Android solutions](Android-solutions) to project dependencies.
 > - Make sure you are [Include iOS](Include-iOS) platform as well.
-> - Follow our integration guides and configure our sdk:
->   - [Configuring SDK](Configuring-SDK)
-> - [Verify your integration](Verify-Integration)
