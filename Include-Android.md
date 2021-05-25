@@ -5,7 +5,7 @@
 - [Configure EDM4U](#configure-edm4u)
 - [Update AndroidManifest permissions](#update-androidmanifest-permissions)
   - [Optional permissions](#optional-permissions)
-  - [Sometimes permissions are included in the some SDK’s internal AndroidManifest](#sometimes-permissions)
+  - [Included permissions in SDK](#included-permissions-in-sdk)
   - [AndroidManifest template](#androidmanifest-template)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
@@ -64,7 +64,8 @@ See [Requesting Permissions](https://developer.android.com/training/permissions/
  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 </manifest>
 ```
-### Sometimes permissions are included in the some SDK’s internal AndroidManifest  
+### Included permissions in SDK
+Sometimes permissions are included in the partner SDK’s internal AndroidManifest.  
 To remove a specific embedded permission (for example, ACCESS_COARSE_LOCATION), add the following tag to your top level AndroidManifest during integration:
 ```xml
 <manifest>
