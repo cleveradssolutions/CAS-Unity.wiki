@@ -3,7 +3,10 @@
 
 - [Configure Gradle](#configure-gradle)
 - [Configure EDM4U](#configure-edm4u)
-- [Update AndroidManifest permissions](#Update-androidmanifest-permissions)
+- [Update AndroidManifest permissions](#update-androidmanifest-permissions)
+  - [Optional permissions](#optional-permissions)
+  - [Sometimes permissions are included in the some SDK’s internal AndroidManifest](#sometimes-permissions)
+  - [AndroidManifest template](#androidmanifest-template)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
 
@@ -38,14 +41,22 @@ Add the following permissions to your `Assets/Plugins/Android/AndroidManifest.xm
  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 </manifest>
 ```
-#### Optional Permissions
-This permission is used for certain ads that vibrate during play. This is a normal level permission, so this permission just needs to be defined in the manifest to enable this ad feature.
+### Optional permissions
+`VIBRATE` permission is used for certain ads that vibrate during play. This is a normal level permission, so this permission just needs to be defined in the manifest to enable this ad feature.
 ```xml
 <manifest>
  <uses-permission android:name="android.permission.VIBRATE" />
 </manifest>
 ```
-This permission is used for certain ads that allow the user to save a screenshot to their phone. 
+`ACCESS_COARSE_LOCATION` or `ACCESS_FINE_LOCATION` permissions is not a mandatory permission, however, including it will enable accurate ad targeting.
+```xml
+<manifest>
+ <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+ <!-- OR -->
+ <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+</manifest>
+```
+`WRITE_EXTERNAL_STORAGE` permission is used for certain ads that allow the user to save a screenshot to their phone. 
 Note that with this permission on devices running Android 6.0 (API 23) or higher, this permission must be requested from the user. 
 See [Requesting Permissions](https://developer.android.com/training/permissions/requesting) for more details. 
 ```xml
@@ -53,17 +64,16 @@ See [Requesting Permissions](https://developer.android.com/training/permissions/
  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 </manifest>
 ```
-This permission is not a mandatory permission, however, including it will enable accurate ad targeting.
+### Sometimes permissions are included in the some SDK’s internal AndroidManifest  
+To remove a specific embedded permission (for example, ACCESS_COARSE_LOCATION), add the following tag to your top level AndroidManifest during integration:
 ```xml
 <manifest>
- <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" tools:node="remove" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove"/>
 </manifest>
 ```
-Some SDK may require a default permission, so please use the following lines to limit it.
-```xml
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove"/>
-```
 
+### AndroidManifest template
 If you do not find the manifest file [Plugins/Android/AndroidManifest.xml](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/Plugins/Android/AndroidManifest.xml), you can take it from the example.  
 Or Unity 2019.3+ makes it possible to activate in `Player Settings > Publishing Settings > Build > Custom Main Manifest` checkmark.  
 
