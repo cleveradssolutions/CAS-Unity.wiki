@@ -6,7 +6,7 @@ If you are using Unity 2018.4 or newer then you can add CAS SDK to your Unity pr
 Modify `Packages/manifest.json`  to the following form:
 ```json
 { "dependencies": {
-"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.2.2",
+"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.2.4",
 } }
 ```
 
