@@ -23,7 +23,7 @@
 [UnityEditor](Interstitial-Ad-object) | [Script C#](Interstitial-Ads)
 - Rewarded Ad unit  
 [UnityEditor](Rewarded-Ad-object) | [Script C#](Rewarded-Ads)
-- App Return Ad 
+- App Return Ad  
 [Script C#](App-Return-Ad)
 
 **Test Your Integration**
