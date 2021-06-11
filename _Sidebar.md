@@ -14,7 +14,7 @@
 - [Verify Integration](Verify-Integration)
 
 **Advanced Settings**
-- [Privacy Laws](Privacy-Laws)
+- [Privacy Laws (GDPR,CCPA,COPPA)](Privacy-Laws)
 - [Configuring Last Page Ad](Configuring-Last-Page-Ad)
 - [Mediation Extras](Mediation-Extras)
 
