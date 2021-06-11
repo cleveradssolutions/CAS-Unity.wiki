@@ -2,9 +2,10 @@
 - [Project Setup](Project-Setup)  
 - [Configuring SDK](Configuring-SDK)
 - [Include Android](Include-Android)  
-  - [Android solutions](Android-solutions)
+  - [Optimal Ads solution](Android-Optimal-Ads-solution)
+  - [Families Ads solution](Android-Families-Ads-solution)
 - [Include iOS](Include-iOS)  
-  - [iOS solutions](iOS-solutions)
+  - [Optimal Ads solution](iOS-Optimal-Ads-solution)
 - [Cross Promotion](Cross-promotion) 
 - [Advanced integration](Advanced-integration)
 
