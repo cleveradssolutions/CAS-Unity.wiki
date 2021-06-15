@@ -1,4 +1,4 @@
-**Integration**
+## Integration
 - [Project Setup](Project-Setup)  
 - [Configuring SDK](Configuring-SDK)
 - [Include Android](Include-Android)  
@@ -9,18 +9,18 @@
 - [Cross Promotion](Cross-promotion) 
 - [Advanced integration](Advanced-integration)
 
-**Test Your Integration**
+## Test Your Integration
 - [Enabling test ads](Enabling-test-ads)
 - [Verify Integration](Verify-Integration)
 
-**Advanced Settings**
+## Advanced Settings
 - [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
 - [Privacy Laws](Privacy-Laws)  
   GDPR | CCPA | COPPA
 - [Configuring Last Page Ad](Configuring-Last-Page-Ad)
 - [Mediation Extras](Mediation-Extras)
 
-**Implementation**
+## Implementation
 - Initialize Ad Manager  
 [UnityEditor](Manager-Ad-object) | [Script C#](Initialize-SDK)
 - Banner Ad unit  
