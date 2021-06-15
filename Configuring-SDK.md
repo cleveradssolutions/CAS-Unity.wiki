@@ -15,9 +15,6 @@
 - [Debug log mode](#debug-log-mode)
 - [Analytics collection](#analytics-collection)
 - [Audience Tagged](#audience-tagged)
-
-[Runtime Ads settings](#runtime-ads-settings)
-- [Test Device IDs](#test-device-ids)
 - [Execute events on Unity Thread](#execute-events-on-unity-thread)
 - [Muted Ad sounds](#muted-ads-sounds)
 ***
@@ -117,14 +114,6 @@ CAS.MobileAds.settings.analyticsCollectionEnabled = enabled;
 ## Audience Tagged
 Choose the audience your game is targeting.  
 The changing audience will change the availability of the mediation network dependency. Please follow the instructions provided in the settings window. 
-
-# Runtime Ads settings
-## Test Device Ids
-Identifiers corresponding to test devices which will always request test ads.
-The test device identifier for the current device is logged to the console when the first ad request is made.
-```c#
-CAS.MobileAds.settings.SetTestDeviceIds(testDeviceIds);
-```
 
 ## Execute events on Unity Thread
 Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread.
