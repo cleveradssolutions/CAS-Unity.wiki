@@ -17,7 +17,6 @@
 - [Audience Tagged](#audience-tagged)
 
 [Runtime Ads settings](#runtime-ads-settings)
-- [Targeting Options](#targeting-options)
 - [Test Device IDs](#test-device-ids)
 - [Execute events on Unity Thread](#execute-events-on-unity-thread)
 - [Muted Ad sounds](#muted-ads-sounds)
@@ -120,19 +119,6 @@ Choose the audience your game is targeting.
 The changing audience will change the availability of the mediation network dependency. Please follow the instructions provided in the settings window. 
 
 # Runtime Ads settings
-## Targeting Options
-You can now easily tailor the way you serve your ads to fit a specific audience!  
-You’ll need to inform our servers of the users’ details so the SDK will know to serve ads according to the segment the user belongs to.
-
-Set user gender using the following method:
-```c#
-CAS.MobileAds.targetingOptions.gender = CAS.Gender.Male;
-```
-Set user age with limitation 1-99 and 0 is 'unknown' using the following method:
-```c#
-CAS.MobileAds.targetingOptions.age = 12;
-```
-
 ## Test Device Ids
 Identifiers corresponding to test devices which will always request test ads.
 The test device identifier for the current device is logged to the console when the first ad request is made.
