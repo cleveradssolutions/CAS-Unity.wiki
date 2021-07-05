@@ -1,6 +1,8 @@
 > :zap: Before you start  
 > Make sure you have correctly [configure SDK](Configuring-SDK).
 
+Implementation by **UnityEditor** | [Script C#](Initialize-SDK)
+***
 To display ads, you must initialize the mediation manager with a unique Manager ID.   
 This needs to be done only once for each manager, ideally on first scene.  
 
