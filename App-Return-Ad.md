@@ -1,6 +1,7 @@
 > :zap: Before you start  
 > Make sure you have correctly [Initialize SDK](Initialize-SDK).  
 
+Implementation by [UnityEditor](Return-To-Play-Ad-Object) | **Script C#**
 - [Enable the ad](#enable-the-ad)
 - [Ad events](#ad-events)
 - [Disable the ad](#disable-the-ad)
