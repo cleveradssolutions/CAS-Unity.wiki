@@ -1,6 +1,8 @@
 > :zap: Before you start  
 > Make sure you have correctly initialized Mediaiton Manager via [Script](Initialize-SDK) or [Unity Editor](Manager-Ad-object). 
 
+Implementation by **UnityEditor** | [Script C#](Banner-Ads)
+
 - [Add an BannerAdObject to the scene](#add-an-banneradobject-to-the-scene)
 - [Load Ad callbacks](#load-ad-callbacks)
 - [Content callbacks](#content-callbacks)
