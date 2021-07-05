@@ -1,6 +1,7 @@
 > :zap: Before you start  
 > Make sure you have correctly [Initialize SDK](Initialize-SDK). 
 
+Implementation by [UnityEditor](Banner-Ad-object) | **Script C#**
 - [Ad size](#ad-size)
   - [Adaptive Banners](#adaptive-banners)
   - [Smart Banners](#smart-banners)
