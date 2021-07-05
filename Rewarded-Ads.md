@@ -1,6 +1,7 @@
 > :zap: Before you start  
 > Make sure you have correctly [Initialize SDK](Initialize-SDK). 
 
+Implementation by [UnityEditor](Rewarded-Ad-object) | **Script C#**
 - [Load an Ad](#load-an-ad)
 - [Ad Availability](#ad-availability)
 - [Show the Ad](#display-the-ad)
