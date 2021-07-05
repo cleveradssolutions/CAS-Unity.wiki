@@ -1,6 +1,7 @@
 > :zap: Before you start  
 > Make sure you have correctly [configure SDK](Configuring-SDK).
 
+Implementation by [UnityEditor](Manager-Ad-object) | **Script C#**
 - [Initialize MediationManager](#initialize-mediationmanager)
 - [Always test with test ads](#always-test-with-test-ads)
 - [Subscribe to Ad Loading response](#subscribe-to-ad-loading-response)
