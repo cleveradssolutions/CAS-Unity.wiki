@@ -56,7 +56,7 @@ void OnEnable () {
     // Executed when the ad is closed.
     manager.OnRewardedAdClosed += () => Debug.Log("Rewarded ad closed");
     // The same call as OnRewardedAdShown, but with the information about the impression.
-    manager.OnRewardedAdOpening += ( adMetaData ) => Debug.Log( "Rewarded ad opening with ad meta data" );
+    manager.OnRewardedAdOpening += (adMetaData) => Debug.Log("Rewarded ad opening with ad meta data");
 }
 ```
 > ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
