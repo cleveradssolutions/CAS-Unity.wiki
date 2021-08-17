@@ -31,7 +31,6 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
         // Any changes CASInitSettings properties
         // Select first Manager Id from list in settings asset
         builder.WithManagerIdAtIndex(0); 
-        builder.WithTestAdMode(isTestBuild); 
         // Add initialize listener
         builder.WithInitListener((success, error) => {
             // CAS manager initialization done
