@@ -41,13 +41,6 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
 }
 ```
 
-## Always test with test ads
-When building and testing your apps, make sure you use test ads rather than live, production ads. Failure to do so can lead to suspension of your account.
-
-The easiest way to load test ads is to use `builder.WithTestAdMode(true)`
-
-⚠️ Key Point: Make sure you replace these test ad mode to `false` before publishing your app.
-
 ## Subscribe to Ad Loading response
 The CAS Unity Plugin fires several events to inform you of ad availability and states.
 ```c#
