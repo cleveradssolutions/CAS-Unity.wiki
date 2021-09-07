@@ -27,7 +27,7 @@ For each dependency can be installed/removed using Advanced Integration in `Asse
 |       Fyber FairBid      | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.fyber.com/privacy-policy/) |     [fyber.com](https://www.fyber.com/)    |
 |       Mintegral      | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.mintegral.com/en/privacy/) |     [mintegral.com](https://www.mintegral.com/)    |
 |       Pangle      | :heavy_minus_sign: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.pangleglobal.com/privacy/enduser-en) |     [pangleglobal.com](https://www.pangleglobal.com/)    |
-|       Smaato      | :heavy_minus_sign: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.smaato.com/privacy/) |     [smaato.com](https://www.smaato.com/)    |
+|       Smaato      | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.smaato.com/privacy/) |     [smaato.com](https://www.smaato.com/)    |
 
 ⚠️ Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
 
