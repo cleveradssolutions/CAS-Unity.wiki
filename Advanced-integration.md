@@ -31,8 +31,6 @@ For each dependency can be installed/removed using Advanced Integration in `Asse
 
 ⚠️ Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
 
-> **(beta)** - Third party mediation SDK in closed beta and available upon invite only. If you would like to be considered for the beta, please contact to Support.
-
 ## MoPub warnings
 ### MoPub do not comply with COPPA
 Publisher may not provide MoPub with data from end users under age 13. Publisher Partners must not register for MoPub’s services using this website if any of their apps are either: (1) directed to children under age 13 (even if children are not the app’s primary audience), or (2) collect information from children that Publisher Partners know are under age 13. Learn more about [MoPub and COPPA](https://developers.mopub.com/publishers/get-started/).
