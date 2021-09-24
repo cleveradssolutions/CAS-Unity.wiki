@@ -18,6 +18,7 @@
 - [Privacy Laws](Privacy-Laws)  
   GDPR | CCPA | COPPA
 - [Targeting Options](Targeting-Options)
+- [Impression Level Data](Impression-Level-Data)
 - [Configuring Last Page Ad](Configuring-Last-Page-Ad)
 - [Mediation Extras](Mediation-Extras)
 
