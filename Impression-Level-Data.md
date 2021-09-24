@@ -6,7 +6,7 @@ CleverAdsSolutions enables you to access detailed information for each impressio
 |---|---|---|---|
 |type|AdType|The Placement Type for the impression.|AdType.Banner|
 |network|AdNetwork|Demand Source name is the name of the mediation-side entity that purchased the impression.|AdNetwork.Vungle|
-|cpm|double|The impression CPM in USD. The value accuracy is returned in the priceAccuracy field.|1.55|
+|cpm|double|The Cost Per Mille estimated impressions of the ad in USD. The value accuracy is returned in the priceAccuracy property.|1.55|
 |priceAccuracy|PriceAccuracy|Accuracy of the CPM value. May return one of the following: <br>- Floor as minimum eCPMs;<br>- Bid is the exact and committed value per 1000 impressions;<br>- Undisclosed - When the demand source does not agree to disclose the payout of every impression.|PriceAccuracy.Floor|
 
 ### Meta Data upon Showing the Ad
