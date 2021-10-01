@@ -9,7 +9,8 @@ In your open Unity project, navigate to `Window -> Package Manager -> + -> Add p
 
 > ⭐ To receive release updates, please [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Unity?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Unity/subscription)
 
-### Option 2 Modify `Packages/manifest.json`
+### Option 2 Modify `manifest.json`
+Open `YourProject/Packages/manifest.json` file in any text editor and add line in `dependencies` tag:
 ```json
 { "dependencies": {
 "com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.5.3",
