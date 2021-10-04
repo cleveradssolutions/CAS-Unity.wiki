@@ -3,9 +3,12 @@ If you are using Unity 2018.4 or newer then you can add CAS SDK to your Unity pr
 
 ### Option 1 Unity Package Manager window
 In your open Unity project, navigate to `Window -> Package Manager -> + -> Add package from Git URL` and add url:  
-`https://github.com/cleveradssolutions/CAS-Unity.git#2.5.3`
 
 ![image](https://user-images.githubusercontent.com/22005013/135641554-c38422fa-995e-4e56-9c3a-a89a72172081.png)
+
+```
+https://github.com/cleveradssolutions/CAS-Unity.git#2.5.3
+```
 
 > ⭐ To receive release updates, please [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Unity?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Unity/subscription)
 
