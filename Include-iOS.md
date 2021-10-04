@@ -2,6 +2,7 @@
 > Make sure you have correctly [setup project settings](Project-Setup).
 
 - [Install Cocoapods](#install-cocoapods)
+- [Link frameworks statically](#link-frameworks-statically)
 - [Mute Other Audio Sources](#mute-other-audio-sources)
 - [Track Location Enabled](#track-location-enabled)
 - [App Pause On Background](#app-pause-on-background)
@@ -13,10 +14,18 @@ The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://gi
 Make sure that [Cocoapods](https://cocoapods.org) is installed.  
 In the Unity editor, select: `Assets > External Dependency Manager > iOS Resolver > Install Cocoapods`  
 
-- In the Unity editor, check `Assets > External Dependency Manager > iOS Resolver > Settings > Link frameworks statically` box. The Unity External Dependency Manager will add `use_frameworks! :linkage => :static` to your Podfile. Failing to do this step may result in undefined behavior of the plugin.
-- An xcworkspace is generated that includes the required dependency libraries. Use the generated `.xcworkspace` instead of the standard Xcode project.
+An xcworkspace is generated that includes the required dependency libraries.  
+⚠️ Use the generated `.xcworkspace` instead of the standard Xcode project.
 
 > 🌟 iOS dependencies are identified using CocoaPods. CocoaPods is run as a post build process step.
+
+## Link frameworks statically
+In the Unity editor, open `Assets > External Dependency Manager > iOS Resolver > Settings` menu. 
+- [x] `Add use_frameworks!`
+- [x] `Link frameworks statically`  
+
+The Unity External Dependency Manager will add `use_frameworks! :linkage => :static` to your Podfile.  
+Failing to do this step may result in undefined behavior of the plugin.
 
 ## Mute Other Audio Sources
 Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option.  
