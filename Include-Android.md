@@ -14,23 +14,27 @@ The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://gi
 
 ## Configure Gradle
 Using [EDM4U](https://github.com/googlesamples/unity-jar-resolver), you will be able to avoid downloading the Android artifacts into your project. Instead, the artifacts will be added to your gradle file during the compilation. 
-To enable this process, follow these steps: 
-1. Go to: `Player Settings > Publishing Settings > Build`
-2. Select `Custom Main Gradle Template` checkmark to configure dependencies.
+To enable this process, follow these steps:  
+- Go to: `Player Settings > Publishing Settings > Build`
+- [x] `Custom Main Gradle Template` to configure third party dependencies.
 #### For Unity 2019.3+:
-3. Select `Custom Launcher Gradle Template` checkmark to enable MultiDEX.  
+- [x] `Custom Launcher Gradle Template` to enable MultiDEX.  
 You can read more about MuliDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).  
-4. Select `Custom Base Gradle Template` checkmark to update Gradle plugin with fix support Android 11.  
+- [x] `Custom Base Gradle Template` to update Gradle plugin with fix support Android 11.  
 You can read more about fix Gradle plugin with support Android 11 on the [Android Deleveloper page](https://android-developers.googleblog.com/2020/07/preparing-your-build-for-package-visibility-in-android-11.html).  
-5. Select `Custom Gradle Properties Template` to use Jetfier by EDM4U.
+- [x] `Custom Gradle Properties Template` to use Jetfier by EDM4U.
 
 ![image](https://user-images.githubusercontent.com/22005013/118801877-2afb5e80-b8aa-11eb-8cbf-1a59499c5d5d.png)
 
 ## Configure EDM4U
-1. Go to: `Assets > External Dependency Manager > Android > Settings`  
-2. Select `Patch mainTemplate.gradle` checkmark
-3. Select `Use Jetfier` checkmark
-4. Save your changes, by pressing `OK`
+- Go to: `Assets > External Dependency Manager > Android > Settings`  
+- [x] `Patch mainTemplate.gradle`  
+  The mainTemplate.gradle file will be patched with dependencies managed by the Android Resolver.
+- [x] `Use Jetfier`  
+  Legacy Android support libraries and references to them from other libraries will be rewritten to use Jetpack using the Jetifier tool.
+- [x] `Patch gradleTemplate.properties`  
+  For Unity 2019.3 and above, it is recommended to enable Jetfier and AndroidX via gradleTemplate.properties. This has no effect in older versions of Unity.
+- Save your changes, by pressing `OK`
 
 In the Unity editor, select `Assets > External Dependency Manager > Android Resolver > Resolve`. The Unity External Dependency Manager library will append dependencies to `mainTemplate.gradle` of your Unity app.
 
