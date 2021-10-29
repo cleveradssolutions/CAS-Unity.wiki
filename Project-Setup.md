@@ -1,3 +1,7 @@
+- [Add the CAS package to Your Project](#add-the-cas-package-to-your-project)
+- [Add the External Dependency Manager for Unity](#add-the-external-dependency-manager-for-unity)
+***
+
 ## Add the CAS package to Your Project
 If you are using Unity 2018.4 or newer then you can add CAS SDK to your Unity project using the [Unity Package Manager](https://docs.unity3d.com/Manual/upm-ui.html), or you can import the package manually.  
 
