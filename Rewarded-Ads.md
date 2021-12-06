@@ -62,6 +62,7 @@ void OnEnable () {
 > ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
 
 ## Allow Interstitial ads
+Sometimes a situation occurs when filling Rewarded ads is not enough, in this case, you can allow the display of Interstitial ads to receiving a reward in any case.  
 Redirect rewarded video ad impressions to interstitial ads at higher cost per impression or rewarded ad not ready.  
 Disabled by default.  
 This option will compare ad cost and serve regular interstitial ads when rewarded video ads are expected to generate less revenue.  
