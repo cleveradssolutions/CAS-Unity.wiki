@@ -4,7 +4,6 @@
 - [Install Cocoapods](#install-cocoapods)
 - [Link frameworks statically](#link-frameworks-statically)
 - [Track Location Enabled](#track-location-enabled)
-- [Optional permissions](#optional-permissions)
 - [Application pause on background](#application-pause-on-background)
 - [iOS 15 Global SKAdNetwork Reporting](#ios-15-global-skadnetwork-reporting)
 - [Mute Other Audio Sources](#mute-other-audio-sources)
@@ -28,18 +27,6 @@ In the Unity editor, open `Assets > External Dependency Manager > iOS Resolver >
 
 The Unity External Dependency Manager will add `use_frameworks! :linkage => :static` to your Podfile.  
 Failing to do this step may result in undefined behavior of the plugin.
-
-## Optional permissions
-In iOS 10, Apple has extended the scope of its privacy controls by restricting access to features like the camera, photo library, etc. In order to unlock rich, immersive experiences in the SDK that take advantage of these services, please add the following entry to your apps plist:
-```xml
-<key>NSPhotoLibraryUsageDescription</key>
-<string>Some ad content may require access to the photo library.</string>
-<key>NSCameraUsageDescription</key>
-<string>Some ad content may access camera to take picture.</string>
-<key>NSMotionUsageDescription</key>
-<string>Some ad content may require access to accelerometer for interactive ad experience.</string>
-```
-You can also use the settings provided by the Unity `Player Settings > Other Settings > Usage Description`.  
 
 ## Track Location Enabled
 The SDK are not collects location data automatically if the user allowed the app to track the location.  
