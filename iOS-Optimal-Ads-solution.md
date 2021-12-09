@@ -1,5 +1,5 @@
 > :zap: Before you start  
-> Make sure you have correctly [setup project settings](Project-Setup).
+> Make sure you have correctly [Include iOS](Include-iOS).
 
 Solution dependency can be installed/removed using `Solutions` section in `Assets > CleverAdsSolutions > iOS Settings` window.
 
