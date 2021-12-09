@@ -5,7 +5,7 @@
 - [Link frameworks statically](#link-frameworks-statically)
 - [Mute Other Audio Sources](#mute-other-audio-sources)
 - [Track Location Enabled](#track-location-enabled)
-- [App Pause On Background](#app-pause-on-background)
+- [Application pause on background](#application-pause-on-background)
 - [Optional permissions](#optional-permissions)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
@@ -41,7 +41,7 @@ Or change the flag at any time using the following method:
 CAS.MobileAds.settings.trackLocationEnabled = true;
 ```
 
-## App Pause On Background
+## Application pause on background
 Indicates if the Unity app should be automatically paused when a full screen ad (Interstitial or Rewarded video ad) is displayed.  
 Enabled by default.  
 Change the flag at any time using the following method:
