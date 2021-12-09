@@ -65,10 +65,10 @@ This feature is available to you in the CAS Unity plugin, starting with version 
 > More about [Configuring an Advertised App](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_an_advertised_app)
 
 ## Mute Other Audio Sources
-⚠️ Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option.  
-Please turn off the option in menu:  
-`Edit > Project Settings > Player > iOS > Other Settings > Mute Other Audio Source`.  
-We will continue to look for ways to solve the conflict.
+⚠️ Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option. 
+We will continue to look for ways to solve the conflict. 
+Please turn off the option `Mute Other Audio Source` in `Edit > Project Settings > Player > iOS > Other Settings` menu.  
+- [ ] Mute Other Audio Source  
 
 ## App-Bound Domains
 In June 2020, Apple introduced [App-Bound Domains](https://webkit.org/blog/10882/app-bound-domains/) as an opt-in feature for developers to limit the domains for all `WKWebView` in an app to 10 or fewer, through the `WKAppBoundDomains` **Info.plist** key.  
