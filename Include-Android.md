@@ -8,6 +8,7 @@
   - [Optional permissions](#optional-permissions)
   - [Included permissions in SDK](#included-permissions-in-sdk)
 - [Network security configuration](#network-security-configuration)
+- [Enable MultiDEX](#enable-multidex)
 
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
@@ -112,6 +113,14 @@ Read more about [Network security configuration](https://developer.android.com/t
     </application>
 </manifest>
 ```
+
+## Enabled MultiDEX
+At times, including the CAS SDK may cause the 64K limit on methods that can be packaged in an Android dex file to be breached. This can happen if, for example, your app packs a lot of features for your users and includes substantive code to realize this.  
+If this happens, you can use the MultiDEX support library to enable building your app correctly.
+If you would like to enable the MultiDEX support library, you can do so in the `Assets > CleverAdsSolutions > Android Settings` by following these instructions:
+- [x] MultiDEX enabled
+
+> You can read more about MultiDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).
 
 ***
 > **What’s Next?**  
