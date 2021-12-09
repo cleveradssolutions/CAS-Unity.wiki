@@ -3,10 +3,11 @@
 
 - [Install Cocoapods](#install-cocoapods)
 - [Link frameworks statically](#link-frameworks-statically)
-- [Mute Other Audio Sources](#mute-other-audio-sources)
 - [Track Location Enabled](#track-location-enabled)
-- [Application pause on background](#application-pause-on-background)
 - [Optional permissions](#optional-permissions)
+- [Mute Other Audio Sources](#mute-other-audio-sources)
+- [Application pause on background](#application-pause-on-background)
+- [iOS 15 Global SKAdNetwork Reporting](#ios-15-global-skadnetwork-reporting)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
 
@@ -27,28 +28,6 @@ In the Unity editor, open `Assets > External Dependency Manager > iOS Resolver >
 The Unity External Dependency Manager will add `use_frameworks! :linkage => :static` to your Podfile.  
 Failing to do this step may result in undefined behavior of the plugin.
 
-## Mute Other Audio Sources
-Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option.  
-Please turn off the option in menu:  
-`Edit > Project Settings > Player > iOS > Other Settings > Mute Other Audio Source`.  
-We will continue to look for ways to solve the conflict.
-
-## Track Location Enabled
-The SDK are not collects location data automatically if the user allowed the app to track the location.  
-Check mark `Track Location Enabled` in `Assets > CleverAdsSolutions > iOS Settings` window to collects location data by default.  
-Or change the flag at any time using the following method:
-```c#
-CAS.MobileAds.settings.trackLocationEnabled = true;
-```
-
-## Application pause on background
-Indicates if the Unity app should be automatically paused when a full screen ad (Interstitial or Rewarded video ad) is displayed.  
-Enabled by default.  
-Change the flag at any time using the following method:
-```c#
-CAS.MobileAds.settings.iOSAppPauseOnBackground = false;
-```
-
 ## Optional permissions
 In iOS 10, Apple has extended the scope of its privacy controls by restricting access to features like the camera, photo library, etc. In order to unlock rich, immersive experiences in the SDK that take advantage of these services, please add the following entry to your apps plist:
 ```xml
@@ -60,6 +39,35 @@ In iOS 10, Apple has extended the scope of its privacy controls by restricting a
 <string>Some ad content may require access to accelerometer for interactive ad experience.</string>
 ```
 You can also use the settings provided by the Unity `Player Settings > Other Settings > Usage Description`.  
+
+## Track Location Enabled
+The SDK are not collects location data automatically if the user allowed the app to track the location.  
+Check mark `Track Location Enabled` in `Assets > CleverAdsSolutions > iOS Settings` window to collects location data by default.  
+Or change the flag at any time using the following method:
+```c#
+CAS.MobileAds.settings.trackLocationEnabled = true;
+```
+
+## Mute Other Audio Sources
+Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option.  
+Please turn off the option in menu:  
+`Edit > Project Settings > Player > iOS > Other Settings > Mute Other Audio Source`.  
+We will continue to look for ways to solve the conflict.
+
+## Application pause on background
+Indicates if the Unity app should be automatically paused when a full screen ad (Interstitial or Rewarded video ad) is displayed.  
+Enabled by default.  
+Change the flag at any time using the following method:
+```c#
+CAS.MobileAds.settings.iOSAppPauseOnBackground = false;
+```
+
+## iOS 15 Global SKAdNetwork Reporting
+Starting with iOS 15, Apple allows developers to send a copy of their SKAdNetwork install postbacks to an endpoint of their choice.  
+This feature is available to you in the CAS Unity plugin, starting with version 2.6.0. If you would like to enable this feature, you can do so in the `Assets > CleverAdsSolution > iOS Settings` by following these instructions:
+- [x] Set Attribution Report endpoint
+
+> More about [Configuring an Advertised App](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_an_advertised_app)
 
 ***
 > **What’s Next?**  
