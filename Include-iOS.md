@@ -5,9 +5,10 @@
 - [Link frameworks statically](#link-frameworks-statically)
 - [Track Location Enabled](#track-location-enabled)
 - [Optional permissions](#optional-permissions)
-- [Mute Other Audio Sources](#mute-other-audio-sources)
 - [Application pause on background](#application-pause-on-background)
 - [iOS 15 Global SKAdNetwork Reporting](#ios-15-global-skadnetwork-reporting)
+- [Mute Other Audio Sources](#mute-other-audio-sources)
+- [App-Bound Domains](#app-bound-domains)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
 
@@ -48,12 +49,6 @@ Or change the flag at any time using the following method:
 CAS.MobileAds.settings.trackLocationEnabled = true;
 ```
 
-## Mute Other Audio Sources
-Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option.  
-Please turn off the option in menu:  
-`Edit > Project Settings > Player > iOS > Other Settings > Mute Other Audio Source`.  
-We will continue to look for ways to solve the conflict.
-
 ## Application pause on background
 Indicates if the Unity app should be automatically paused when a full screen ad (Interstitial or Rewarded video ad) is displayed.  
 Enabled by default.  
@@ -68,6 +63,19 @@ This feature is available to you in the CAS Unity plugin, starting with version 
 - [x] Set Attribution Report endpoint
 
 > More about [Configuring an Advertised App](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_an_advertised_app)
+
+## Mute Other Audio Sources
+⚠️ Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option.  
+Please turn off the option in menu:  
+`Edit > Project Settings > Player > iOS > Other Settings > Mute Other Audio Source`.  
+We will continue to look for ways to solve the conflict.
+
+## App-Bound Domains
+In June 2020, Apple introduced [App-Bound Domains](https://webkit.org/blog/10882/app-bound-domains/) as an opt-in feature for developers to limit the domains for all `WKWebView` in an app to 10 or fewer, through the `WKAppBoundDomains` **Info.plist** key.  
+
+⚠️ Currently, the CAS SDK doesn't support this feature.  
+
+If you add the `WKAppBoundDomains` key to your **Info.plist** file, the CAS SDK may fail to load ads.  
 
 ***
 > **What’s Next?**  
