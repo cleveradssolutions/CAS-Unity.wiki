@@ -7,6 +7,7 @@ Implementation by [UnityEditor](Interstitial-Ad-object) | **Script C#**
 - [Show the Ad](#display-the-ad)
 - [Ad events](#ad-events)
 - [Interstitial impression interval](#interstitial-impression-interval)
+- [Muted Ads Sounds](#muted-ads-sounds)
 - [Some best practices](#some-best-practices)
 - [Samples](#samples)
 
@@ -44,7 +45,7 @@ manager.ShowAd(AdType.Interstitial);
 ## Ad events
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
-```c#
+```cs
 void OnEnable () {
     ...
     // Called when the ad is displayed.
@@ -68,15 +69,21 @@ You can limit the posting of an interstitial ad to a period of time in seconds a
 > During interval after ad closed display attempts will fire event `OnInterstitialAdFailedToShow`.  
 
 Change the interstitial ad impression interval using the following method:
-```c#
+```cs
 CAS.MobileAds.settings.interstitialInterval = interval;
 ```
 > ⭐ We recommend define the interstitial ad impression interval once before mediation manager is initialized to be able to override the value remotely via the web interface.
 
 That the interval starts only after the Interstitial Ad **closes** `OnInterstitialAdClosed`.  
 If you need to wait for a period of time after the start of the game or after showing a Rewarded Ad until next Interstitial Ad impression then please call the following method:
-```c#
+```cs
 CAS.MobileAds.settings.RestartInterstitialInterval();
+```
+
+## Muted Ads Sounds
+Sounds in Interstitial and Rewarded ads mute state. Disabled by default.  
+```cs
+CAS.MobileAds.settings.isMutedAdSounds = mute;
 ```
 
 ## Some best practices
