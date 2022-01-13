@@ -39,6 +39,6 @@ The CAS Unity plugin is distributed with the [External Dependency Manager for Un
 > 
 > - Follow our integration guides:
 >   - [Configuring SDK](Configuring-SDK)
->   - [Include Android](Include-Android) and add [Android solutions](Android-solutions)
->   - [Include iOS](Include-iOS) and add [iOS solutions](iOS-solutions)
+>   - [Include Android](Include-Android)
+>   - [Include iOS](Include-iOS)
 >   - [Advanced integration](Advanced-integration)
