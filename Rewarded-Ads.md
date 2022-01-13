@@ -6,6 +6,7 @@ Implementation by [UnityEditor](Rewarded-Ad-object) | **Script C#**
 - [Ad Availability](#ad-availability)
 - [Show the Ad](#display-the-ad)
 - [Ad events](#ad-events)
+- [Muted Ads Sounds](#muted-ads-sounds)
 - [Allow Interstitial ads](#allow-interstitial-ads)
 - [Samples](#samples)
 ***
@@ -66,6 +67,12 @@ void OnEnable () {
 > ⭐ Read more about event `OnRewardedAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
 > ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
+
+## Muted Ads Sounds
+Sounds in Interstitial and Rewarded ads mute state. Disabled by default.  
+```cs
+CAS.MobileAds.settings.isMutedAdSounds = mute;
+```
 
 ## Allow Interstitial ads
 Sometimes a situation occurs when filling Rewarded ads is not enough, in this case, you can allow the display of Interstitial ads to receiving a reward in any case.  
