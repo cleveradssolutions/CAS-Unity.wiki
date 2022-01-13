@@ -4,16 +4,15 @@
 Implementation by [UnityEditor](Banner-Ad-object) | **Script C#**
 - [Ad size](#ad-size)
   - [Adaptive Banners](#adaptive-banners)
-  - [Smart Banners](#smart-banners)
-  - [Current size in pixels](#current-size-in-pixels)
 - [Load an Ad](#load-an-ad)
 - [Ad Availability](#ad-availability)
 - [Display the Ad](#display-the-ad)
-- [Hide the Ad](#hide-the-ad)
 - [Ad events](#ad-events)
 - [Ad position](#ad-position)
+- [Current rect in pixels](#current-rect-in-pixels)
 - [Ad refresh rate](#ad-refresh-rate)
-
+- [Free ad memory](#free-ad-memory)
+- [Samples](#samples)
 ***
 
 Banner ads are rectangular image or text ads that occupy a spot on screen. They stay on screen while users are interacting with the app, and can refresh automatically after a certain period of time. If you're new to mobile advertising, they're a great place to start.  
@@ -31,82 +30,94 @@ This guide shows you how to integrate banner ads from CAS into a Unity app. In a
 | Adaptive | Adaptive banner | Phones and Tablets | AdaptiveBanner |
 | 320x50 or 728x90 | Smart Banner | Phones and Tablets | SmartBanner |
 
-Change the banner size using the following method:
-```c#
-manager.bannerSize = bannerSize;
-```
-> We do not recommend resizing your banner frequently while playing as this will result in the loss of expensive ad impressions.  
+> Typically, Smart Banners on phones have a `Banner` size. Or on tablets a `Leaderboard` size.
 
-#### Adaptive banners 
+Get the ad view interface for specific `AdSize`:
+```cs
+IAdView adView = manager.GetAdView( AdSize.Banner );
+```
+> Note: If a view for specific size has already been created then a reference to it will be returned without creating a new one.  
+
+### Adaptive banners 
 Adaptive banners are the next generation of responsive ads, maximizing performance by optimizing ad size for each device.  
 To pick the best ad size, adaptive banners use fixed aspect ratios instead of fixed heights. This results in banner ads that occupy a more consistent portion of the screen across devices and provide opportunities for improved performance. [You can read more in this article.](https://developers.google.com/admob/android/banner/adaptive)  
 
-#### Smart Banners 
-Typically, Smart Banners on phones have a `Banner` size. Or on tablets a `Leaderboard` size.
-
-#### Current size in pixels
-You can calculate the actual size of an ad banner in pixels on the screen.
-```c#
-float adHeight = manager.GetBannerHeightInPixels();
-float adWidth = manager.GetBannerWidthInPixels();
-```
-
 ## Load an Ad
-By default, the auto-load ads mode is used and a load method does not need to be called.  
-If you use `LoadingManagerMode.Manual` then please call load after initialize manager and **change banner size**.  
+**:star:** By default, the auto-load ads mode is used and a load method does not need to be called.  
+If you use `LoadingManagerMode.Manual` then please call load after `manager.GetAdView()`.  
 Also you can use the load for cancel current impression and load next ad.
-```c#
-manager.LoadAd(AdType.Banner);
+```cs
+adView.Load();
 ```
-> You can get a callback for the successful loading of the ads with using [OnLoadedAd](Initialize-SDK#subscribe-to-ad-loading-response) event.  
 
 ## Ad Availability
 You can ask for the ad availability directly by calling the following function:
-```java
-bool bannerLoaded = manager.IsReadyAd(AdType.Banner);
+```cs
+bool bannerLoaded = adView.isReady;
 ```
 
 ## Display the Ad
-To show the ad, call the following method with `AdType.Banner`:
-```c#
-manager.ShowAd(AdType.Banner);
+The newly created `AdView` has an inactive state.  
+When you are ready to show the ad on the screen, simply call the following method:
+```cs
+adView.SetActive(true);
 ```
-
-## Hide the Ad
-To hide Banner Ad from screen, call the following method:
-```c#
-manager.HideBanner();
+When you need to hide AdView from the user, just deactivate it:
+```cs
+adView.SetActive(false);
 ```
+> You can change the banner's activity even if it is not ready to be shown yet. When the ad is ready, banner will shown automatically.
 
 ## Ad events
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
-```c#
+```cs
 void OnEnable () {
-    ...
-    // Executed when the ad is displayed.
-    manager.OnBannerAdShown += () => Debug.Log("Banner Ad displayed");
-    // Executed when the ad is failed to display.
-    // The Banner may automatically appear when the Ad is ready again.
-    // This will trigger the OnBannerAdShown callback again.
-    manager.OnBannerAdFailedToShow += (error) => Debug.Log(error);
-    // Executed when the user clicks on an Ad.
-    manager.OnBannerAdClicked += () => Debug.Log("Banner Ad clicked");
-    // Executed when the ad is hidden from screen.
-    manager.OnBannerAdHidden += () => Debug.Log("Banner Ad hidden from screen");
+    // Called when the ad loaded and ready to present.
+    adView.OnLoaded += (view) => Debug.Log("Banner Ad Loaded");
+    // Сalled when an error occurred with the ad.
+    adView.OnFailed += (view, error) => Debug.Log("Banner Ad Failed with error: " + error.ToString());
+
+    // Called when the ad view did present for user with `AdMetaData` about the impression.
+    adView.OnPresented += (view, data) => Debug.Log("Banner Ad " + data.ToSting());
+    // Called when the user clicks on the Ad.
+    adView.OnClicked += (view) => Debug.Log("Banner Ad clicked");
+    // Called when the ad view did hidden from user.
+    adView.OnHidden += (view) => Debug.Log("Banner Ad hidden from screen");
 }
 ```
+> ⭐ Read more about event `OnPresented` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+
 > ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
 
 ## Ad position
 The position where the banner ad should be placed. The `CAS.AdPosition` enum lists the valid ad position values.  
 By default, the banner ad is centered at the bottom.  
-Changing the position of a banner ad **does not destroy** the current banner and load a new one.  
+Changing the position of a banner ad **does not destroy** the current banner or load a new one.  
 
 Change the banner position on screen using the following method:
-```c#
-manager.bannerPosition = AdPosition.TopCenter;
+```cs
+adView.position = AdPosition.TopCenter;
 ```
+
+Use the `SetPosition(x, y)` for greater control over where a AdView is placed on screen than what's offered by `AdPosition` values.
+```cs
+adView.SetPosition(xOffsetInDP, yOffsetInDP);
+```
+The top-left corner of the AdView will be positioned at the `x` and `y` values passed to the method, where the origin is the top-left of the screen.  
+The coordinates on the screen are determined not in pixels, but in Density-independent Pixels(DP).  
+> When the ad view is positioned using coordinates, the `adView.position` == `AdPosition.TopLeft`.
+
+## Current rect in pixels
+You can calculate the actual rect of the Ad Banner in pixels on the screen.
+```cs
+Rect rect = adView.rectInPixels;
+Vector2 adSizePixels = rect.size;
+Vector2 adPositionInPixels = rect.position; 
+```
+- This value is calculated by native implementations in real time and is not buffered.
+- The position on the screen is calculated with the addition of indents for the cutouts.
+- To improve performance, do not call this property too often.
 
 ## Ad Refresh rate
 An ad unit’s automatic refresh rate (in seconds) determines how often a new ad request is generated for that ad unit.  
@@ -114,10 +125,20 @@ We recomended using refresh rate 30 seconds. However, you can choose any value y
 > Ad requests should not be made when the device screen is turned off.  
 
 Change the banner automatic refresh rate using the following method:
-```c#
-CAS.MobileAds.settings.bannerRefreshInterval = refreshInterval;
+```cs
+adView.refreshInterval = refreshIntervalInSeconds;
 ```
-> ⭐ We recommend define the banner ad refresh rate once before mediation manager is initialized to be able to override the value remotely via the web interface.
+Or disable automatic refresh ads with method:
+```cs
+adView.DisableRefresh();
+```
+
+## Free ad memory
+If you no longer need the `AdView` with specific size, please call `IDisposable.Dispose()` to free memory.
+```cs
+adView.Dispose();
+```
+After calling `Dispose()`, you can use [GetAdView()](#ad-size) method to create a new view.
 
 ## Samples
 - [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleController.cs) — a minimal implementation of all ad formats
