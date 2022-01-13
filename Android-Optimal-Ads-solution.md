@@ -1,9 +1,12 @@
 > :zap: Before you start  
 > Make sure you have correctly [setup project settings](Project-Setup).
 
+> :zap:If your application is designed for a children's audience, then we advise you to pay attention to the [Families Solution](Families-Ads-solution).
+***
+
 Solution dependency can be installed/removed using `Solutions` section in `Assets > CleverAdsSolutions > Android Settings` window.
 
-The solution of mediation networks that are always recommended to be used:  
+### The Optimal Solution includes the following partner networks: 
 |      Network     |       Banner       |    Interstitial    |      Rewarded      | Privacy Policy |       Home       |
 |:----------------:|:------------------:|:------------------:|:------------------:|----------------|:----------------:|
 |    Google Ads    | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://policies.google.com/technologies/ads) | [admob.google.com](https://admob.google.com/home) |
@@ -15,8 +18,10 @@ The solution of mediation networks that are always recommended to be used:
 |     AppLovin     | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.applovin.com/privacy/) |   [applovin.com](https://www.applovin.com)   |
 |      InMobi      | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.inmobi.com/privacy-policy/) |    [inmobi.com](https://www.inmobi.com)    |
 | Audience Network | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://developers.facebook.com/docs/audience-network/policy/) |   [facebook.com](https://www.facebook.com/business/marketing/audience-network)   |
-|    FairBid    | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.fyber.com/privacy-policy/) |    [fyber.com](https://www.fyber.com/)    |
 |    Mintegral    | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.mintegral.com/en/privacy/) |    [mintegral.com](https://www.mintegral.com/)    |
+|    Pangle    | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.pangleglobal.com/privacy/enduser-en) |    [pangleglobal.com](https://www.pangleglobal.com/)    |
+|    Tapjoy    | :heavy_minus_sign: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.tapjoy.com/legal/players/privacy-policy/) |    [tapjoy.com](https://www.tapjoy.com/)    |
+|    MyTarget    | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://legal.my.com/us/mytarget/privacy/) |    [target.my.com](https://target.my.com/)    |
 
 ⚠️ Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
 
