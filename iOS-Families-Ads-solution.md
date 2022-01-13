@@ -23,3 +23,13 @@ Solution dependency can be installed/removed using `Solutions` section in `Asset
 |    Pangle    | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.pangleglobal.com/privacy/enduser-en) |    [pangleglobal.com](https://www.pangleglobal.com/)    |
 |    Tapjoy    | :heavy_minus_sign: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.tapjoy.com/legal/players/privacy-policy/) |    [tapjoy.com](https://www.tapjoy.com/)    |
 |    MyTarget    | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://legal.my.com/us/mytarget/privacy/) |    [target.my.com](https://target.my.com/)    |
+
+***
+> **What’s Next?**  
+> 
+> - Implement [App Tracking Transparency](App-Tracking-Transparency) request.
+> - Follow [Advanced integration](Advanced-integration) to add more ad partners to your project dependencies.
+> - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
+> - [Verify your integration](Verify-Integration)
+> - Please see the [Privacy section](Privacy-laws) for ensuring your application is compliant with privacy regulations.
+> - Initialize SDK via [Script](Initialize-SDK) or [Unity Editor](Manager-Ad-object).
