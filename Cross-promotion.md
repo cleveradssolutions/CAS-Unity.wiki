@@ -35,7 +35,6 @@ You can check the auto-generated `<queries>` after build in `Assets/Plugins/Andr
 ***
 > **What’s Next?**  
 > 
-> - Follow [Advanced integration](Advanced-integration) to add more ad partners to your project dependencies.
 > - [Verify your integration](Verify-Integration)
 > - Please see the [Privacy section](Privacy-laws) for ensuring your application is compliant with privacy regulations.
 > - Initialize SDK via [Script](Initialize-SDK) or [Unity Editor](Manager-Ad-object).
