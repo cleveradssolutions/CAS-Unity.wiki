@@ -9,14 +9,6 @@ CleverAdsSolutions enables you to access detailed information for each impressio
 |cpm|double|The Cost Per Mille estimated impressions of the ad in USD. The value accuracy is returned in the priceAccuracy property.|1.55|
 |priceAccuracy|PriceAccuracy|Accuracy of the CPM value. May return one of the following: <br>- Floor as minimum eCPMs;<br>- Bid is the exact and committed value per 1000 impressions;<br>- Undisclosed - When the demand source does not agree to disclose the payout of every impression.|PriceAccuracy.Floor|
 
-### Meta Data upon Showing the Ad
-All ad formats (Interstitial, Rewarded and Banner) provide you access to the `AdMetaData` object through their events APIs:
-```csharp
-manager.OnBannerAdOpening += ( metadata ) => {};
-manager.OnInterstitialAdOpening += ( metadata ) => {};
-manager.OnRewardedAdOpening += ( metadata ) => {};
-```
-
 ### Example
 The example below showcases how you can access these data on an Interstitial integration.  
 (The integration for Rewarded and Banners is similar)
