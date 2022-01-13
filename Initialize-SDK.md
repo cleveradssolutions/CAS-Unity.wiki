@@ -5,6 +5,7 @@ Implementation by [UnityEditor](Manager-Ad-object) | **Script C#**
 - [Initialize MediationManager](#initialize-mediationmanager)
 - [Always test with test ads](#always-test-with-test-ads)
 - [Subscribe to Ad Loading response](#subscribe-to-ad-loading-response)
+- [Retrieve the Version Number](#retrieve-the-version-number)
 ***
 
 # Initialize MediationManager
@@ -51,6 +52,13 @@ void OnEnable () {
     // Executed when AdType failed to load ad response with error message
     manager.OnFailedToLoadAd += CASFailedToLoad;
 }
+```
+
+## Retrieve the Version Number
+To programmatically retrieve the Unity Plugin and the native SDK version number at runtime, CAS provides the following strings:
+```cs
+string pluginVersion = CAS.MobileAds.wrapperVersion;
+string nativeSDKVersion = CAS.MobileAds.GetSDKVersion();
 ```
 
 ***
