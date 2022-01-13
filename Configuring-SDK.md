@@ -5,7 +5,6 @@
 - [Test Ad Mode](#test-ad-mode)
 - [Allowed ads types in app](#allowed-ads-types-in-app)
 - [Loading mode](#loading-mode)
-- [Audience Tagged](#audience-tagged)
 - [Execute events on Unity Thread](#execute-events-on-unity-thread)
 - [Impression Analytics collection](#impression-analytics-collection)
 ***
@@ -63,10 +62,6 @@ Change the Waterfall loading mode using the following method:
 ```c#
 CAS.MobileAds.settings.loadingMode = mode;
 ```
-
-## Audience Tagged
-Choose the audience your game is targeting.  
-The changing audience will change the availability of the mediation network dependency. Please follow the instructions provided in the settings window. 
 
 ## Execute events on Unity Thread
 Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread.
