@@ -116,5 +116,5 @@ Read more about [Network security configuration](https://developer.android.com/t
 ***
 > **What’s Next?**  
 >
-> - Add [Android solutions](Android-solutions) to project dependencies.
+> - Add one of the solutions in the project dependencies: [Optimal](Android-Optimal-solution) or [Families](Android-Families-solution).
 > - Make sure you are [Include iOS](Include-iOS) platform as well.
