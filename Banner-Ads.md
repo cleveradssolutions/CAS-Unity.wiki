@@ -19,11 +19,11 @@ Banner ads are rectangular image or text ads that occupy a spot on screen. They 
 
 This guide shows you how to integrate banner ads from CAS into a Unity app. In addition to code snippets and instructions, it also includes information about sizing banners properly.  
 
-> For easier ads integration using the Unity Editor, try the new [BannerAdObject](Banner-Ad-object).
-
 Enable Banner Ads (First switch) for your game in `Assets > CleverAdsSolutions > Settings` menu:  
 ![image](https://user-images.githubusercontent.com/22005013/149309079-a3f93150-fb13-422e-9b31-961eedcf7429.png)  
 Also enable `AdSize.MediumRectangle` (Second switch) if you want to use banner ads with MREC size. 
+
+> For easier ads integration using the Unity Editor, try the new [BannerAdObject](Banner-Ad-object).
 
 ## Ad size
 | Size in dp (WxH) |      Description     |    Availability    |  CASSize constant |
