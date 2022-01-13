@@ -25,6 +25,7 @@ Solution dependency can be installed/removed using `Solutions` section in `Asset
 ***
 > **What’s Next?**  
 > 
+> - Implement [App Tracking Transparency](App-Tracking-Transparency) request.
 > - Follow [Advanced integration](Advanced-integration) to add more ad partners to your project dependencies.
 > - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
 > - [Verify your integration](Verify-Integration)
