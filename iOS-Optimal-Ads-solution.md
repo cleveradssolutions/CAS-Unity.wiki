@@ -1,7 +1,7 @@
 > :zap: Before you start  
 > Make sure you have correctly [Include iOS](Include-iOS).
 
-> :zap:If your application is designed for a children's audience, then we advise you to pay attention to the [Families Solution](Android-Families-Ads-solution).
+> :zap:If your application is designed for a children's audience, then we advise you to pay attention to the [Families Solution](iOS-Families-Ads-solution).
 ***
 
 Solution dependency can be installed/removed using `Solutions` section in `Assets > CleverAdsSolutions > iOS Settings` window.
