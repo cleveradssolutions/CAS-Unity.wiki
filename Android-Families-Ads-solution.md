@@ -1,5 +1,8 @@
 > :zap: Before you start  
 > Make sure you have correctly [setup project settings](Project-Setup).
+***
+
+The Families solution designed for applications tagged at a children's audience.
 
 Solution dependency can be installed/removed using  
 `Solutions` section in `Assets > CleverAdsSolutions > Android Settings` window.
