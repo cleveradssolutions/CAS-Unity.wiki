@@ -8,9 +8,7 @@
   - [App set ID](#App-set-id)
 - [Apple Kids Category](#apple-kids-category)
 - [Advanced Integration](#advanced-integration)
-- [Additional instructions](#additional-instructions)
-  - [Facebook Audience Network](#facebook-audience-network)
-  - [Vungle Android](#vungle-android)
+- [Additional instructions](#additional-instructions): [Facebook Audience Network](#facebook-audience-network); [Vungle Android](#vungle-android) 
 ***
 This page shows you how to integrate CAS mediation network adapters in your app.  
 
@@ -25,6 +23,8 @@ The changing audience will change the availability of the mediation network depe
 - NotChildren - Audience over 12 years old only. There are no restrictions on ad filling.  
 
 Please follow the instructions provided in the settings window. 
+
+> Read more about [COPPA and EEA compliance](Privacy-Laws#coppa-and-eea-compliance).
 
 ## Solutions
 Clever Ads Solutions provide ready-made solutions for you to choose from.
