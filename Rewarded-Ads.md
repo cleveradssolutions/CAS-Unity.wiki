@@ -7,25 +7,29 @@ Implementation by [UnityEditor](Rewarded-Ad-object) | **Script C#**
 - [Show the Ad](#display-the-ad)
 - [Ad events](#ad-events)
 - [Allow Interstitial ads](#allow-interstitial-ads)
+- [Samples](#samples)
 ***
 
 Rewarded ads are ads that users have the option of interacting with in exchange for in-app rewards. 
 
 This guide shows you how to integrate rewarded ads into a Unity app.  
 
+Enable Rewarded Ads (Fourth switch) for your game in `Assets > CleverAdsSolutions > Settings` menu:  
+![image](https://user-images.githubusercontent.com/22005013/149313530-1687364f-911d-479d-bf2a-b7e80e5f0fa8.png)  
+
 > For easier ads integration using the Unity Editor, try the new [RewardedAdObject](Rewarded-Ad-object).
 
 ## Load an Ad
 By default, the auto-load ads mode is used and a load method does not need to be called.  
 If you use `LoadingManagerMode.Manual` then please call load before each show ad.  
-```c#
+```cs
 manager.LoadAd(AdType.Rewarded);
 ```
 > You can get a callback for the successful loading of the ads with using [OnLoadedAd](Initialize-SDK#subscribe-to-ad-loading-response) event.  
 
 ## Ad Availability
 You can ask for the ad availability directly by calling the following function:
-```c#
+```cs
 bool adLoaded = manager.IsReadyAd(AdType.Rewarded);
 ```
 
@@ -33,7 +37,7 @@ bool adLoaded = manager.IsReadyAd(AdType.Rewarded);
 Before displaying a rewarded ad to users, you must present the user with an explicit choice to view rewarded ad content in exchange for a reward. Rewarded ads must always be an opt-in experience.
 
 To display the ad, call the following method with `AdType.Rewarded`:
-```c#
+```cs
 manager.ShowAd(AdType.Rewarded);
 ```
 When you show a rewarded ad, you will subscribe to `OnRewardedAdCompleted` event to handle reward.
@@ -42,29 +46,29 @@ When you show a rewarded ad, you will subscribe to `OnRewardedAdCompleted` event
 ## Ad events
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
-```c#
+```cs
 void OnEnable () {
     ...
-    // Invoked when the ad is displayed.
+    // Called when the ad is displayed.
     manager.OnRewardedAdShown += () => Debug.Log("Rewarded ad shown");
-    // Invoked when the ad is failed to display.
+    // The same call as the `OnRewardedAdShown` but with `AdMetaData` about the impression. 
+    manager.OnRewardedAdOpening += (data) => Debug.Log("Rewarded ad " + data.ToString());
+    // Called when the ad is failed to display.
     manager.OnRewardedAdFailedToShow += (error) => Debug.LogError(error);
-    // Invoked when the user clicks on an Ad.
+    // Called when the user clicks on the Ad.
     manager.OnRewardedAdClicked += () => Debug.Log("Rewarded ad clicked");
-    // Invoked when a user should be rewarded for watching a video. 
+    // Called when the ad is completed.
     manager.OnRewardedAdCompleted += () => Debug.Log("The user earned the reward.");
-    // Executed when the ad is closed.
+    // Called when the ad is closed.
     manager.OnRewardedAdClosed += () => Debug.Log("Rewarded ad closed");
-    // The same call as OnRewardedAdShown, but with the information about the impression.
-    manager.OnRewardedAdOpening += (adMetaData) => Debug.Log("Rewarded ad opening with ad meta data");
 }
 ```
+> ⭐ Read more about event `OnRewardedAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+
 > ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
 
 ## Allow Interstitial ads
 Sometimes a situation occurs when filling Rewarded ads is not enough, in this case, you can allow the display of Interstitial ads to receiving a reward in any case.  
-Redirect rewarded video ad impressions to interstitial ads at higher cost per impression or rewarded ad not ready.  
-Disabled by default.  
 This option will compare ad cost and serve regular interstitial ads when rewarded video ads are expected to generate less revenue.  
 Interstitial Ads does not require to watch the video to the end, but the `OnRewardedAdCompleted` event will be invoked in any case.  
 
