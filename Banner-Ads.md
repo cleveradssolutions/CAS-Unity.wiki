@@ -21,6 +21,10 @@ This guide shows you how to integrate banner ads from CAS into a Unity app. In a
 
 > For easier ads integration using the Unity Editor, try the new [BannerAdObject](Banner-Ad-object).
 
+Enable Banner Ads (First switch) for your game in `Assets > CleverAdsSolutions > Settings` menu:  
+![image](https://user-images.githubusercontent.com/22005013/149309079-a3f93150-fb13-422e-9b31-961eedcf7429.png)  
+Also enable `AdSize.MediumRectangle` (Second switch) if you want to use banner ads with MREC size. 
+
 ## Ad size
 | Size in dp (WxH) |      Description     |    Availability    |  CASSize constant |
 |:----------------:|:--------------------:|:------------------:|:----------------:|
