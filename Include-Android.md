@@ -3,12 +3,12 @@
 
 - [Configure Gradle](#configure-gradle)
 - [Configure EDM4U](#configure-edm4u)
+- [Enable MultiDEX](#enable-multidex)
 - [AndroidManifest template](#androidmanifest-template)
 - [Update AndroidManifest permissions](#update-androidmanifest-permissions)
   - [Optional permissions](#optional-permissions)
   - [Included permissions in SDK](#included-permissions-in-sdk)
 - [Network security configuration](#network-security-configuration)
-- [Enable MultiDEX](#enable-multidex)
 
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
@@ -39,20 +39,19 @@ You can read more about fix Gradle plugin with support Android 11 on the [Androi
 
 In the Unity editor, select `Assets > External Dependency Manager > Android Resolver > Resolve`. The Unity External Dependency Manager library will append dependencies to `mainTemplate.gradle` of your Unity app.
 
+## Enable MultiDEX
+At times, including the CAS SDK may cause the 64K limit on methods that can be packaged in an Android dex file to be breached. This can happen if, for example, your app packs a lot of features for your users and includes substantive code to realize this.  
+If you would like to enable the MultiDEX support library, you can do so in the `Assets > CleverAdsSolutions > Android Settings` by following these instructions:
+- [x] MultiDEX enabled
+
+> You can read more about MultiDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).
+
 ## AndroidManifest template
 If you do not find the manifest file [Plugins/Android/AndroidManifest.xml](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/Plugins/Android/AndroidManifest.xml), you can take it from the example.  
 Or Unity 2019.3+ makes it possible to activate in `Player Settings > Publishing Settings > Build > Custom Main Manifest` checkmark.  
 
 ## Update AndroidManifest permissions
-Add the following permissions to your `Assets/Plugins/Android/AndroidManifest.xml` file inside the `<manifest>` tag but outside the `<application>` tag:
-```xml
-<manifest>
- <uses-permission android:name="android.permission.INTERNET" />
- <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
- <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
-</manifest>
-```
-### Optional permissions
+Add the optional permissions to your `Assets/Plugins/Android/AndroidManifest.xml` file inside the `<manifest>` tag but outside the `<application>` tag.  
 `VIBRATE` permission is used for certain ads that vibrate during play. This is a normal level permission, so this permission just needs to be defined in the manifest to enable this ad feature.
 ```xml
 <manifest>
@@ -113,13 +112,6 @@ Read more about [Network security configuration](https://developer.android.com/t
     </application>
 </manifest>
 ```
-
-## Enable MultiDEX
-At times, including the CAS SDK may cause the 64K limit on methods that can be packaged in an Android dex file to be breached. This can happen if, for example, your app packs a lot of features for your users and includes substantive code to realize this.  
-If you would like to enable the MultiDEX support library, you can do so in the `Assets > CleverAdsSolutions > Android Settings` by following these instructions:
-- [x] MultiDEX enabled
-
-> You can read more about MultiDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).
 
 ***
 > **What’s Next?**  
