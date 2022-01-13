@@ -1,31 +1,17 @@
 > :zap: Before you start  
 > Make sure you have correctly [setup project settings](Project-Setup).  
 
-[Settings to initialize mediation managers](#settings-to-initialize-mediation-managers)
-- [Test Ad Mode](#test-ad-mode)
 - [Manager Ids](#manager-ids)
+- [Test Ad Mode](#test-ad-mode)
 - [Allowed ads types in app](#allowed-ads-types-in-app)
-
-[General Ads settings](#general-ads-settings)
-- [Banner Size](#banner-size)
-- [Banner Refresh rate](#banner-refresh-rate)
-- [Interstitial impression interval](#interstitial-impression-interval)
-- [Allow Interstitial Ad when the cost of the Rewarded Ad is lower](#allow-interstitial-ad-when-the-cost-of-the-rewarded-ad-is-lower)
 - [Loading mode](#loading-mode)
-- [Debug log mode](#debug-log-mode)
-- [Analytics collection](#analytics-collection)
 - [Audience Tagged](#audience-tagged)
 - [Execute events on Unity Thread](#execute-events-on-unity-thread)
-- [Muted Ad sounds](#muted-ads-sounds)
+- [Impression Analytics collection](#impression-analytics-collection)
 ***
 
 In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to create and modify default settings for each native platform.  
 Also you can change some settings at runtime using `CAS.MobileAds.settings` singleton.
-
-# Settings to initialize mediation managers
-## Test Ad Mode
-The quickest way to testing is to enable Test Ad Mode. These ad are not associated with your account, so there's no risk of your account generating invalid traffic when using these ad units.  
-Read more about [Test ad mode](Enabling-test-ads).
 
 ## Manager Ids
 A `manager ID` is a unique ID number assigned to each of your ad placements when they're created in CAS.  
@@ -37,28 +23,13 @@ In a real app, it is important that you use your actual CAS manager ID.
 
 > If you're just looking to experiment with the SDK, though, you can use the **Test Ad Mode** above with any manager ID.  
 
+## Test Ad Mode
+The quickest way to testing is to enable Test Ad Mode. These ad are not associated with your account, so there's no risk of your account generating invalid traffic when using these ad units.  
+Read more about [Test ad mode](Enabling-test-ads).
+
 ## Allowed ads types in app
 To improve the performance of your application, we recommend that you only allow ad types that will actually be used in the application.  
-For example: `AdFlags.Banner | AdFlags.Interstitial` ad.  
-
-The processes of ad types can be disabled/enabled at any time using following method:
-```c#
-CAS.MobileAds.manager.SetEnableAd(adType, enabled);
-```
-
-# General Ads settings
-## Banner Size
-Select the [Banner Ad size](Banner-Ads#ad-size) to initialize.  
-
-## Banner Refresh rate
-An ad unit’s [automatic refresh rate](Banner-Ads##ad-refresh-rate) (in seconds) determines how often a new ad request is generated for that ad unit.  
-We recomended using refresh rate 30 seconds. However, you can choose any value you want longer than 10 seconds.  
-
-## Interstitial impression interval
-You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail. More about [Interstitial impression interval](Interstitial-Ads#interstitial-impression-interval).
-
-## Allow Interstitial Ad when the cost of the Rewarded Ad is lower
-The option will compare ad cost and serve regular interstitial ads when rewarded video ads are expected to generate less revenue or not ready. More about [Redirect to Interstitial Ad](Rewarded-Ads#allow-interstitial-ads).
+![image](https://user-images.githubusercontent.com/22005013/149309079-a3f93150-fb13-422e-9b31-961eedcf7429.png)  
 
 ## Loading mode
 Managing ad availability is not easy. Keeping a balance between maximum ad availability while minimizing waste (network calls - which may affect user experience and data usage - and calls to mediated networks APIs - which may negatively impact eCPM if their inventory never gets to be shown to a user) can turn out to be harder than expected. In fact, often, it is simply guess work as you cannot predict ahead of time when a user will reach a moment in your application or game where it makes sense to show an Interstitial or offer the possibility to watch a Rewarded ad.
@@ -93,24 +64,6 @@ Change the Waterfall loading mode using the following method:
 CAS.MobileAds.settings.loadingMode = mode;
 ```
 
-## Debug log mode
-The enabled Debug Mode will display a lot of useful information for debugging about the states of the sdk with tag `CAS`.   
-Disabling the Debug Mode may improve application performance.  
-Change the Debug Mode flag at any time using the following method:
-```c#
-CAS.MobileAds.settings.isDebugMode = enabled;
-```
-
-## Analytics collection
-If your application uses [Google Analytics (Firebase)](https://firebase.google.com/docs/analytics) then Clever Ads Solutions collects ad impressions and states to analytic.  
-Disabling analytics collection may save internet traffic and improve application performance.   
-> The Analytics collection has no effect on ad revenue.  
-
-Change the analytics collection flag at any time using the following method:
-```c#
-CAS.MobileAds.settings.analyticsCollectionEnabled = enabled;
-```
-
 ## Audience Tagged
 Choose the audience your game is targeting.  
 The changing audience will change the availability of the mediation network dependency. Please follow the instructions provided in the settings window. 
@@ -128,18 +81,21 @@ CAS.MobileAds.settings.isExecuteEventsOnUnityThread = enable;
 ```
 Disabled by default.  
 
-## Muted Ads Sounds
-Sounds in ads mute state.  
-Disabled by default.  
+## Impression Analytics collection
+If your application uses [Google Analytics (Firebase)](https://firebase.google.com/docs/analytics) then Clever Ads Solutions collects ad impressions and states to analytic.  
+Disabling analytics collection may save internet traffic and improve application performance.   
+> The Analytics collection has no effect on ad revenue.  
+
+Change the analytics collection flag at any time using the following method:
 ```c#
-CAS.MobileAds.settings.isMutedAdSounds = mute;
+CAS.MobileAds.settings.analyticsCollectionEnabled = enabled;
 ```
 
 ***
 > **What’s Next?**  
 > 
 > - Follow our integration guides:
->   - [Include Android](Include-Android) and add [Android solutions](Android-solutions)
->   - [Include iOS](Include-iOS) and add [iOS solutions](iOS-solutions)
+>   - [Include Android](Include-Android)
+>   - [Include iOS](Include-iOS)
 >   - [Advanced integration](Advanced-integration)
 >   - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
