@@ -90,7 +90,7 @@ CAS.MobileAds.settings.analyticsCollectionEnabled = enabled;
 > **What’s Next?**  
 > 
 > - Follow our integration guides:
+>   - [Preparing Mediated Networks](Preparing-Mediated-Networks)
 >   - [Include Android](Include-Android)
 >   - [Include iOS](Include-iOS)
->   - [Advanced integration](Advanced-integration)
 >   - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
