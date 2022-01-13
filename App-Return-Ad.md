@@ -4,8 +4,8 @@
 Implementation by [UnityEditor](Return-To-Play-Ad-Object) | **Script C#**
 - [Enable the ad](#enable-the-ad)
 - [Ad events](#ad-events)
-- [Disable the ad](#disable-the-ad)
 - [Skip next return](#skip-next-return)
+- [Disable the ad](#disable-the-ad)
 ***
 
 The Return Ads which is displayed once the user returns to your application after a certain period of time.  
@@ -35,16 +35,16 @@ void OnEnable () {
 ```
 > ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
 
-### Disable the ad
-When you no longer want to show ads to users after they return to the app, invoke the following method.
-```c#
-manager.SetAppReturnAdsEnabled(false);
-```
-
 ### Skip next return
 You can call this method when you intentionally redirect the user to another application (for example Google Play) and do not want them to see ads when they return to your application.
 ```c#
 manager.SkipNextAppReturnAds()
+```
+
+### Disable the ad
+When you no longer want to show ads to users after they return to the app, invoke the following method.
+```c#
+manager.SetAppReturnAdsEnabled(false);
 ```
 
 ***
