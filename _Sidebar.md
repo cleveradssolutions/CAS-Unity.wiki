@@ -2,12 +2,8 @@
 - [Project Setup](Project-Setup)  
 - [Configuring SDK](Configuring-SDK)
 - [Preparing Mediated Networks](Preparing-Mediated-Networks)
-- [Include Android](Include-Android)  
-  - [Optimal Ads solution](Android-Optimal-Ads-solution)
-  - [Families Ads solution](Android-Families-Ads-solution)
+- [Include Android](Include-Android)
 - [Include iOS](Include-iOS)  
-  - [Optimal Ads solution](iOS-Optimal-Ads-solution)
-  - [Families Ads solution](iOS-Families-Ads-solution)
   - [App Tracking Transparency](App-Tracking-Transparency)
 - [Cross Promotion](Cross-promotion) 
 
