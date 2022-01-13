@@ -67,5 +67,6 @@ If you add the `WKAppBoundDomains` key to your **Info.plist** file, the CAS SDK 
 ***
 > **What’s Next?**  
 >
-> - Add [iOS solutions](iOS-solutions) to project dependencies.
+> - Add one of the solutions in the project dependencies: [Optimal](iOS-Optimal-solution) or [Families](iOS-Families-solution).
+> - Implement [App Tracking Transparency](App-Tracking-Transparency) request.
 > - Make sure you are [Include Android](Include-Android) platform as well.
