@@ -17,6 +17,11 @@ Some mediation SDKs may already declare `AD_ID` permission in the SDK’s librar
 You must prevent the permission from getting merged into your app by including the following element in your manifest.
 To do this, just check `Remove permission to use Advertising ID` option in `Android Settings` window to remove the permission for all manifests.
 
+## App set ID
+Add dependency for [App set ID](https://developer.android.com/training/articles/app-set-id) for use cases such as reporting and fraud prevention instead of the Advertising ID.
+
+You can add App set ID dependency to your game in the `Android Settings > Advanced Integration` section.
+
 ## The Families Solution includes the following partner networks:
 |      Network     |       Banner       |    Interstitial    |      Rewarded      | Privacy Policy |       Home       |
 |:----------------:|:------------------:|:------------------:|:------------------:|----------------|:----------------:|
