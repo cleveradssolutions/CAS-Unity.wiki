@@ -8,12 +8,16 @@ Implementation by [UnityEditor](Interstitial-Ad-object) | **Script C#**
 - [Ad events](#ad-events)
 - [Interstitial impression interval](#interstitial-impression-interval)
 - [Some best practices](#some-best-practices)
+- [Samples](#samples)
 
 ***
 
 Interstitial ads are full-screen ads that cover the interface of their host app. They're typically displayed at natural transition points in the flow of an app, such as during the pause between levels in a game. When an app shows an interstitial ad, the user has the choice to either tap on the ad and continue to its destination or close it and return to the app.  
 
 This guide explains how to integrate interstitial ads into a Unity app.  
+
+Enable Interstitial Ads (Third switch) for your game in `Assets > CleverAdsSolutions > Settings` menu:  
+![image](https://user-images.githubusercontent.com/22005013/149312471-42e7e742-77dd-4eb9-9966-9b0e7def1872.png)  
 
 > For easier ads integration using the Unity Editor, try the new [InterstitialAdObject](Interstitial-Ad-object).
 
@@ -43,16 +47,20 @@ To further customize the behavior of your ad, you can hook into a number of even
 ```c#
 void OnEnable () {
     ...
-    // Executed when the ad is displayed.
+    // Called when the ad is displayed.
     manager.OnInterstitialAdShown += () => Debug.Log("Interstitial shown");
-    // Executed when the ad is failed to display.
+    // The same call as the `OnInterstitialAdShown` but with `AdMetaData` about the impression. 
+    manager.OnInterstitialAdOpening += (data) => Debug.Log("Interstitial Ad " + data.ToString());
+    // Called when the ad is failed to display.
     manager.OnInterstitialAdFailedToShow += (error) => Debug.LogError(error);
-    // Executed when the user clicks on an Ad.
+    // Called when the user clicks on the Ad.
     manager.OnInterstitialAdClicked += () => Debug.Log("Interstitial clicked");
-    // Executed when the ad is closed.
+    // Called when the ad is closed.
     manager.OnInterstitialAdClosed += () => Debug.Log("Interstitial closed");
 }
 ```
+> ⭐ Read more about event `OnInterstitialAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+
 > ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
 
 ## Interstitial impression interval
