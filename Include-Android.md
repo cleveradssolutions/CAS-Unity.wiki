@@ -116,5 +116,6 @@ Read more about [Network security configuration](https://developer.android.com/t
 ***
 > **What’s Next?**  
 >
-> - Add one of the solutions in the project dependencies: [Optimal](Android-Optimal-solution) or [Families](Android-Families-solution).
+> - [Preparing Mediated Networks](Preparing-Mediated-Networks)
 > - Make sure you are [Include iOS](Include-iOS) platform as well.
+> - [Verify your integration](Verify-Integration)
