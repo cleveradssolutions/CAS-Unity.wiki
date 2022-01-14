@@ -64,8 +64,8 @@ string nativeSDKVersion = CAS.MobileAds.GetSDKVersion();
 ***
 > **What’s Next?**  
 > 
-> - Please see the [Privacy section](Privacy-laws) for ensuring your application is compliant with privacy regulations.
 > - Follow our integration guides and implement our Ad Units:
 >   - [Banner Ads](Banner-Ads)
 >   - [Interstitial Ads](Interstitial-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
+> - Please see the [Privacy page](Privacy-laws) to learn how to ensure that your application complies with privacy regulations.
