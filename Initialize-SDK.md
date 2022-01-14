@@ -5,6 +5,7 @@ Implementation by [UnityEditor](Manager-Ad-object) | **Script C#**
 - [Initialize MediationManager](#initialize-mediationmanager)
 - [Always test with test ads](#always-test-with-test-ads)
 - [Subscribe to Ad Loading response](#subscribe-to-ad-loading-response)
+- [Ads processing](#ads-processing)
 - [Retrieve the Version Number](#retrieve-the-version-number)
 ***
 
@@ -48,13 +49,33 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
 The CAS Unity Plugin fires several events to inform you of ad availability and states.
 ```c#
 void OnEnable () {
-    ...
-    // Executed when AdType load ad response
-    manager.OnLoadedAd += CASLoaded;
-    // Executed when AdType failed to load ad response with error message
-    manager.OnFailedToLoadAd += CASFailedToLoad;
+  manager.OnLoadedAd += (adType) => {
+    // Called when `AdType` load ad response
+    Debug.Log(adType.ToString() + " Loaded");
+  };
+  manager.OnFailedToLoadAd += (adType, error) => {
+    // Called when <see cref="AdType"/> failed to load ad response with error message
+    Debug.Log(adType.ToString() + " Failed to Load with error " + error);
+  };
 }
 ```
+
+> ⚠️ Please for `AdType.Banner` use new ad size api [GetAdView(AdSize)](Banner-Ads#ad-events) instead with events `OnLoaded` and `OnFailed`.
+
+## Ads processing
+CAS have functionality to limit the processing of specific `AdType`.
+This can be useful when you need to improve application performance by turning off unused formats.  
+Or if you have determined that the user will no longer need to be shown ads.  
+The default ad type activity is selected in the [settings window](Configuring-SDK#allowed-ads-types-in-app).  
+However, the state can be changed after initialization using the following methods:
+```cs
+manager.SetEnabledAd(AdType.Interstitial, false);
+```
+> If processing is inactive then all calls to the selected ad type will fail with error `AdError.ManagerIsDisabled`.
+
+> ⚠️ Turning off the processing leads to the complete destruction of the ready ads from memory. And reactivation after destruction requires a new load of ads to memory.
+
+> The state will not be saved between sessions.
 
 ## Retrieve the Version Number
 To programmatically retrieve the Unity Plugin and the native SDK version number at runtime, CAS provides the following strings:
