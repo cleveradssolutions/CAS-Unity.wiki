@@ -33,6 +33,9 @@ Read more about [Test ad mode](Enabling-test-ads).
 To improve the performance of your application, we recommend that you only allow ad types that will actually be used in the application.  
 ![image](https://user-images.githubusercontent.com/22005013/149309079-a3f93150-fb13-422e-9b31-961eedcf7429.png)  
 
+Your choice helps us configuring mediation in the most effective way for you, depending on the chosen ad formats.  
+> See more about [Ads processing](Initialize-SDK#ads-processing) with Clever Ads Solutions.
+
 ## Loading mode
 Managing ad availability is not easy. Keeping a balance between maximum ad availability while minimizing waste (network calls - which may affect user experience and data usage - and calls to mediated networks APIs - which may negatively impact eCPM if their inventory never gets to be shown to a user) can turn out to be harder than expected. In fact, often, it is simply guess work as you cannot predict ahead of time when a user will reach a moment in your application or game where it makes sense to show an Interstitial or offer the possibility to watch a Rewarded ad.
 
