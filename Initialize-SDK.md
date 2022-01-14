@@ -65,7 +65,7 @@ void OnEnable () {
 ## Ads processing
 CAS have functionality to limit the processing of specific `AdType`.  
 This can be useful when you need to improve application performance by turning off unused formats.  
-Or if you have determined that the user will no longer need to be shown ads.  
+Or if you have determined that the user will no longer need to be shown ads, for example after purchase.   
 The default ad type activity is selected in the [settings window](Configuring-SDK#allowed-ads-types-in-app).  
 However, the state can be changed after initialization using the following methods:
 ```cs
