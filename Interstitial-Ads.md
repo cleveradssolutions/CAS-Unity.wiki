@@ -103,3 +103,4 @@ While increasing the frequency of interstitial ads in your app might seem like a
 > - Try another ad format:
 >   - [Banner Ads](Banner-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
+> - Please see the [Privacy page](Privacy-laws) to learn how to ensure that your application complies with privacy regulations.
