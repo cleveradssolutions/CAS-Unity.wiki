@@ -1,4 +1,6 @@
-This guide explains how to enable test ads in your ads integration. It's important to enable test ads during development so that you can click on them without charging CAS advertisers. If you click on too many ads without being in test mode, you risk your account being flagged for invalid activity.  
+This guide explains how to enable test ads in your ads integration. It's important to enable test ads during development so that you can click on them without charging CAS advertisers.
+
+⚠️ **Warning: If you test with live traffic**, some networks might flag this as fraudulent activity. You might also experience issues getting filled due to your waterfall configuration or the network’s targeting parameters. We strongly suggest that you test with live ads when you validate the integration.
 
 ## There are two ways to get test ads:
 - [Enable test ad mode](#enable-test-ad-mode).
