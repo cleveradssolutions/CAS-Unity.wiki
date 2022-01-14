@@ -6,7 +6,7 @@ Implementation by [UnityEditor](Interstitial-Ad-object) | **Script C#**
 - [Ad Availability](#ad-availability)
 - [Show the Ad](#display-the-ad)
 - [Ad events](#ad-events)
-- [Interstitial impression interval](#interstitial-impression-interval)
+- [Minimum interval between impressions](#minimum-interval-between-impressions)
 - [Muted Ads Sounds](#muted-ads-sounds)
 - [Some best practices](#some-best-practices)
 - [Samples](#samples)
