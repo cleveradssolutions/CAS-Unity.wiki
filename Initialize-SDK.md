@@ -30,15 +30,15 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
     void Start()
     {
         // Configure MobileAds.settings before initialize
-        MobileAds.BuildManager();
-        // Select first Manager Id from list in settings asset
-        builder.WithManagerIdAtIndex(0); 
-        // Add initialize listener
-        builder.WithInitListener((success, error) => {
-            // CAS manager initialization done
-        });
-        // Call Initialize method in any case to get IMediationManager instance
-        manager = builder.Initialize();
+        manager = MobileAds.BuildManager();
+           // Select first Manager Id from list in settings asset
+           .WithManagerIdAtIndex(0) 
+           // Add initialize listener
+           .WithInitListener((success, error) => {
+              // CAS manager initialization done
+           })
+           // Call Initialize method in any case to get IMediationManager instance
+           .Initialize();
     }
 }
 ```
