@@ -141,6 +141,7 @@ Add line to modify permission if you need:
 ***
 > **What’s Next?**  
 > 
+> - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
 > - [Verify your integration](Verify-Integration)
 > - Please see the [Privacy section](Privacy-laws) for ensuring your application is compliant with privacy regulations.
 > - Initialize SDK via [Script](Initialize-SDK) or [Unity Editor](Manager-Ad-object).
