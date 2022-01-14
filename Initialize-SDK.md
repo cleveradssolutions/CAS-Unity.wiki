@@ -30,7 +30,7 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
     void Start()
     {
         // Configure MobileAds.settings before initialize
-        manager = MobileAds.BuildManager();
+        manager = MobileAds.BuildManager()
            // Select first Manager Id from list in settings asset
            .WithManagerIdAtIndex(0) 
            // Add initialize listener
