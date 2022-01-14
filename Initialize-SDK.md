@@ -76,13 +76,14 @@ manager.SetEnabledAd(AdType.Interstitial, false);
 - The state will not be saved between sessions.
 
 ## Get the manager
-Feel free to call initialization again to get the manager:
+Feel free to call initialize again to get the manager when you've lost it:
 ```cs
 IMediationManager manager = 
   CAS.MobileAds.BuildManager()
        .WithManagerIdAtIndex(indexInList)
        .Initialize();
 ```
+Initialization will only occur if it is needed.
 
 ## Retrieve the Version Number
 To programmatically retrieve the Unity Plugin and the native SDK version number at runtime, CAS provides the following strings:
