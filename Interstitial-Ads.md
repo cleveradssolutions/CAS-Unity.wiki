@@ -64,21 +64,22 @@ void OnEnable () {
 
 > ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
 
-## Interstitial impression interval
+## Minimum interval between impressions
 You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail.
-> During interval after ad closed display attempts will fire event `OnInterstitialAdFailedToShow`.  
+That the interval starts only after the Interstitial Ad **closes** `OnInterstitialAdClosed`.  
+During interval after ad closed, display attempts will fire event `OnInterstitialAdFailedToShow` with `AdError.IntervalNotYetPassed`.  
 
 Change the interstitial ad impression interval using the following method:
 ```cs
 CAS.MobileAds.settings.interstitialInterval = interval;
 ```
-> ⭐ We recommend define the interstitial ad impression interval once before mediation manager is initialized to be able to override the value remotely via the web interface.
 
-That the interval starts only after the Interstitial Ad **closes** `OnInterstitialAdClosed`.  
 If you need to wait for a period of time after the start of the game or after showing a Rewarded Ad until next Interstitial Ad impression then please call the following method:
 ```cs
 CAS.MobileAds.settings.RestartInterstitialInterval();
 ```
+
+> ⭐ We recommend define the interstitial ad impression interval once before mediation manager is initialized to be able to override the value remotely via the web interface.
 
 ## Muted Ads Sounds
 Sounds in Interstitial and Rewarded ads mute state. Disabled by default.  
