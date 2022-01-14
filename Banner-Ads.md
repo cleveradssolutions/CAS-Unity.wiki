@@ -153,3 +153,4 @@ After calling `Dispose()`, you can use [GetAdView()](#ad-size) method to create 
 > - Try another ad format:
 >   - [Interstitial Ads](Interstitial-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
+> - Please see the [Privacy page](Privacy-laws) to learn how to ensure that your application complies with privacy regulations.
