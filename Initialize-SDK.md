@@ -41,6 +41,8 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
     }
 }
 ```
+> ⚠️ Do not initialize mediated advertising SDKs (CAS does that for you).  
+> Not following this step will result in noticeable integration issues.
 
 ## Subscribe to Ad Loading response
 The CAS Unity Plugin fires several events to inform you of ad availability and states.
