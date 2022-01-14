@@ -1,5 +1,5 @@
 > :zap: Before you start  
-> Make sure you have correctly [setup project settings](Project-Setup).  
+> Make sure you have correctly [setup project](Project-Setup).  
 
 - [Manager Ids](#manager-ids)
 - [Test Ad Mode](#test-ad-mode)
@@ -7,6 +7,9 @@
 - [Loading mode](#loading-mode)
 - [Execute events on Unity Thread](#execute-events-on-unity-thread)
 - [Impression Analytics collection](#impression-analytics-collection)
+- [Delay measurement of the Google SDK initialization](#delay-measurement-of-the-google-sdk-initialization)
+- [Auto check for CAS updates](#auto-check-for-cas-updates)
+- [Most popular country of users](#most-popular-country-of-users)
 ***
 
 In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to create and modify default settings for each native platform.  
@@ -85,6 +88,22 @@ Change the analytics collection flag at any time using the following method:
 ```c#
 CAS.MobileAds.settings.analyticsCollectionEnabled = enabled;
 ```
+
+## Delay measurement of the Google SDK initialization
+By default, the Google Mobile Ads SDK initializes app measurement and begins sending user-level event data to Google immediately when the app starts. This initialization behavior ensures you can enable AdMob user metrics without making additional code changes.
+
+However, if your app requires user consent before these events can be sent or you want increase start app performance, you can delay app measurement until CAS explicitly initialize the Mobile Ads SDK.
+
+To delay app measurement, just check option and CAS Unity plugin add the `<meta-data>` tag with `com.google.android.gms.ads.DELAY_APP_MEASUREMENT_INIT"` to `AndroidManifest.xml`.
+
+## Auto check for CAS updates
+CAS check for new versions of the unity plugin when opening the settings window. If a new version is found then you will be prompted to update the plugin.  
+You can disable the auto check update and use the `Check for Updated` button at the top of the settings window.
+
+## Most popular country of users
+CAS uses a mediation configuration caching system to handle unexpected situations.  
+You can select the country for which the configuration cache will be prepared in build resources.  
+The country must be specified by [ISO 3166-1 alpha-2 codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). 
 
 ***
 > **What’s Next?**  
