@@ -27,7 +27,7 @@ In a real app, it is important that you use your actual CAS manager ID.
 
 ## Test Ad Mode
 The quickest way to testing is to enable Test Ad Mode. These ad are not associated with your account, so there's no risk of your account generating invalid traffic when using these ad units.  
-Read more about [Test ad mode](Enabling-test-ads).
+> Read more about [Test ad mode](Enabling-test-ads).
 
 ## Allowed ads types in app
 To improve the performance of your application, we recommend that you only allow ad types that will actually be used in the application.  
