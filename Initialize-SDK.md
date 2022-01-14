@@ -63,7 +63,7 @@ void OnEnable () {
 > ⚠️ Please for `AdType.Banner` use new ad size api [GetAdView(AdSize)](Banner-Ads#ad-events) instead with events `OnLoaded` and `OnFailed`.
 
 ## Ads processing
-CAS have functionality to limit the processing of specific `AdType`.
+CAS have functionality to limit the processing of specific `AdType`.  
 This can be useful when you need to improve application performance by turning off unused formats.  
 Or if you have determined that the user will no longer need to be shown ads.  
 The default ad type activity is selected in the [settings window](Configuring-SDK#allowed-ads-types-in-app).  
@@ -71,11 +71,9 @@ However, the state can be changed after initialization using the following metho
 ```cs
 manager.SetEnabledAd(AdType.Interstitial, false);
 ```
-> If processing is inactive then all calls to the selected ad type will fail with error `AdError.ManagerIsDisabled`.
-
-> ⚠️ Turning off the processing leads to the complete destruction of the ready ads from memory. And reactivation after destruction requires a new load of ads to memory.
-
-> The state will not be saved between sessions.
+- If processing is inactive then all calls to the selected ad type will fail with error `AdError.ManagerIsDisabled`.  
+- ⚠️ Turning off the processing leads to the complete destruction of the ready ads from memory. And reactivation after destruction requires a new load of ads to memory.
+- The state will not be saved between sessions.
 
 ## Get the manager
 Feel free to call initialization again to get the manager:
