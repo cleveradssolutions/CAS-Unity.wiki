@@ -125,7 +125,7 @@ Vector2 adPositionInPixels = rect.position;
 
 ## Ad Refresh rate
 An ad unit’s automatic refresh rate (in seconds) determines how often a new ad request is generated for that ad unit.  
-We recomended using refresh rate 30 seconds. However, you can choose any value you want longer than 10 seconds.  
+We recommended using refresh rate 30 seconds. However, you can choose any value you want longer than 10 seconds.  
 > Ad requests should not be made when the device screen is turned off.  
 
 Change the banner automatic refresh rate using the following method:
