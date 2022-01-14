@@ -20,7 +20,7 @@ https://github.com/cleveradssolutions/CAS-Unity.git#2.6.1
 Open `YourProject/Packages/manifest.json` file in any text editor and add line in `dependencies` tag:
 ```json
 { "dependencies": {
-"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.5.3",
+"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.6.1",
 } }
 ```
 
