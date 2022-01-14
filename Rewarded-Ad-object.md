@@ -78,3 +78,4 @@ interstitial.Present();
 > - Follow our integration guides and implement our Ad Units:
 >   - [Banner Ads](Banner-Ad-object)
 >   - [Rewarded Ads](Rewarded-Ad-object)
+> - See the [Privacy page](Privacy-laws) to learn how to ensure that your application complies with privacy regulations.
