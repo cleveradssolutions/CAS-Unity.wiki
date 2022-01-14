@@ -8,7 +8,9 @@
   - [App set ID](#App-set-id)
 - [Apple Kids Category](#apple-kids-category)
 - [Advanced Integration](#advanced-integration)
-- [Additional instructions](#additional-instructions): [Facebook Audience Network](#facebook-audience-network); [Vungle Android](#vungle-android) 
+- [Additional instructions](#additional-instructions)
+  - [Facebook Audience Network](#facebook-audience-network)
+  - [Vungle Android Issue](#vungle-android-issue) 
 ***
 This page shows you how to integrate CAS mediation network adapters in your app.  
 
@@ -28,8 +30,9 @@ Please follow the instructions provided in the settings window.
 
 ## Solutions
 Clever Ads Solutions provide ready-made solutions for you to choose from.
-- An Optimal Ads Solutions contains a number of stable partner networks that are recommended for use in most applications.
-- A Families Ads Solutions designed for applications tagged at a children's audience.  
+- **An Optimal Ads Solutions** contains a number of stable partner networks that are recommended for use in most applications.  
+⚠️ The Optimal ads solution includes Facebook Audience Network and you should to implement [Facebook Data Processing Options](#facebook-audience-network).
+- **A Families Ads Solutions** designed for applications tagged at a children's audience.  
   - For Android (**A**), solution is fully compatible with apps in the [Google Families Ads Program](#google-families-ads-program), read more below.
   - For iOS (****), solution is not intended for apps in [Apple Kids Category](#apple-kids-category), read more below.
 Below in the table you can see which partners are included in the solutions.
@@ -56,6 +59,8 @@ Below in the table you can see which partners are included in the solutions.
 ⚠️ Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
 
 ## Google Families Ads Program
+> 🌟 If your application does not participate in Families Ads program, then you can safely skip steps Advertising ID and App set ID.  
+
 Google is focused on providing a great experience for families on Google Play and wants to help make sure that any ads served to children are appropriate and compliant with our policies. Review google ads and monetization policy in the [Developer Policy Center](https://play.google.com/about/families/ads-monetization/).  
 
 If your app's target audience includes children and serves ads using an ad SDK, you must use one of the ad SDKs below. The following ad SDKs have self-certified that their compliance with Play’s хFamilies Ads Program](https://play.google.com/about/monetization-ads/families-ads-program/) requirements.
@@ -120,7 +125,7 @@ CAS.ATTrackingStatus.Request((status) => {
 #### Facebook SDK Migration
 If your project uses the [Facebook Unity SDK](https://developers.facebook.com/docs/unity/change-log), you must be on version 11.0 or later for the MAX Facebook Audience Network adapter to function. To migrate from an older version of Facebook Unity SDK, delete the `Assets/FacebookSDK` directory, then download and re-import the latest version [here](https://developers.facebook.com/docs/unity/downloads).
 
-### Vungle Android
+### Vungle Android Issue
 [WRITE_EXTERNAL_STORAGE permission issue](https://support.vungle.com/hc/en-us/articles/360031895992).  
 "WRITE_EXTERNAL_STORAGE" is a permission we recommend to apply for, but it is not required.  
 If there is any conflict with your application, you can choose to remove or modify in `Assets/Plugins/Android/Androidmanifest.xml`.  
