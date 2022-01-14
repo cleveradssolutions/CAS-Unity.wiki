@@ -6,6 +6,7 @@ Implementation by [UnityEditor](Manager-Ad-object) | **Script C#**
 - [Always test with test ads](#always-test-with-test-ads)
 - [Subscribe to Ad Loading response](#subscribe-to-ad-loading-response)
 - [Ads processing](#ads-processing)
+- [Get the manager](#get-the-manager)
 - [Retrieve the Version Number](#retrieve-the-version-number)
 ***
 
@@ -28,9 +29,8 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
     IMediationManager manager;
     void Start()
     {
-        // Configure AdsSettings before initialize
-        CASInitSettings builder = MobileAds.BuildManager();
-        // Any changes CASInitSettings properties
+        // Configure MobileAds.settings before initialize
+        MobileAds.BuildManager();
         // Select first Manager Id from list in settings asset
         builder.WithManagerIdAtIndex(0); 
         // Add initialize listener
@@ -76,6 +76,15 @@ manager.SetEnabledAd(AdType.Interstitial, false);
 > ⚠️ Turning off the processing leads to the complete destruction of the ready ads from memory. And reactivation after destruction requires a new load of ads to memory.
 
 > The state will not be saved between sessions.
+
+## Get the manager
+Feel free to call initialization again to get the manager:
+```cs
+IMediationManager manager = 
+  CAS.MobileAds.BuildManager()
+       .WithManagerIdAtIndex(indexInList)
+       .Initialize();
+```
 
 ## Retrieve the Version Number
 To programmatically retrieve the Unity Plugin and the native SDK version number at runtime, CAS provides the following strings:
