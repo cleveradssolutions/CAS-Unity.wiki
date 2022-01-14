@@ -18,8 +18,8 @@ This guide shows you how to integrate banner ads into a Unity app. In addition t
 1. Add an GameObject to your scene using `GameObject > Create Empty` in the Unity Editor.
 2. Add Component `CleverAdsSolutions/Banner Ad Object` in the inspector to new GameObject.
 3. Select [Manager ID](Configuring-SDK#manager-ids) from settings asset for each runtime platform.
-4. Select [Ad position](Banner-Ads#ad-size)
-5. Select [Ad size](Banner-Ads#ad-position)
+4. Select [Ad position](Banner-Ads#ad-position)
+5. Select [Ad size](Banner-Ads#ad-size)
 6. Invoke `gameObject.SetActive(true)` method to show the banner ad.  
 
 ![image](https://user-images.githubusercontent.com/22005013/111324084-1fee3d00-8673-11eb-94a2-6cd2b6d001fd.png)
