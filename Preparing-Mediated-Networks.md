@@ -11,6 +11,7 @@
 - [Additional instructions](#additional-instructions)
   - [Facebook Audience Network](#facebook-audience-network)
   - [Vungle Android Issue](#vungle-android-issue) 
+  - [Yandex Metrica](#yandex-metrica)
 ***
 This page shows you how to integrate CAS mediation network adapters in your app.  
 
@@ -137,6 +138,9 @@ Add line to modify permission if you need:
 ```xml
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="replace"/>
 ```
+### Yandex Metrica
+Yandex App Metrics will be added along with Yandex Ads SDK.  
+See more about [High power consumption by App Metrica library](https://yandex.ru/dev/appmetrica/doc/mobile-sdk-dg/concepts/android-errors.html#android-errors__energy-consumption).
 
 ***
 > **What’s Next?**  
