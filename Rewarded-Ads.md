@@ -33,6 +33,7 @@ You can ask for the ad availability directly by calling the following function:
 ```cs
 bool adLoaded = manager.IsReadyAd(AdType.Rewarded);
 ```
+> ⚠️ We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnLoadedAd` event instead.
 
 ## Show the Ad
 Before displaying a rewarded ad to users, you must present the user with an explicit choice to view rewarded ad content in exchange for a reward. Rewarded ads must always be an opt-in experience.
