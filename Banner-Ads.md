@@ -59,7 +59,7 @@ You can ask for the ad availability directly by calling the following function:
 ```cs
 bool bannerLoaded = adView.isReady;
 ```
-
+> ⚠️ We don’t recommend waiting for `isReady` to change in an Update or Coroutine. This property call the native SDK and can affect the performance of your game. Subscribe to the `OnLoaded` event instead.
 ## Display the Ad
 The newly created `AdView` has an inactive state.  
 When you are ready to show the ad on the screen, simply call the following method:
