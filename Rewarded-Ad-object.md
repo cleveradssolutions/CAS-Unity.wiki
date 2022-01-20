@@ -18,7 +18,7 @@ This guide shows you how to integrate rewarded ads into a Unity app.
 2. Add Component `CleverAdsSolutions/Rewarded Ad Object` in the inspector to new GameObject.
 3. Select [Manager ID](Configuring-SDK#manager-ids) from settings asset for each runtime platform.
 4. Attach function to `OnReward` event to handle reward.
-5. Invoke `Present()` method to show the interstitial ad.  
+5. Invoke `Present()` method to show the rewarded video ad.  
 
 ![image](https://user-images.githubusercontent.com/22005013/111337539-d86dae00-867e-11eb-95ef-e11e7ed9f26c.png)
 
