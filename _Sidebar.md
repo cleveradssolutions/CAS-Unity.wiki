@@ -5,6 +5,7 @@
 - [Include Android](Include-Android)
 - [Include iOS](Include-iOS)  
   - [App Tracking Transparency](App-Tracking-Transparency)
+  - [AppStore data disclosure](https://github.com/cleveradssolutions/CAS-iOS/wiki/AppStore-data-disclosure)
 - [Cross Promotion](Cross-promotion) 
 
 ## Test Your Integration
