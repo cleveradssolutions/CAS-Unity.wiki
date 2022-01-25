@@ -5,7 +5,6 @@
 - [Solutions](#solutions)
 - [Google Families Ads Program](#google-families-ads-program)
   - [Advertising ID](#advertising-id)
-  - [App set ID](#App-set-id)
 - [Apple Kids Category](#apple-kids-category)
 - [Advanced Integration](#advanced-integration)
 - [Additional instructions](#additional-instructions)
@@ -74,11 +73,6 @@ The [advertising ID](https://support.google.com/googleplay/android-developer/ans
 With Android 12 many mediation partners are starting to include the `com.google.android.gms.permission.AD_ID` permission in the SDK’s library manifest but Families Policy, require that apps not use the Ad ID.  
 You must prevent the permission from getting merged into your app by including the following element in your manifest.  
 To do this, just check `Remove permission to use Advertising ID` option in `Android Settings` window to remove the permission for all manifests.
-
-### App set ID
-Add dependency for [App set ID](https://developer.android.com/training/articles/app-set-id) for use cases such as reporting and fraud prevention instead of the Advertising ID.
-
-You can add App set ID dependency to your game in the `Advanced Integration` section.
 
 ## Apple Kids Category
 [The Kids category](https://developer.apple.com/app-store/kids-apps/) on the App Store is a great way for people to easily find apps specifically designed for children ages 11 and under on iPhone, iPod touch, and iPad.  
