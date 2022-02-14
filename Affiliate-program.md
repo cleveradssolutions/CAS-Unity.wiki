@@ -5,7 +5,7 @@ Add the [Firebase Unity SDK](https://firebase.google.com/docs/unity/setup#prereq
 ## Collect user loss analytics
 To collect user loss analytics, you need to add the following script to the project.  
 The script automatically sends the transition to a new scene.  
-If your game has a single game scene, call a `ProgressAnalytics.Transition()` method with more information about the user's current progress.
+If your game has a single game scene, call a `UserProgressAnalytics.Send()` method with more information about the user's current progress.
 ```cs
 using UnityEngine;
 using UnityEngine.SceneManagement;
