@@ -48,16 +48,14 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
 ## Subscribe to Ad Loading response
 The CAS Unity Plugin fires several events to inform you of ad availability and states.
 ```c#
-void OnEnable () {
-  manager.OnLoadedAd += (adType) => {
+manager.OnLoadedAd += (adType) => {
     // Called when `AdType` load ad response
     Debug.Log(adType.ToString() + " Loaded");
-  };
-  manager.OnFailedToLoadAd += (adType, error) => {
+};
+manager.OnFailedToLoadAd += (adType, error) => {
     // Called when <see cref="AdType"/> failed to load ad response with error message
     Debug.Log(adType.ToString() + " Failed to Load with error " + error);
-  };
-}
+};
 ```
 
 > ⚠️ Please for `AdType.Banner` use new ad size api [GetAdView(AdSize)](Banner-Ads#ad-events) instead with events `OnLoaded` and `OnFailed`.
