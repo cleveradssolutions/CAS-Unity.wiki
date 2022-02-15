@@ -76,19 +76,17 @@ adView.SetActive(false);
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
 ```cs
-void OnEnable () {
-    // Called when the ad loaded and ready to present.
-    adView.OnLoaded += (view) => Debug.Log("Banner Ad Loaded");
-    // Сalled when an error occurred with the ad.
-    adView.OnFailed += (view, error) => Debug.Log("Banner Ad Failed with error: " + error.ToString());
+// Called when the ad loaded and ready to present.
+adView.OnLoaded += (view) => Debug.Log("Banner Ad Loaded");
+// Сalled when an error occurred with the ad.
+adView.OnFailed += (view, error) => Debug.Log("Banner Ad Failed with error: " + error.ToString());
 
-    // Called when the ad view did present for user with `AdMetaData` about the impression.
-    adView.OnPresented += (view, data) => Debug.Log("Banner Ad " + data.ToSting());
-    // Called when the user clicks on the Ad.
-    adView.OnClicked += (view) => Debug.Log("Banner Ad clicked");
-    // Called when the ad view did hidden from user.
-    adView.OnHidden += (view) => Debug.Log("Banner Ad hidden from screen");
-}
+// Called when the ad view did present for user with `AdMetaData` about the impression.
+adView.OnPresented += (view, data) => Debug.Log("Banner Ad " + data.ToSting());
+// Called when the user clicks on the Ad.
+adView.OnClicked += (view) => Debug.Log("Banner Ad clicked");
+// Called when the ad view did hidden from user.
+adView.OnHidden += (view) => Debug.Log("Banner Ad hidden from screen");
 ```
 > ⭐ Read more about event `OnPresented` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
