@@ -49,21 +49,18 @@ When you show a rewarded ad, you will subscribe to `OnRewardedAdCompleted` event
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
 ```cs
-void OnEnable () {
-    ...
-    // Called when the ad is displayed.
-    manager.OnRewardedAdShown += () => Debug.Log("Rewarded ad shown");
-    // The same call as the `OnRewardedAdShown` but with `AdMetaData` about the impression. 
-    manager.OnRewardedAdOpening += (data) => Debug.Log("Rewarded ad " + data.ToString());
-    // Called when the ad is failed to display.
-    manager.OnRewardedAdFailedToShow += (error) => Debug.LogError(error);
-    // Called when the user clicks on the Ad.
-    manager.OnRewardedAdClicked += () => Debug.Log("Rewarded ad clicked");
-    // Called when the ad is completed.
-    manager.OnRewardedAdCompleted += () => Debug.Log("The user earned the reward.");
-    // Called when the ad is closed.
-    manager.OnRewardedAdClosed += () => Debug.Log("Rewarded ad closed");
-}
+// Called when the ad is displayed.
+manager.OnRewardedAdShown += () => Debug.Log("Rewarded ad shown");
+// The same call as the `OnRewardedAdShown` but with `AdMetaData` about the impression. 
+manager.OnRewardedAdOpening += (data) => Debug.Log("Rewarded ad " + data.ToString());
+// Called when the ad is failed to display.
+manager.OnRewardedAdFailedToShow += (error) => Debug.LogError(error);
+// Called when the user clicks on the Ad.
+manager.OnRewardedAdClicked += () => Debug.Log("Rewarded ad clicked");
+// Called when the ad is completed.
+manager.OnRewardedAdCompleted += () => Debug.Log("The user earned the reward.");
+// Called when the ad is closed.
+manager.OnRewardedAdClosed += () => Debug.Log("Rewarded ad closed");
 ```
 > ⭐ Read more about event `OnRewardedAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
