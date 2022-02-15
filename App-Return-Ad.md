@@ -21,17 +21,14 @@ manager.SetAppReturnAdsEnabled(true);
 ### Ad events
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 ```c#
-void OnEnable () {
-    ...
-    // Executed when the ad is displayed.
-    manager.OnAppReturnAdShown += () => Debug.Log("App return ad shown");
-    // Executed when the ad is failed to display.
-    manager.OnAppReturnAdFailedToShow += (error) => Debug.LogError(error);
-    // Executed when the user clicks on an Ad.
-    manager.OnAppReturnAdClicked += () => Debug.Log("App return ad clicked");
-    // Executed when the ad is closed.
-    manager.OnAppReturnAdClosed += () => Debug.Log("App return ad closed");
-}
+// Executed when the ad is displayed.
+manager.OnAppReturnAdShown += () => Debug.Log("App return ad shown");
+// Executed when the ad is failed to display.
+manager.OnAppReturnAdFailedToShow += (error) => Debug.LogError(error);
+// Executed when the user clicks on an Ad.
+manager.OnAppReturnAdClicked += () => Debug.Log("App return ad clicked");
+// Executed when the ad is closed.
+manager.OnAppReturnAdClosed += () => Debug.Log("App return ad closed");
 ```
 > ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
 
