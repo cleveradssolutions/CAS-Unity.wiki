@@ -47,19 +47,16 @@ manager.ShowAd(AdType.Interstitial);
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
 ```cs
-void OnEnable () {
-    ...
-    // Called when the ad is displayed.
-    manager.OnInterstitialAdShown += () => Debug.Log("Interstitial shown");
-    // The same call as the `OnInterstitialAdShown` but with `AdMetaData` about the impression. 
-    manager.OnInterstitialAdOpening += (data) => Debug.Log("Interstitial Ad " + data.ToString());
-    // Called when the ad is failed to display.
-    manager.OnInterstitialAdFailedToShow += (error) => Debug.LogError(error);
-    // Called when the user clicks on the Ad.
-    manager.OnInterstitialAdClicked += () => Debug.Log("Interstitial clicked");
-    // Called when the ad is closed.
-    manager.OnInterstitialAdClosed += () => Debug.Log("Interstitial closed");
-}
+// Called when the ad is displayed.
+manager.OnInterstitialAdShown += () => Debug.Log("Interstitial shown");
+// The same call as the `OnInterstitialAdShown` but with `AdMetaData` about the impression. 
+manager.OnInterstitialAdOpening += (data) => Debug.Log("Interstitial Ad " + data.ToString());
+// Called when the ad is failed to display.
+manager.OnInterstitialAdFailedToShow += (error) => Debug.LogError(error);
+// Called when the user clicks on the Ad.
+manager.OnInterstitialAdClicked += () => Debug.Log("Interstitial clicked");
+// Called when the ad is closed.
+manager.OnInterstitialAdClosed += () => Debug.Log("Interstitial closed");
 ```
 > ⭐ Read more about event `OnInterstitialAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
