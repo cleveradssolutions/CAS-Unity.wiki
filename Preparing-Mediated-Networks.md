@@ -8,7 +8,7 @@
 - [Apple Kids Category](#apple-kids-category)
 - [Advanced Integration](#advanced-integration)
 - [Additional instructions](#additional-instructions)
-  - [Facebook Audience Network](#facebook-audience-network)
+  - [Meta Audience Network](#meta-audience-network)
   - [Vungle Android Issue](#vungle-android-issue) 
   - [Yandex Metrica](#yandex-metrica)
 ***
@@ -53,7 +53,7 @@ Below in the table you can see which partners are included in the solutions.
 | [Mintegral](https://www.mintegral.com/) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | **A** :heavy_minus_sign: / **** :white_check_mark: | [Privacy Policy](https://www.mintegral.com/en/privacy/) |
 | [Pangle](https://www.pangleglobal.com/) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | **A** :heavy_minus_sign: / **** :white_check_mark: | [Privacy Policy](https://www.pangleglobal.com/privacy/enduser-en) |
 | [Tapjoy](https://www.tapjoy.com/) | :heavy_minus_sign: | :white_check_mark: | :white_check_mark: | :white_check_mark: | **A** :heavy_minus_sign: / **** :white_check_mark: | [Privacy Policy](https://www.tapjoy.com/legal/players/privacy-policy/) |
-| [Facebook AN](https://www.facebook.com/business/marketing/audience-network) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :heavy_minus_sign: | [Privacy Policy](https://developers.facebook.com/docs/audience-network/policy/) |
+| [Meta AN](https://www.facebook.com/business/marketing/audience-network) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :heavy_minus_sign: | [Privacy Policy](https://developers.facebook.com/docs/audience-network/policy/) |
 | [Yandex Ads](https://yandex.com/dev/mobile-ads/) | :white_check_mark: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | [Privacy Policy](https://yandex.com/legal/mobileads_sdk_agreement/) |
 
 ⚠️ Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
@@ -84,12 +84,12 @@ CAS do not support a ready solution for Kids Category, but feel free to add Kido
 Advanced integration makes it possible to choose any variations of mediation networks.
 Feel free not to use ready-made solutions, and choose which mediated ad networks you want to integrate by checking the boxes in `Advanced Integration` section of settings window.
 
-## Additional instructions
+# Additional instructions
 Some networks require additional steps to comply with policies or to correct known issues.
 
-### Facebook Audience Network
-#### Facebook Data Processing Options for Users in California
-For information about how to implement Facebook’s Limited Data Use flag in California, visit [Facebook’s developer documentation](https://developers.facebook.com/docs/marketing-apis/data-processing-options).  
+## Meta Audience Network
+### Meta Data Processing Options for Users in California
+For information about how to implement Meta Limited Data Use flag in California, visit [Meta developer documentation](https://developers.facebook.com/docs/marketing-apis/data-processing-options).  
 CAS provide an alternative way of pass `FBAdSettings.setDataProcessingOptions` flags using `MediationExtras.facebookDataProcessing` with values:
 - `""` to explicitly not enable Limited Data Use (LDU) mode
 - `"LDU"` to enable LDU mode using geolocation
@@ -102,8 +102,8 @@ CAS.MobileAds.BuildManager()
     ... //Other parameters
     .Initialize();
 ```
-#### iOS Advertising Tracking Enabled for Audience Network
-Implement the [setAdvertiserTrackingEnabled](https://developers.facebook.com/docs/audience-network/setting-up/platform-setup/ios/advertising-tracking-enabled) flag, irrespective of the use of mediation, to inform Facebook whether to use the data to deliver personalized ads.  
+### iOS Advertising Tracking Enabled for Audience Network
+Implement the [setAdvertiserTrackingEnabled](https://developers.facebook.com/docs/audience-network/setting-up/platform-setup/ios/advertising-tracking-enabled) flag, irrespective of the use of mediation, to inform Meta whether to use the data to deliver personalized ads.  
 CAS provide an alternative way of pass `FBAdSettings.setAdvertiserTrackingEnabled` flags using `MediationExtras.facebookAdvertiserTracking`.  
 - Value `"1"` flag to inform Audience Network to use the data to deliver personalized ads in line with your own legal obligations, platform terms, and commitments you’ve made to your users.
 - Value `"0"` flag to inform Audience Network to not be able to deliver personalized ads.
@@ -117,10 +117,33 @@ CAS.ATTrackingStatus.Request((status) => {
 ```
 > ⭐ This functionality is for iOS only and will not have any effect on Android.
 
-#### Facebook SDK Migration
+### Facebook SDK Migration
 If your project uses the [Facebook Unity SDK](https://developers.facebook.com/docs/unity/change-log), you must be on version 11.0 or later for the MAX Facebook Audience Network adapter to function. To migrate from an older version of Facebook Unity SDK, delete the `Assets/FacebookSDK` directory, then download and re-import the latest version [here](https://developers.facebook.com/docs/unity/downloads).
 
-### Vungle Android Issue
+### Network security configuration
+The Audience Network Android SDK use `127.0.0.1` (localhost) as a caching proxy to cache media files in the SDK. Since Android 9, cleartext traffic (unencrypted HTTP) will be blocked by default, which will affect the functionality of media caching of the SDK and could affect user experience and ads revenue.  
+> Read more on [Meta developers documentation](https://developers.facebook.com/docs/audience-network/android-network-security-config/)  
+
+1. Create `Plugins/Android/res/xml/network_security_config.xml` file, add `base-config` tag with sets `cleartextTrafficPermitted` attribute to `true`:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">127.0.0.1</domain>
+    </domain-config>
+</network-security-config>
+```
+2. Add the `network_security_config.xml` file to your `Assets/Plugins/Android/AndroidManifest.xml`:
+```xml
+<manifest>
+    <application 
+		...
+        android:networkSecurityConfig="@xml/network_security_config">
+    </application>
+</manifest>
+```
+
+## Vungle Android Issue
 [WRITE_EXTERNAL_STORAGE permission issue](https://support.vungle.com/hc/en-us/articles/360031895992).  
 "WRITE_EXTERNAL_STORAGE" is a permission we recommend to apply for, but it is not required.  
 If there is any conflict with your application, you can choose to remove or modify in `Assets/Plugins/Android/Androidmanifest.xml`.  
@@ -132,7 +155,7 @@ Add line to modify permission if you need:
 ```xml
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="replace"/>
 ```
-### Yandex Metrica
+## Yandex Metrica
 Yandex App Metrics will be added along with Yandex Ads SDK.  
 See more about [High power consumption by App Metrica library](https://yandex.ru/dev/appmetrica/doc/mobile-sdk-dg/concepts/android-errors.html#android-errors__energy-consumption).
 
