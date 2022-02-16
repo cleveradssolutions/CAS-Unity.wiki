@@ -8,7 +8,6 @@
 - [Update AndroidManifest permissions](#update-androidmanifest-permissions)
   - [Optional permissions](#optional-permissions)
   - [Included permissions in SDK](#included-permissions-in-sdk)
-- [Network security configuration](#network-security-configuration)
 
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
@@ -81,35 +80,6 @@ To remove a specific embedded permission (for example, ACCESS_COARSE_LOCATION), 
 <manifest>
   <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" tools:node="remove" />
   <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove"/>
-</manifest>
-```
-
-## Network security configuration
-Android 9.0 (API 28) blocks cleartext (non-HTTPS) traffic by default, which can prevent ads from serving correctly.  
-Read more about [Network security configuration](https://developer.android.com/training/articles/security-config)  
-
-1. Create `Plugins/Android/res/xml/network_security_config.xml` file, add `base-config` tag with sets `cleartextTrafficPermitted` attribute to `true`:
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<network-security-config>
-    <base-config cleartextTrafficPermitted="true">
-        <trust-anchors>
-            <certificates src="system" />
-            <certificates src="user" />
-        </trust-anchors>
-    </base-config>
-    <domain-config cleartextTrafficPermitted="true">
-        <domain includeSubdomains="true">127.0.0.1</domain>
-    </domain-config>
-</network-security-config>
-```
-2. Add the `network_security_config.xml` file to your `Assets/Plugins/Android/AndroidManifest.xml`:
-```xml
-<manifest>
-    <application 
-		...
-        android:networkSecurityConfig="@xml/network_security_config">
-    </application>
 </manifest>
 ```
 
