@@ -51,20 +51,34 @@ CAS.MobileAds.settings.userCCPAStatus = CCPAStatus.Undefined;
 ##  COPPA and EEA Compliance
 This documentation is provided for additional compliance with the [Children’s Online Privacy Protection Act (COPPA)](https://www.ftc.gov/tips-advice/business-center/privacy-and-security/children%27s-privacy). Publishers may designate all inventory within their applications as being child-directed or as COPPA-applicable though our UI. Publishers who have knowledge of specific individuals as being COPPA-applicable should make use of the API discussed below to inform CAS and all downstream consumers of this information.  
 
-You can mark your ad requests to receive treatment for users in the European Economic Area (EEA) under the age of consent. This feature is designed to help facilitate compliance with the General Data Protection Regulation (GDPR). Note that you may have other legal obligations under GDPR. Please review the European Union’s guidance and consult with your own legal counsel. Please remember that CAS tools are designed to facilitate compliance and do not relieve any particular publisher of its obligations under the law.
-
-To indicate that your content treated as child-directed for purposes of COPPA or receive treatment for users in the European Economic Area (EEA) under the age of consent use: 
+### Audience.Children
+Audiences under the age of 13 who subject of COPPA.  
 ```c#
 CAS.MobileAds.settings.taggedAudience = Audience.Children;
 ```
-To indicate that your content treated as **not** child-directed use:
+When using this feature, a Tag For Users under the Age of Consent in Europe (TFUA) parameter will be included in the ad request.  
+Also the state of GDPR and CCPA will be overridden automatically to `ConsentStatus.Denied` and `CCPAStatus.OptOutSale`.  
+
+It also allows application to comply with the Google Play Families Policy requirements:
+ - Ads displayed to those users do not involve interest-based advertising or remarketing;
+ - Ads displayed to those users present content that is appropriate for children;
+ - Ads displayed to those users follow the Families ad format requirements;
+ - Compliance with all applicable legal regulations and industry standards relating to advertising to children.
+
+### Audience.NotChildren
+Audiences over the age of 13 NOT subject to the restrictions of child protection laws.
 ```c#
 CAS.MobileAds.settings.taggedAudience = Audience.NotChildren;
 ```
-By default, the audience is unknown and the mediation ad network will work as usual. For reset state:
+
+### Audience.Mixed
+The user's age has not been determined.
 ```c#
 CAS.MobileAds.settings.taggedAudience = Audience.Mixed;
 ```
+If your app's target age groups include both children and older audiences, any ads that may be shown to children must comply with Google Play's Families Ads Program.  
+A neutral age screen must be implemented so that any ads not suitable for children are only shown to older audiences.  
+A neutral age screen is a mechanism to verify a user's age in a way that doesn't encourage them to falsify their age and gain access to areas of your app that aren't designed for children, for example, an age gate.
 
 ## User Consent module
 Every application, except for children, must make certain disclosures to users in the European Economic Area (EEA) along with the UK and obtain their consent to use cookies or other local storage, where legally required, and to use personal data (such as AdID) to serve ads. This policy reflects the requirements of the EU ePrivacy Directive and the General Data Protection Regulation (GDPR).  
