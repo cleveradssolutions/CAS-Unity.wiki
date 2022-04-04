@@ -8,7 +8,6 @@
 - [Apple Kids Category](#apple-kids-category)
 - [Advanced Integration](#advanced-integration)
 - [Additional instructions](#additional-instructions)
-  - [AdMob Consent for cookies](#admob-consent-for-cookies)
   - [Meta Audience Network](#meta-audience-network)
   - [Yandex Metrica](#yandex-metrica)
 ***
@@ -86,15 +85,6 @@ Feel free not to use ready-made solutions, and choose which mediated ad networks
 
 # Additional instructions
 Some networks require additional steps to comply with policies or to correct known issues.
-
-## AdMob Consent for cookies
-If your app has special requirements, you can set the optional SharedPreferences `gad_has_consent_for_cookies`.  
-The Google Mobile Ads SDK will enable [limited ads (LTD)](https://support.google.com/admob/answer/10105530) when the `gad_has_consent_for_cookies` preference is set to zero.
-```java
-SharedPreferences sharedPreferences =
-  PreferenceManager.getDefaultSharedPreferences(context);
-sharedPreferences.edit().putInt("gad_has_consent_for_cookies", 0).apply();
-```
 
 ## Meta Audience Network
 ### Meta Data Processing Options for Users in California
