@@ -2,7 +2,7 @@ This guide is for publishers who want to monetize an Unity app with [Clever Ads 
 
 Prerequisites:
 - Unity Editor version
-  - 2017.4, 2018.4, 2019, 2020.1
+  - 2018.4, 2019, 2020, 2021.2
 - Android
   - Minimum API Level: 4.4 (API level 19)
   - Target API Level: 10.0 (API level 29) or higher
