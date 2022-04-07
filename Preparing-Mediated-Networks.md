@@ -30,7 +30,7 @@ Please follow the instructions provided in the settings window.
 ## Solutions
 Clever Ads Solutions provide ready-made solutions for you to choose from.
 - **An Optimal Ads Solutions** contains a number of stable partner networks that are recommended for use in most applications.  
-⚠️ The Optimal ads solution includes Facebook Audience Network and you should to implement [Facebook Data Processing Options](#facebook-audience-network).
+⚠️ The Optimal ads solution includes Facebook Audience Network and you should to implement [Meta Processing Options](#meta-audience-network).
 - **A Families Ads Solutions** designed for applications tagged at a children's audience.  
   - For Android (**A**), solution is fully compatible with apps in the [Google Families Ads Program](#google-families-ads-program), read more below.
   - For iOS (****), solution is not intended for apps in [Apple Kids Category](#apple-kids-category), read more below.
@@ -53,7 +53,8 @@ Below in the table you can see which partners are included in the solutions.
 | [Pangle](https://www.pangleglobal.com/) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | **A** :heavy_minus_sign: / **** :white_check_mark: | [Privacy Policy](https://www.pangleglobal.com/privacy/enduser-en) |
 | [Tapjoy](https://www.tapjoy.com/) | :heavy_minus_sign: | :white_check_mark: | :white_check_mark: | :white_check_mark: | **A** :heavy_minus_sign: / **** :white_check_mark: | [Privacy Policy](https://www.tapjoy.com/legal/players/privacy-policy/) |
 | [Meta AN](https://www.facebook.com/business/marketing/audience-network) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :heavy_minus_sign: | [Privacy Policy](https://developers.facebook.com/docs/audience-network/policy/) |
-| [Yandex Ads](https://yandex.com/dev/mobile-ads/) | :white_check_mark: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | [Privacy Policy](https://yandex.com/legal/mobileads_sdk_agreement/) |
+| [Yandex Ads](https://yandex.com/dev/mobile-ads/) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :heavy_minus_sign: | :heavy_minus_sign: | [Privacy Policy](https://yandex.com/legal/mobileads_sdk_agreement/) |
+| [Chartboost](https://www.chartboost.com) | :white_check_mark: | :white_check_mark: | :white_check_mark: | :heavy_minus_sign: | :heavy_minus_sign: | [Privacy Policy](https://www.cookiebot.com/en/privacy-policy-generator-gdpr/) |
 
 ⚠️ Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
 
