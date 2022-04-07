@@ -4,11 +4,11 @@ Prerequisites:
 - Unity Editor version
   - 2018.4, 2019, 2020, 2021.2
 - Android
-  - Minimum API Level: 4.4 (API level 19)
-  - Target API Level: 10.0 (API level 29) or higher
+  - Minimum API Level: 19
+  - Target API Level: 30
   - Gradle 3.4.3 or higher
 - iOS
-  - XCode version 12.5 or higher
+  - XCode version 13.0 or higher
   - iOS version 10 or higher
   - Cocoapods 1.10 or higher
 
