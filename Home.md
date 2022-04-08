@@ -5,7 +5,7 @@ Prerequisites:
   - 2018.4, 2019, 2020, 2021.2
 - Android
   - Minimum API Level: 19
-  - Target API Level: 30
+  - Target API Level: 31
   - Gradle 3.4.3 or higher
 - iOS
   - XCode version 13.0 or higher
