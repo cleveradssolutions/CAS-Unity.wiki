@@ -33,8 +33,9 @@ Open `YourProject/Packages/manifest.json` file in any text editor and add line i
 
 ## Add the External Dependency Manager for Unity  
 The CAS Unity plugin is distributed with the [External Dependency Manager for Unity](https://github.com/googlesamples/unity-jar-resolver#external-dependency-manager-for-unity) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.
-   1. Download latest [external-dependency-manager.unitypackage](https://github.com/googlesamples/unity-jar-resolver/blob/master/external-dependency-manager-latest.unitypackage).
-   2. Import .unitypackage to your project.
+1. Download latest [external-dependency-manager.unitypackage](https://github.com/googlesamples/unity-jar-resolver/blob/master/external-dependency-manager-latest.unitypackage).
+2. In your open Unity project, navigate to `Assets > Import Package > Custom Package`.
+3. In the `Import Unity Package` window, make sure all of the files are selected and click **Import**.
 
 ***
 > **What’s Next?**  
