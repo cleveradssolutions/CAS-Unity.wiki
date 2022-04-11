@@ -19,9 +19,11 @@ https://github.com/cleveradssolutions/CAS-Unity.git#2.7.1
 ### Option 2 Modify `manifest.json`
 Open `YourProject/Packages/manifest.json` file in any text editor and add line in `dependencies` tag:
 ```json
-{ "dependencies": {
+{ 
+"dependencies": {
 "com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.7.1",
-} }
+} 
+}
 ```
 
 ### Option 3 Manual import unity package
