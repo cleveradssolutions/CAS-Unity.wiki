@@ -3,6 +3,7 @@
 - [Configuring SDK](Configuring-SDK)
 - [Preparing Mediated Networks](Preparing-Mediated-Networks)
 - [Include Android](Include-Android)
+  - [Update Gradle Plugin](Update-Gradle-Plugin)
 - [Include iOS](Include-iOS)  
   - [App Tracking Transparency](App-Tracking-Transparency)
   - [AppStore data disclosure](https://github.com/cleveradssolutions/CAS-iOS/wiki/AppStore-data-disclosure)
