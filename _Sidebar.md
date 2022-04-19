@@ -3,7 +3,7 @@
 - [Configuring SDK](Configuring-SDK)
 - [Preparing Mediated Networks](Preparing-Mediated-Networks)
 - [Include Android](Include-Android)
-  - [Update Android Manifest](Update Android Manifest)
+  - [Update Android Manifest](Update-Android-Manifest)
   - [Build for Android 12](Build-for-Android-12)
 - [Include iOS](Include-iOS)  
   - [App Tracking Transparency](App-Tracking-Transparency)
