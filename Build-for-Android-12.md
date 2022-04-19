@@ -3,6 +3,23 @@ Apps targeting SDK 31 require Gradle Wrapper 6.1.1 or later.
 See compatibility between Gradle version and Unity version in table on [Unity Manual page](https://docs.unity3d.com/Manual/android-gradle-overview.html).  
 If you are using Unity version with Gradle Wrapper version lower than 6.1.1 then need [Update Gradle Wrapper](Include-Android#update-gradle-wrapper) manually.
 
+## Update AndroidManifest for Android 12
+If your app targets Android 12, then you must explicitly declare the `android:exported` attribute. For all changes in Android 12, see [Behavior changes in Android 12](https://developer.android.com/about/versions/12/behavior-changes-12#exported)  
+Add the `android:exported="true"` attribute to the `<activity>` tag to `Assets/Plugins/Android/AndroidManifest.xml`:
+```xml
+<application>
+  <activity android:name="com.unity3d.player.UnityPlayerActivity"
+            android:theme="@style/UnityThemeSelector"
+            android:exported="true">
+    <intent-filter>
+      <action android:name="android.intent.action.MAIN" />
+       <category android:name="android.intent.category.LAUNCHER" />
+     </intent-filter>
+     <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+   </activity>
+</application>
+```
+
 ## Android Build Tools 31.0.0 issue
 > Unity 2020.3.19f or newer uses SDK Build Tools 30.0.2 by default.  
 
