@@ -9,7 +9,8 @@
 - [Advanced Integration](#advanced-integration)
 - [Additional instructions](#additional-instructions)
   - [Meta Audience Network](#meta-audience-network)
-  - [Yandex Metrica](#yandex-metrica)
+  - [Android Yandex Ads](#android-yandex-Ads)
+  - [Android Chartboost](#android-chartboost)
 ***
 This page shows you how to integrate CAS mediation network adapters in your app.  
 
@@ -124,28 +125,30 @@ If your project uses the [Facebook Unity SDK](https://developers.facebook.com/do
 The Audience Network Android SDK use `127.0.0.1` (localhost) as a caching proxy to cache media files in the SDK. Since Android 9, cleartext traffic (unencrypted HTTP) will be blocked by default, which will affect the functionality of media caching of the SDK and could affect user experience and ads revenue.  
 > Read more on [Meta developers documentation](https://developers.facebook.com/docs/audience-network/android-network-security-config/)  
 
-1. Create `Plugins/Android/res/xml/network_security_config.xml` file, add `base-config` tag with sets `cleartextTrafficPermitted` attribute to `true`:
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<network-security-config>
-    <domain-config cleartextTrafficPermitted="true">
-        <domain includeSubdomains="true">127.0.0.1</domain>
-    </domain-config>
-</network-security-config>
-```
-2. Add the `network_security_config.xml` file to your `Assets/Plugins/Android/AndroidManifest.xml`:
+Starting from version 2.7.2 CAS plugin generate a `CASPlugin.androidlib/res/xml/meta_network_security_config.xml` file.  
+You can use it or create your own config file.  
+Add the `android:networkSecurityConfig` tag to your `Assets/Plugins/Android/AndroidManifest.xml`:
 ```xml
 <manifest>
     <application 
 		...
-        android:networkSecurityConfig="@xml/network_security_config">
+        android:networkSecurityConfig="@xml/meta_network_security_config">
     </application>
 </manifest>
 ```
 
-## Yandex Metrica
+## Android Yandex Ads
 Yandex App Metrics will be added along with Yandex Ads SDK.  
 See more about [High power consumption by App Metrica library](https://yandex.ru/dev/appmetrica/doc/mobile-sdk-dg/concepts/android-errors.html#android-errors__energy-consumption).
+
+Yandex Ads 5.0.0 required Target API 31. See [Build for Android 12](Build-for-Android-12).
+
+## Android Chartboost
+Chartboost SDK 8.4.1 causes a build error if a Gradle Wrapper version lower than 6.5 is used:
+```
+java.lang.UnsupportedOperationException: This feature requires ASM7
+```
+See how to [update the gradle wrapper](Include-Android#update-gradle-wrapper) version.
 
 ***
 > **What’s Next?**  
