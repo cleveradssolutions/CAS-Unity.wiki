@@ -4,11 +4,7 @@
 - [Configure Gradle](#configure-gradle)
 - [Configure EDM4U](#configure-edm4u)
 - [Enable MultiDEX](#enable-multidex)
-- [AndroidManifest template](#androidmanifest-template)
-- [Update AndroidManifest permissions](#update-androidmanifest-permissions)
-  - [Optional permissions](#optional-permissions)
-  - [Included permissions in SDK](#included-permissions-in-sdk)
-
+- [Update Gradle wrapper](#update-gradle-wrapper)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
 
@@ -45,43 +41,23 @@ If you would like to enable the MultiDEX support library, you can do so in the `
 
 > You can read more about MultiDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).
 
-## AndroidManifest template
-If you do not find the manifest file [Plugins/Android/AndroidManifest.xml](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/Plugins/Android/AndroidManifest.xml), you can take it from the example.  
-Or Unity 2019.3+ makes it possible to activate in `Player Settings > Publishing Settings > Build > Custom Main Manifest` checkmark.  
+## Update Gradle Wrapper
+Gradle is a build system that automates a number of build processes and prevents many common build errors.  
+The Unity Android build system is based on Gradle, and the Android Gradle plugin adds several features that are specific to building Android apps.   
 
-## Update AndroidManifest permissions
-Add the optional permissions to your `Assets/Plugins/Android/AndroidManifest.xml` file inside the `<manifest>` tag but outside the `<application>` tag.  
-`VIBRATE` permission is used for certain ads that vibrate during play. This is a normal level permission, so this permission just needs to be defined in the manifest to enable this ad feature.
-```xml
-<manifest>
- <uses-permission android:name="android.permission.VIBRATE" />
-</manifest>
-```
-`ACCESS_COARSE_LOCATION` or `ACCESS_FINE_LOCATION` permissions is not a mandatory permission, however, including it will enable accurate ad targeting.
-```xml
-<manifest>
- <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
- <!-- OR -->
- <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-</manifest>
-```
-`WRITE_EXTERNAL_STORAGE` permission is used for certain ads that allow the user to save a screenshot to their phone. 
-Note that with this permission on devices running Android 6.0 (API 23) or higher, this permission must be requested from the user. 
-See [Requesting Permissions](https://developer.android.com/training/permissions/requesting) for more details. 
-```xml
-<manifest>
- <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-</manifest>
-```
-### Included permissions in SDK
-Sometimes permissions are included in the partner SDK’s internal AndroidManifest.  
-To remove a specific embedded permission (for example, ACCESS_COARSE_LOCATION), add the following tag to your top level AndroidManifest during integration:
-```xml
-<manifest>
-  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" tools:node="remove" />
-  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove"/>
-</manifest>
-```
+The CAS Unity plugin automatically determines the optimal Gradle plugin version depending on the selected version of the Gradle Wrapper in `Unity->Preferences->External Tools` menu.  
+You have the option to disable automatic `Update Gradle Plugin` in `Assets > CleverAdsSlutions > Android Settings`.
+
+⚠️ In most cases, the Gradle Wrapper does not need to be updated.  
+
+Although the Android Gradle Wrapper is typically updated in lock-step with Unity version, the wrapper can run independent of Unity and be updated separately:
+1. Download [Gradle wrapper 6.5.1](https://gradle.org/next-steps/?version=6.5.1&format=bin)
+2. Unzip the archive to any location.
+3. Go to `Unity->Preferences->External Tools` menu.
+4. Deselect option:
+   - [ ] Gadle Installed with Unity(recommended)
+5. Select a path to a `.../gradle-6.5.1` you have downloaded manually.
+6. The CAS Unity plugin will do the rest of the configuration automatically.
 
 ***
 > **What’s Next?**  
