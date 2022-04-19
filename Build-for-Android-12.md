@@ -1,4 +1,3 @@
-## Build for Android 12
 Apps targeting SDK 31 require Gradle Wrapper 6.1.1 or later.  
 See compatibility between Gradle version and Unity version in table on [Unity Manual page](https://docs.unity3d.com/Manual/android-gradle-overview.html).  
 If you are using Unity version with Gradle Wrapper version lower than 6.1.1 then need [Update Gradle Wrapper](Include-Android#update-gradle-wrapper) manually.
