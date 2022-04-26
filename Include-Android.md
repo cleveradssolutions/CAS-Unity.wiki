@@ -55,7 +55,7 @@ Although the Android Gradle Wrapper is typically updated in lock-step with Unity
 2. Unzip the archive to any location.
 3. Go to `Unity->Preferences->External Tools` menu.
 4. Deselect option:
-   - [ ] Gadle Installed with Unity(recommended)
+   - [ ] Gradle Installed with Unity(recommended)
 5. Select a path to a `.../gradle-6.5.1` you have downloaded manually.
 6. The CAS Unity plugin will do the rest of the configuration automatically.
 
