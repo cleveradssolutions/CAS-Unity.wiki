@@ -14,7 +14,7 @@ The Firebase SDK for Google Analytics automatically logs the [ad_impression](htt
 |cpm|double|The Cost Per Mille estimated impressions of the ad in USD. The value accuracy is returned in the priceAccuracy property.|1.55|
 |priceAccuracy|PriceAccuracy|Accuracy of the CPM value. May return one of the following: <br>- Floor as minimum eCPMs;<br>- Bid is the exact and committed value per 1000 impressions;<br>- Undisclosed - When the demand source does not agree to disclose the payout of every impression.|PriceAccuracy.Floor|
 |creativeIdentifier|string|The creative id tied to the ad, if any. May be null.<br>You can report creative issues to our Ad review team using this id.|Any identifier string|
-|identifier|string|Internal demand source name in CAS database|"Vungle_11"
+|identifier|string|Internal demand source name in CAS database|"Vungle_11"|
 
 ### Example
 The example below showcases how you can access these data on an Interstitial integration.  
