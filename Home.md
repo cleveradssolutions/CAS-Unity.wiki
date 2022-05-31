@@ -8,7 +8,7 @@ Prerequisites:
   - Target API Level: 31
   - Gradle 3.4.3 or higher
 - iOS
-  - XCode version 13.0 or higher
+  - XCode version 13.3 or higher
   - iOS version 10 or higher
   - Cocoapods 1.10 or higher
 
