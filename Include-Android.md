@@ -63,7 +63,10 @@ Although the Android Gradle Wrapper is typically updated in lock-step with Unity
 ## Proguard issue
 If the Proguard is active, then you have `NoSuchMethodError` on device. Fix it by following steps:
 1. Enable Custom Proguard file in Player Settings window.
-2. Add keep line to the file: `-keep interface com.cleversolutions.ads.android.CAS$ManagerBuilder { *; }` 
+2. Add keep line to the file:
+```
+-keep interface com.cleversolutions.ads.android.CAS$ManagerBuilder { *; }
+``` 
 
 ***
 > **What’s Next?**  
