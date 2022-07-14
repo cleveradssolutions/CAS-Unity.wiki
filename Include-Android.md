@@ -5,7 +5,6 @@
 - [Configure EDM4U](#configure-edm4u)
 - [Enable MultiDEX](#enable-multidex)
 - [Update Gradle wrapper](#update-gradle-wrapper)
-- [Proguard issue](#proguard-issue)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
 
@@ -59,14 +58,6 @@ Although the Android Gradle Wrapper is typically updated in lock-step with Unity
    - [ ] Gradle Installed with Unity(recommended)
 5. Select a path to a `.../gradle-6.5.1` you have downloaded manually.
 6. The CAS Unity plugin will do the rest of the configuration automatically.
-
-## Proguard issue
-If the Proguard is active, then you have `NoSuchMethodError` on device. Fix it by following steps:
-1. Enable Custom Proguard file in Player Settings window.
-2. Add keep line to the file:
-```
--keep interface com.cleversolutions.ads.android.CAS$ManagerBuilder { *; }
-``` 
 
 ***
 > **What’s Next?**  
