@@ -21,13 +21,13 @@ The quickest way to enable testing is to use test ad mode. The test ad mode are 
 If you want to do more rigorous testing with production-looking ads, you can now configure your device as a test device and use your own manager id. Test devices can either be added programmatically.
 
 Follow the steps below to add your device as a test device.
-1. Run an app configured with the CAS SDK.
+1. Run an app configured with the CAS on device.
 2. Check the console or logcat output for a message that looks like this:
 ```
-To get test ads on this device, set "33BE2250B43518CCDA7DE426D04EE231"
+To get test ads on this device, set "12345678901234567890123456789012"
 ```
 3. Copy your alphanumeric test device ID to your clipboard.
-4. Add the test device ID to the list and `SetTestDeviceIds` before initialize manager.
+4. Modify your code to set the test device ID through `SetTestDeviceIds` before CAS manager initialize.
 ```csharp
 void Start(){
   var deviceIds = new List<string>();
@@ -35,3 +35,6 @@ void Start(){
   CAS.MobileAds.settings.SetTestDeviceIds(deviceIds);
 }
 ```
+ > Be sure to remove the code that sets these test devices before you release your app.
+5. Re-run your app. 
+6. Well done, ads on this device are safe to click. Requests, impressions, and clicks on ads in test mode will not show up in your account's reports.
