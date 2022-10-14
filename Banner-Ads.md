@@ -82,11 +82,9 @@ adView.OnLoaded += (view) => Debug.Log("Banner Ad Loaded");
 adView.OnFailed += (view, error) => Debug.Log("Banner Ad Failed with error: " + error.ToString());
 
 // Called when the ad view did present for user with `AdMetaData` about the impression.
-adView.OnPresented += (view, data) => Debug.Log("Banner Ad " + data.ToSting());
+adView.OnImpression += (view, data) => Debug.Log(data.ToSting());
 // Called when the user clicks on the Ad.
 adView.OnClicked += (view) => Debug.Log("Banner Ad clicked");
-// Called when the ad view did hidden from user.
-adView.OnHidden += (view) => Debug.Log("Banner Ad hidden from screen");
 ```
 > ⭐ Read more about event `OnPresented` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
