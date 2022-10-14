@@ -26,14 +26,13 @@ If you use `LoadingManagerMode.Manual` then please call load before each show ad
 ```cs
 manager.LoadAd(AdType.Rewarded);
 ```
-> You can get a callback for the successful loading of the ads with using [OnLoadedAd](Initialize-SDK#subscribe-to-ad-loading-response) event.  
 
 ## Ad Availability
 You can ask for the ad availability directly by calling the following function:
 ```cs
 bool adLoaded = manager.IsReadyAd(AdType.Rewarded);
 ```
-> ⚠️ We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnLoadedAd` event instead.
+> ⚠️ We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnRewardedAdLoaded` event instead.
 
 ## Show the Ad
 Before displaying a rewarded ad to users, you must present the user with an explicit choice to view rewarded ad content in exchange for a reward. Rewarded ads must always be an opt-in experience.
@@ -49,9 +48,11 @@ When you show a rewarded ad, you will subscribe to `OnRewardedAdCompleted` event
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
 ```cs
-// Called when the ad is displayed.
-manager.OnRewardedAdShown += () => Debug.Log("Rewarded ad shown");
-// The same call as the `OnRewardedAdShown` but with `AdMetaData` about the impression. 
+// Called when ad ready to shown.
+manager.OnRewardedAdLoaded += () => Debug.Log("Rewarded loaded");
+// Called when ad ready to shown.
+manager.OnRewardedAdFailedToLoad += (error) => Debug.Log("Rewarded failed to load: " + error.GetMessage());
+// Called when the ad is displayed with `AdMetaData` about the impression. 
 manager.OnRewardedAdOpening += (data) => Debug.Log("Rewarded ad " + data.ToString());
 // Called when the ad is failed to display.
 manager.OnRewardedAdFailedToShow += (error) => Debug.LogError(error);
@@ -63,8 +64,6 @@ manager.OnRewardedAdCompleted += () => Debug.Log("The user earned the reward.");
 manager.OnRewardedAdClosed += () => Debug.Log("Rewarded ad closed");
 ```
 > ⭐ Read more about event `OnRewardedAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
-
-> ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
 
 ## Muted Ads Sounds
 Sounds in Interstitial and Rewarded ads mute state. Disabled by default.  
