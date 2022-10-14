@@ -45,21 +45,6 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
 > ⚠️ Do not initialize mediated advertising SDKs (CAS does that for you).  
 > Not following this step will result in noticeable integration issues.
 
-## Subscribe to Ad Loading response
-The CAS Unity Plugin fires several events to inform you of ad availability and states.
-```c#
-manager.OnLoadedAd += (adType) => {
-    // Called when `AdType` load ad response
-    Debug.Log(adType.ToString() + " Loaded");
-};
-manager.OnFailedToLoadAd += (adType, error) => {
-    // Called when <see cref="AdType"/> failed to load ad response with error message
-    Debug.Log(adType.ToString() + " Failed to Load with error " + error);
-};
-```
-
-> ⚠️ Please for `AdType.Banner` use new ad size api [GetAdView(AdSize)](Banner-Ads#ad-events) instead with events `OnLoaded` and `OnFailed`.
-
 ## Ads processing
 CAS have functionality to limit the processing of specific `AdType`.  
 This can be useful when you need to improve application performance by turning off unused formats.  
