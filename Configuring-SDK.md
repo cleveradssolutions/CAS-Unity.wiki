@@ -5,11 +5,11 @@
 - [Test Ad Mode](#test-ad-mode)
 - [Allowed ads types in app](#allowed-ads-types-in-app)
 - [Loading mode](#loading-mode)
-- [Execute events on Unity Thread](#execute-events-on-unity-thread)
 - [Impression Analytics collection](#impression-analytics-collection)
 - [Delay measurement of the Google SDK initialization](#delay-measurement-of-the-google-sdk-initialization)
 - [Auto check for CAS updates](#auto-check-for-cas-updates)
 - [Most popular country of users](#most-popular-country-of-users)
+- [Execute events on Unity Thread](#execute-events-on-unity-thread)
 ***
 
 In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to create and modify default settings for each native platform.  
@@ -69,19 +69,6 @@ Change the Waterfall loading mode using the following method:
 CAS.MobileAds.settings.loadingMode = mode;
 ```
 
-## Execute events on Unity Thread
-Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread.
-You can use EventExecutor to schedule each calls on the next `Update()` loop:
-```c#
-CAS.EventExecutor.Initialize();
-CAS.EventExecutor.Add(callback);
-```
-OR enable `isExecuteEventsOnUnityThread` property to automatically schedule all calls on the next `Update()` loop.
-```c#
-CAS.MobileAds.settings.isExecuteEventsOnUnityThread = enable;
-```
-Disabled by default.  
-
 ## Impression Analytics collection
 If your application uses [Google Analytics (Firebase)](https://firebase.google.com/docs/analytics) then Clever Ads Solutions collects ad impressions and states to analytic.  
 Disabling analytics collection may save internet traffic and improve application performance.   
@@ -107,6 +94,18 @@ You can disable the auto check update and use the `Check for Updated` button at 
 CAS uses a mediation configuration caching system to handle unexpected situations.  
 You can select the country for which the configuration cache will be prepared in build resources.  
 The country must be specified by [ISO 3166-1 alpha-2 codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). 
+
+## Execute events on Unity Thread
+Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Enabled by default.  
+You can use EventExecutor to schedule each calls on the next `Update()` loop:
+```c#
+CAS.EventExecutor.Initialize();
+CAS.EventExecutor.Add(callback);
+```
+OR enable `isExecuteEventsOnUnityThread` property to automatically schedule all calls on the next `Update()` loop.
+```c#
+CAS.MobileAds.settings.isExecuteEventsOnUnityThread = enable;
+```
 
 ***
 > **What’s Next?**  
