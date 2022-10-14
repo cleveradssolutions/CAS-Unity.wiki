@@ -50,7 +50,7 @@ To further customize the behavior of your ad, you can hook into a number of even
 ```cs
 // Called when ad ready to shown.
 manager.OnRewardedAdLoaded += () => Debug.Log("Rewarded loaded");
-// Called when ad ready to shown.
+// Called when ad failed to load with error.
 manager.OnRewardedAdFailedToLoad += (error) => Debug.Log("Rewarded failed to load: " + error.GetMessage());
 // Called when the ad is displayed with `AdMetaData` about the impression. 
 manager.OnRewardedAdOpening += (data) => Debug.Log("Rewarded ad " + data.ToString());
