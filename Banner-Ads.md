@@ -86,9 +86,7 @@ adView.OnImpression += (view, data) => Debug.Log(data.ToSting());
 // Called when the user clicks on the Ad.
 adView.OnClicked += (view) => Debug.Log("Banner Ad clicked");
 ```
-> ⭐ Read more about event `OnPresented` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
-
-> ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
+> ⭐ Read more about event `OnImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
 ## Ad position
 The position where the banner ad should be placed. The `CAS.AdPosition` enum lists the valid ad position values.  
