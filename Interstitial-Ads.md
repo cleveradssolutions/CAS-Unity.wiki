@@ -34,7 +34,7 @@ You can ask for the ad availability directly by calling the following function:
 ```c#
 bool adLoaded = manager.IsReadyAd(AdType.Interstitial);
 ```
-> ⚠️ We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnLoadedAd` event instead.
+> ⚠️ We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnInterstitialAdLoaded` event instead.
 
 ## Show the Ad
 To display the ad, call the following method with `AdType.Interstitial`:
@@ -48,9 +48,9 @@ To further customize the behavior of your ad, you can hook into a number of even
 ```cs
 // Called when ad ready to shown.
 manager.OnInterstitialAdLoaded += () => Debug.Log("Interstitial loaded");
-// Called when ad ready to shown.
+// Called when ad failed to load with error.
 manager.OnInterstitialAdFailedToLoad += (error) => Debug.Log("Interstitial failed to load: " + error.GetMessage());
-// The same call as the `OnInterstitialAdShown` but with `AdMetaData` about the impression. 
+// Called when the ad shown with `AdMetaData` about the impression. 
 manager.OnInterstitialAdOpening += (data) => Debug.Log("Interstitial Ad " + data.ToString());
 // Called when the ad is failed to display.
 manager.OnInterstitialAdFailedToShow += (error) => Debug.LogError(error);
