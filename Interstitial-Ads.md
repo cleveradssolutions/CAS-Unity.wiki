@@ -28,7 +28,6 @@ If you use `LoadingManagerMode.Manual` then please call load before each show ad
 ```c#
 manager.LoadAd(AdType.Interstitial);
 ```
-> You can get a callback for the successful loading of the ads with using [OnLoadedAd](Initialize-SDK#subscribe-to-ad-loading-response) event.  
 
 ## Ad Availability
 You can ask for the ad availability directly by calling the following function:
@@ -47,8 +46,10 @@ manager.ShowAd(AdType.Interstitial);
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
 ```cs
-// Called when the ad is displayed.
-manager.OnInterstitialAdShown += () => Debug.Log("Interstitial shown");
+// Called when ad ready to shown.
+manager.OnInterstitialAdLoaded += () => Debug.Log("Interstitial loaded");
+// Called when ad ready to shown.
+manager.OnInterstitialAdFailedToLoad += (error) => Debug.Log("Interstitial failed to load: " + error.GetMessage());
 // The same call as the `OnInterstitialAdShown` but with `AdMetaData` about the impression. 
 manager.OnInterstitialAdOpening += (data) => Debug.Log("Interstitial Ad " + data.ToString());
 // Called when the ad is failed to display.
@@ -59,8 +60,6 @@ manager.OnInterstitialAdClicked += () => Debug.Log("Interstitial clicked");
 manager.OnInterstitialAdClosed += () => Debug.Log("Interstitial closed");
 ```
 > ⭐ Read more about event `OnInterstitialAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
-
-> ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
 
 ## Minimum interval between impressions
 You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail.
