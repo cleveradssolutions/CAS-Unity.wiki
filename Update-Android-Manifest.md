@@ -40,6 +40,5 @@ To remove a specific embedded permission (for example, ACCESS_COARSE_LOCATION), 
 ***
 > **What’s Next?**  
 >
-> - [Preparing Mediated Networks](Preparing-Mediated-Networks)
 > - Make sure you are [Include iOS](Include-iOS) platform as well.
 > - [Verify your integration](Verify-Integration)

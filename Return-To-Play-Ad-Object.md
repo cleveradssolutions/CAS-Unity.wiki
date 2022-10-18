@@ -72,4 +72,4 @@ adObject.allowReturnToPlayAd = false;
 >   - [Banner Ads](Banner-Ad-object)
 >   - [Interstitial Ads](Interstitial-Ad-object)
 >   - [Rewarded Ads](Rewarded-Ad-object)
-> - See the [Privacy page](Privacy-laws) to learn how to ensure that your application complies with privacy regulations.
+> - See the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.

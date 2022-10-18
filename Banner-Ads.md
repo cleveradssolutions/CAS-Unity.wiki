@@ -26,7 +26,7 @@ Also enable `AdSize.MediumRectangle` (Second switch) if you want to use banner a
 > For easier ads integration using the Unity Editor, try the new [BannerAdObject](Banner-Ad-object).
 
 ## Ad size
-| Size in dp (WxH) |      Description     |    Availability    |  CASSize constant |
+| Size in dp (WxH) |      Description     |    Availability    |  AdSize |
 |:----------------:|:--------------------:|:------------------:|:----------------:|
 |      320x50      |    Standard Banner   | Phones and Tablets |      Banner      |
 |      728x90      |    IAB Leaderboard   |       Tablets      |    Leaderboard   |
@@ -34,17 +34,22 @@ Also enable `AdSize.MediumRectangle` (Second switch) if you want to use banner a
 | Adaptive | Adaptive banner | Phones and Tablets | AdaptiveBanner |
 | 320x50 or 728x90 | Smart Banner | Phones and Tablets | SmartBanner |
 
-> Typically, Smart Banners on phones have a `Banner` size. Or on tablets a `Leaderboard` size.
+>❕ Typically, Smart Banners on phones have a `Banner` size. Or on tablets a `Leaderboard` size.
 
 Get the ad view interface for specific `AdSize`:
 ```cs
 IAdView adView = manager.GetAdView( AdSize.Banner );
 ```
-> Note: If a view for specific size has already been created then a reference to it will be returned without creating a new one.  
+> ❕If a view for specific size has already been created then a reference to it will be returned without creating a new one.  
 
 ### Adaptive banners 
 Adaptive banners are the next generation of responsive ads, maximizing performance by optimizing ad size for each device.  
-To pick the best ad size, adaptive banners use fixed aspect ratios instead of fixed heights. This results in banner ads that occupy a more consistent portion of the screen across devices and provide opportunities for improved performance. [You can read more in this article.](https://developers.google.com/admob/android/banner/adaptive)  
+To pick the best ad size, adaptive banners use fixed aspect ratios instead of fixed heights. This results in banner ads that occupy a more consistent portion of the screen across devices and provide opportunities for improved performance.
+- The height of adaptive banners cannot be less than 50 dp and more than 250 dp.  
+- The width of adaptive banners cannot be less than 300 dp.  
+- The adaptive banners use fixed aspect ratios instead of fixed heights.
+
+> ⭐ After changing the scren orientation, the width of the banner changes automatically to the current screen width. This will destroy the current ad content and load a new one.
 
 ## Load an Ad
 **:star:** By default, the auto-load ads mode is used and a load method does not need to be called.  
@@ -60,6 +65,7 @@ You can ask for the ad availability directly by calling the following function:
 bool bannerLoaded = adView.isReady;
 ```
 > ⚠️ We don’t recommend waiting for `isReady` to change in an Update or Coroutine. This property call the native SDK and can affect the performance of your game. Subscribe to the `OnLoaded` event instead.
+
 ## Display the Ad
 The newly created `AdView` has an inactive state.  
 When you are ready to show the ad on the screen, simply call the following method:
@@ -70,7 +76,7 @@ When you need to hide AdView from the user, just deactivate it:
 ```cs
 adView.SetActive(false);
 ```
-> You can change the banner's activity even if it is not ready to be shown yet. When the ad is ready, banner will shown automatically.
+> ❕You can change the banner's activity even if it is not ready to be shown yet. When the ad is ready, banner will shown automatically.
 
 ## Ad events
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
@@ -104,7 +110,7 @@ adView.SetPosition(xOffsetInDP, yOffsetInDP);
 ```
 The top-left corner of the AdView will be positioned at the `x` and `y` values passed to the method, where the origin is the top-left of the screen.  
 The coordinates on the screen are determined not in pixels, but in Density-independent Pixels(DP).  
-> When the ad view is positioned using coordinates, the `adView.position` == `AdPosition.TopLeft`.
+> ❕When the ad view is positioned using coordinates, the `adView.position` == `AdPosition.TopLeft`.
 
 ## Current rect in pixels
 You can calculate the actual rect of the Ad Banner in pixels on the screen.
@@ -120,7 +126,7 @@ Vector2 adPositionInPixels = rect.position;
 ## Ad Refresh rate
 An ad unit’s automatic refresh rate (in seconds) determines how often a new ad request is generated for that ad unit.  
 We recommended using refresh rate 30 seconds. However, you can choose any value you want longer than 10 seconds.  
-> Ad requests should not be made when the device screen is turned off.  
+> ❕Ad requests should not be made when the device screen is turned off.  
 
 Change the banner automatic refresh rate using the following method:
 ```cs
@@ -147,4 +153,4 @@ After calling `Dispose()`, you can use [GetAdView()](#ad-size) method to create 
 > - Try another ad format:
 >   - [Interstitial Ads](Interstitial-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
-> - Please see the [Privacy page](Privacy-laws) to learn how to ensure that your application complies with privacy regulations.
+> - Please see the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.

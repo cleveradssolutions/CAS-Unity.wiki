@@ -4,7 +4,6 @@
 - [Configure Gradle](#configure-gradle)
 - [Configure EDM4U](#configure-edm4u)
 - [Enable MultiDEX](#enable-multidex)
-- [Update Gradle wrapper](#update-gradle-wrapper)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
 
@@ -39,25 +38,7 @@ At times, including the CAS SDK may cause the 64K limit on methods that can be p
 If you would like to enable the MultiDEX support library, you can do so in the `Assets > CleverAdsSolutions > Android Settings` by following these instructions:
 - [x] MultiDEX enabled
 
-> You can read more about MultiDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).
-
-## Update Gradle Wrapper
-Gradle is a build system that automates a number of build processes and prevents many common build errors.  
-The Unity Android build system is based on Gradle, and the Android Gradle plugin adds several features that are specific to building Android apps.   
-
-The CAS Unity plugin automatically determines the optimal Gradle plugin version depending on the selected version of the Gradle Wrapper in `Unity->Preferences->External Tools` menu.  
-You have the option to disable automatic `Update Gradle Plugin` in `Assets > CleverAdsSlutions > Android Settings`.
-
-⚠️ In most cases, the Gradle Wrapper does not need to be updated.  
-
-Although the Android Gradle Wrapper is typically updated in lock-step with Unity version, the wrapper can run independent of Unity and be updated separately:
-1. Download [Gradle wrapper 6.5.1](https://gradle.org/next-steps/?version=6.5.1&format=bin)
-2. Unzip the archive to any location.
-3. Go to `Unity->Preferences->External Tools` menu.
-4. Deselect option:
-   - [ ] Gradle Installed with Unity(recommended)
-5. Select a path to a `.../gradle-6.5.1` you have downloaded manually.
-6. The CAS Unity plugin will do the rest of the configuration automatically.
+> ❕You can read more about MultiDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).
 
 ***
 > **What’s Next?**  

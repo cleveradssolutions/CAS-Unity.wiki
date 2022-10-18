@@ -20,11 +20,13 @@ This guide explains how to integrate interstitial ads into a Unity app.
 Enable Interstitial Ads (Third switch) for your game in `Assets > CleverAdsSolutions > Settings` menu:  
 ![image](https://user-images.githubusercontent.com/22005013/149312471-42e7e742-77dd-4eb9-9966-9b0e7def1872.png)  
 
-> For easier ads integration using the Unity Editor, try the new [InterstitialAdObject](Interstitial-Ad-object).
+> ❕For easier ads integration using the Unity Editor, try the new [InterstitialAdObject](Interstitial-Ad-object).
 
 ## Load an Ad
-By default, the auto-load ads mode is used and a load method does not need to be called.  
-If you use `LoadingManagerMode.Manual` then please call load before each show ad.  
+> ⭐ By default, the **auto-load ads mode is used** and a load method does not need to be called.
+> Call manual load ad before each show if you use `LoadingManagerMode.Manual only.
+
+Manual load ad.
 ```c#
 manager.LoadAd(AdType.Interstitial);
 ```
@@ -101,4 +103,4 @@ While increasing the frequency of interstitial ads in your app might seem like a
 > - Try another ad format:
 >   - [Banner Ads](Banner-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
-> - Please see the [Privacy page](Privacy-laws) to learn how to ensure that your application complies with privacy regulations.
+> - Please see the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.

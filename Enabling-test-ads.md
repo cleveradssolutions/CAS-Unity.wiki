@@ -35,6 +35,6 @@ void Start(){
   CAS.MobileAds.settings.SetTestDeviceIds(deviceIds);
 }
 ```
- > Be sure to remove the code that sets these test devices before you release your app.
+ > ❕Be sure to remove the code that sets these test devices before you release your app.
 5. Re-run your app. 
 6. Well done, ads on this device are safe to click. Requests, impressions, and clicks on ads in test mode will not show up in your account's reports.

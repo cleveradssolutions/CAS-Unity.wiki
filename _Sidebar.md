@@ -1,19 +1,21 @@
 ## Integration
-- [Project Setup](Project-Setup)  
+- [Project Setup](Project-Setup)
 - [Configuring SDK](Configuring-SDK)
-- [Preparing Mediated Networks](Preparing-Mediated-Networks)
 - [Include Android](Include-Android)
+  - [Google Play’s Families Policy](Google-Plays-Families-Policy)
   - [Update Android Manifest](Update-Android-Manifest)
 - [Include iOS](Include-iOS)  
   - [App Tracking Transparency](App-Tracking-Transparency)
+  - [Apple Kids Category](https://github.com/cleveradssolutions/CAS-iOS/wiki/Apple-Kids-Category)
   - [AppStore data disclosure](https://github.com/cleveradssolutions/CAS-iOS/wiki/AppStore-data-disclosure)
-- [Cross Promotion](Cross-promotion) 
-
-## Test Your Integration
-- [Enabling test ads](Enabling-test-ads)
-- [Verify Integration](Verify-Integration)
+- Additional mediation steps
+  - [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
+  - [Chartboost](Additional-Chartboost-steps)
+- [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
 
 ## Implementation
+- [Regulation Settings](Regulation-Settings)  
+  COPPA | GDPR | CCPA
 - Initialize Ad Manager  
 [UnityEditor](Manager-Ad-object) | [Script C#](Initialize-SDK)
 - Banner Ad unit  
@@ -25,10 +27,12 @@
 - App Return Ad  
 [UnityEditor](Return-To-Play-Ad-Object) | [Script C#](App-Return-Ad)
 
+## Test Your Integration
+- [Enabling test ads](Enabling-test-ads)
+- [Verify Integration](Verify-Integration)
+
 ## Advanced Settings
-- [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
-- [Privacy Laws](Privacy-Laws)  
-  GDPR | CCPA | COPPA
+- [Other options](Other-Options)
 - [Targeting Options](Targeting-Options)
 - [Impression Level Data](Impression-Level-Data)
 - [Configuring Last Page Ad](Configuring-Last-Page-Ad)

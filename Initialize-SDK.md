@@ -67,7 +67,7 @@ IMediationManager manager =
        .Initialize();
 ```
 Initialization will only occur if it is needed.
-> Static property `CAS.MobileAds.manager` can give you the first initialized manager or Null, but we do not recommend the property and it may be removed in future releases.
+> ❕Static property `CAS.MobileAds.manager` can give you the first initialized manager or Null, but we do not recommend the property and it may be removed in future releases.
 
 ## Retrieve the Version Number
 To programmatically retrieve the Unity Plugin and the native SDK version number at runtime, CAS provides the following strings:
@@ -83,4 +83,4 @@ string nativeSDKVersion = CAS.MobileAds.GetSDKVersion();
 >   - [Banner Ads](Banner-Ads)
 >   - [Interstitial Ads](Interstitial-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
-> - Please see the [Privacy page](Privacy-laws) to learn how to ensure that your application complies with privacy regulations.
+> - Please see the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.

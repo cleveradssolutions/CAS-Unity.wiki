@@ -51,4 +51,4 @@ manager.SetAppReturnAdsEnabled(false);
 >   - [Banner Ads](Banner-Ads)
 >   - [Interstitial Ads](Interstitial-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
-> - Please see the [Privacy page](Privacy-laws) to learn how to ensure that your application complies with privacy regulations.
+> - Please see the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.

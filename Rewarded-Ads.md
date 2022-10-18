@@ -18,11 +18,13 @@ This guide shows you how to integrate rewarded ads into a Unity app.
 Enable Rewarded Ads (Fourth switch) for your game in `Assets > CleverAdsSolutions > Settings` menu:  
 ![image](https://user-images.githubusercontent.com/22005013/149313530-1687364f-911d-479d-bf2a-b7e80e5f0fa8.png)  
 
-> For easier ads integration using the Unity Editor, try the new [RewardedAdObject](Rewarded-Ad-object).
+> ❕For easier ads integration using the Unity Editor, try the new [RewardedAdObject](Rewarded-Ad-object).
 
 ## Load an Ad
-By default, the auto-load ads mode is used and a load method does not need to be called.  
-If you use `LoadingManagerMode.Manual` then please call load before each show ad.  
+> ⭐ By default, the **auto-load ads mode is used** and a load method does not need to be called.
+> Call manual load ad before each show if you use `LoadingManagerMode.Manual only.
+
+Manual load ad.
 ```cs
 manager.LoadAd(AdType.Rewarded);
 ```
@@ -90,4 +92,4 @@ CAS.MobileAds.settings.allowInterstitialAdsWhenVideoCostAreLower = allow;
 > - Try another ad format:
 >   - [Banner Ads](Banner-Ads)
 >   - [Interstitial Ads](Interstitial-Ads)
-> - Please see the [Privacy page](Privacy-laws) to learn how to ensure that your application complies with privacy regulations.
+> - Please see the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.

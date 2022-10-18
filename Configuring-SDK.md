@@ -1,111 +1,109 @@
+[Apple Kids Category]: https://github.com/cleveradssolutions/CAS-iOS/wiki/Apple-Kids-Category
+
+[CAS Base]: https://cleveradssolutions.com
+[Google Ads]: https://admob.google.com/home
+[Unity Ads]: https://unity.com/solutions/unity-ads
+[IronSource]: https://www.ironsrc.com
+[AdColony]: https://www.adcolony.com
+[Kidoz]: https://kidoz.net
+[SuperAwesome]: https://www.superawesome.com
+[Vungle]: https://vungle.com
+[AppLovin]: https://www.applovin.com
+[InMobi]: https://www.inmobi.com
+[Meta AN]: https://www.facebook.com/business/marketing/audience-network
+[MyTarget]: https://target.my.com
+[Mintegral]: https://www.mintegral.com
+[Pangle]: https://www.pangleglobal.com
+[Tapjoy]: https://www.tapjoy.com
+[Yandex Ads]: https://yandex.com/dev/mobile-ads
+[Chartboost]: https://www.chartboost.com
+[DigitalTurbine]: https://www.digitalturbine.com
+
 > :zap: Before you start  
 > Make sure you have correctly [setup project](Project-Setup).  
 
-- [Manager Ids](#manager-ids)
-- [Test Ad Mode](#test-ad-mode)
-- [Allowed ads types in app](#allowed-ads-types-in-app)
-- [Loading mode](#loading-mode)
-- [Impression Analytics collection](#impression-analytics-collection)
-- [Delay measurement of the Google SDK initialization](#delay-measurement-of-the-google-sdk-initialization)
-- [Auto check for CAS updates](#auto-check-for-cas-updates)
-- [Most popular country of users](#most-popular-country-of-users)
-- [Execute events on Unity Thread](#execute-events-on-unity-thread)
+1. [Set Manager Ids](#manager-ids)
+2. [Select ad formats to use](#select-ad-formats-to-use)
+3. [Add Ads Solution](#add-ads-solution)
+4. [Advanced Integration](#advanced-integration)
+5. [Cross-promotion](#cross-promotion)
 ***
-
 In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to create and modify default settings for each native platform.  
-Also you can change some settings at runtime using `CAS.MobileAds.settings` singleton.
+> ⭐ Repeat the following steps for each platform in Android Settings and iOS Settings windows.
 
 ## Manager Ids
-A `manager ID` is a unique ID number assigned to each of your ad placements when they're created in CAS.  
-The manager ID is added to your app's code and used to identify ad requests.  
-If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com).  
-In a real app, it is important that you use your actual CAS manager ID.  
+A `manager ID` is a unique ID number assigned to each of your ad placements when they're created in CAS.   
+In most cases, the manager Id is the same as the Google Play App  Bundle Id or the iTunes App Id.
 
-⭐ To work properly, you must define all identifiers that will be used in the application for a specific platform.
+> ⚠ In a real app, it is important that you use your actual CAS manager ID.  
 
-> If you're just looking to experiment with the SDK, though, you can use the **Test Ad Mode** above with any manager ID.  
+> ⭐ To work properly, you must define all identifiers that will be used in the application for a specific platform.
 
-## Test Ad Mode
-The quickest way to testing is to enable Test Ad Mode. These ad are not associated with your account, so there's no risk of your account generating invalid traffic when using these ad units.  
-> Read more about [Test ad mode](Enabling-test-ads).
+> ❕If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com).  
+> ❕If you're just looking to experiment with the SDK, though, you can use the **Test Ad Mode** with any manager ID.  
 
-## Allowed ads types in app
+## Select ad formats to use
 To improve the performance of your application, we recommend that you only allow ad types that will actually be used in the application.  
 ![image](https://user-images.githubusercontent.com/22005013/149309079-a3f93150-fb13-422e-9b31-961eedcf7429.png)  
 
 Your choice helps us configuring mediation in the most effective way for you, depending on the chosen ad formats.  
-> See more about [Ads processing](Initialize-SDK#ads-processing) with Clever Ads Solutions.
+> ❕See more about [Ads processing](Initialize-SDK#ads-processing) with Clever Ads Solutions.
 
-## Loading mode
-Managing ad availability is not easy. Keeping a balance between maximum ad availability while minimizing waste (network calls - which may affect user experience and data usage - and calls to mediated networks APIs - which may negatively impact eCPM if their inventory never gets to be shown to a user) can turn out to be harder than expected. In fact, often, it is simply guess work as you cannot predict ahead of time when a user will reach a moment in your application or game where it makes sense to show an Interstitial or offer the possibility to watch a Rewarded ad.
+## Select target audience
+Select the audience your game is targeting.  
+The changing audience will change the availability of the mediation network dependency.  
+- Mixed - The app is intended for audiences of all ages.
+- Children - Children restrictions and Google Families Ads Program participation apply to this app. Audience under 12 years old.
+- NotChildren - Audience over 12 years old only. There are no restrictions on ad filling.  
 
-When you try to time your ad requests, this often results in not having a fill when you need it or having wasted fills that are never shown.  
-The CAS SDK provides an “auto-request” feature to address this problem.  
-By default, CAS SDK starts with auto-request enabled for all managers.  
+> ❕Read more about [COPPA compliance](Regulation-Settings).
 
-This means two things:
-- When a user finishes watching an ad, CAS immediately tries to replace that ad.
-- When a certain placement has trouble obtaining a fill (no traditional mediated network has available inventory and no programmatic demand is bidding within a predetermined amount of time), CAS continues trying to ensure that placement gets a fill by restarting the entire ad request process. This is performed in exponentially increasing time intervals to optimize the chances of getting a fill while minimizing usage of device resources.  
+> ⭐ Please follow the instructions provided in the settings window. 
 
-However, you can choose to disable auto-request when you set `Manual` loading mode.
+## Add Ads Solution
+Clever Ads Solutions provide ready-made solutions for you to choose from.
+- An **Optimal Ads Solutions** contains a number of stable partner networks that are recommended for use in most applications.  
+- A **Families Ads Solutions** designed for applications tagged at a children's audience.  
+  - For Android, solution is fully compatible with apps in the [Google Plays Families Policy](Google-Plays-Families-Policy).
+  - For iOS, solution is NOT intended for apps in [Apple Kids Category].
 
-|        Mode        |  Load<sup>[*1](#load-f-1)</sup>  | Impact on App performance | Memory usage |        Actual ads<sup>[*2](#actual-f-2)</sup>       |
-|:------------------:|:------:|:-------------------------:|:------------:|:------------------------:|
-|   FastestRequests  |  Auto  |         Very high         |     High     |       Most relevant      |
-|    FastRequests    |  Auto  |            High           |    Balance   |      High relevance      |
-|  Optimal *(Default)*  |  Auto  |          Balance          |    Balance   |          Balance         |
-|   HighPerformance  |  Auto  |            Low            |      Low     |       Possible loss      |
-| HighestPerformance |  Auto  |          Very low         |      Low     |       Possible loss      |
-|       Manual      | Manual<sup>[*3](#manual-f-3)</sup> |          Very low         |      Low     | Depends on the frequency |
+In the following table, you can see all the ad networks supported by Clever Ads Solutions. And a list of partners that are included in the Optimal and Families Ads solutions.  
 
-<b id="load-f-1">^1</b>: Auto control load mediation ads starts immediately after initialization and will prepare displays automatically.  
+> ⚠️ Please note that some ad networks require you to do Additional integration steps: [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps), [Chartboost](Additional-Chartboost-steps).  
 
-<b id="actual-f-2">^2</b>: Potential increase in revenue by increasing the frequency of ad requests. At the same time, it greatly affects the performance of the application.  
+| Network | Banner | Interstitial | Rewarded | Optimal | Families |
+|:-------:|:------:|:------------:|:--------:|:-------:|:---------:|
+| [CAS Base] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
+| [Google Ads] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
+| [Unity Ads] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
+| [IronSource] | :heavy_minus_sign: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
+| [AdColony] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
+| [Vungle] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
+| [AppLovin] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
+| [InMobi] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
+| [MyTarget] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
+| [Mintegral] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
+| [Pangle] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
+| [Tapjoy] | :heavy_minus_sign: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
+| [Meta AN] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: |
+| [Kidoz] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :ballot_box_with_check: |
+| [SuperAwesome] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :ballot_box_with_check: |
+| [Yandex Ads] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :heavy_minus_sign: |
+| [Chartboost] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :heavy_minus_sign: |
+| [DigitalTurbine] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :heavy_minus_sign: |
 
-<b id="manual-f-3">^3</b>: Manual control loading mediation ads requires manual preparation of advertising content for display. Use ad loading methods before trying to show: `CAS.MobileAds.manager.LoadAd()`. 
+> ⚠️ Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
 
-Change the Waterfall loading mode using the following method:
-```c#
-CAS.MobileAds.settings.loadingMode = mode;
-```
+## Advanced Integration
+Advanced integration makes it possible to choose any variations of mediation networks.
+Feel free not to use ready-made solutions, and choose which mediated ad networks you want to integrate by checking the boxes in `Advanced Integration` section of settings window.
 
-## Impression Analytics collection
-If your application uses [Google Analytics (Firebase)](https://firebase.google.com/docs/analytics) then Clever Ads Solutions collects ad impressions and states to analytic.  
-Disabling analytics collection may save internet traffic and improve application performance.   
-> The Analytics collection has no effect on ad revenue.  
+## Cross-promotion
+Cross-promotion is an app marketing strategy in which app developers promote one of their titles on another one of their titles. Cross promoting is especially effective for developers with large portfolios of games as a means to move users across titles and use the opportunity to scale each of their apps. This is most commonly used by hyper-casual publishers who have relatively low retention, and use cross promotion to keep users within their app portfolio.  
 
-Change the analytics collection flag at any time using the following method:
-```c#
-CAS.MobileAds.settings.analyticsCollectionEnabled = enabled;
-```
+Start your cross promotion campaign with CAS [here](https://cleveradssolutions.com).  
 
-## Delay measurement of the Google SDK initialization
-By default, the Google Mobile Ads SDK initializes app measurement and begins sending user-level event data to Google immediately when the app starts. This initialization behavior ensures you can enable AdMob user metrics without making additional code changes.
-
-However, if your app requires user consent before these events can be sent or you want increase start app performance, you can delay app measurement until CAS explicitly initialize the Mobile Ads SDK.
-
-To delay app measurement, just check option and CAS Unity plugin add the `<meta-data>` tag with `com.google.android.gms.ads.DELAY_APP_MEASUREMENT_INIT"` to `AndroidManifest.xml`.
-
-## Auto check for CAS updates
-CAS check for new versions of the unity plugin when opening the settings window. If a new version is found then you will be prompted to update the plugin.  
-You can disable the auto check update and use the `Check for Updated` button at the top of the settings window.
-
-## Most popular country of users
-CAS uses a mediation configuration caching system to handle unexpected situations.  
-You can select the country for which the configuration cache will be prepared in build resources.  
-The country must be specified by [ISO 3166-1 alpha-2 codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). 
-
-## Execute events on Unity Thread
-Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Enabled by default.  
-You can use EventExecutor to schedule each calls on the next `Update()` loop:
-```c#
-CAS.EventExecutor.Initialize();
-CAS.EventExecutor.Add(callback);
-```
-OR enable `isExecuteEventsOnUnityThread` property to automatically schedule all calls on the next `Update()` loop.
-```c#
-CAS.MobileAds.settings.isExecuteEventsOnUnityThread = enable;
-```
+> ⭐ CrossPromotion can be installed/removed using `Solutions` section.
 
 ***
 > **What’s Next?**  
