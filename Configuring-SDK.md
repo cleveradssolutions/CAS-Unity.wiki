@@ -47,7 +47,7 @@ To improve the performance of your application, we recommend that you only allow
 ![image](https://user-images.githubusercontent.com/22005013/149309079-a3f93150-fb13-422e-9b31-961eedcf7429.png)  
 
 Your choice helps us configuring mediation in the most effective way for you, depending on the chosen ad formats.  
-> ❕See more about [Ads processing](Initialize-SDK#ads-processing) with Clever Ads Solutions.
+> ❕See more about [Ads processing](Initialize-CAS#ads-processing) with Clever Ads Solutions.
 
 ## Select target audience
 Select the audience your game is targeting.  

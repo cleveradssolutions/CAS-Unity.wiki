@@ -1,12 +1,12 @@
 > :zap: Before you start  
 > Make sure you have correctly [configure SDK](Configuring-SDK).
 
-Implementation by **UnityEditor** | [Script C#](Initialize-SDK)
+Implementation by **UnityEditor** | [Script C#](Initialize-CAS)
 ***
 To display ads, you must initialize the mediation manager with a unique Manager ID.   
 This needs to be done only once for each manager, ideally on first scene.  
 
-> ⚠️ If you are working with Facebook Audience Network then you must set [Facebook Data Processing Options](Preparing-Mediated-Networks#facebook-audience-network), but the `Manager Ad Object` does not provide such possibilities. Please use [Script C#](Initialize-SDK) implementation.  
+> ⚠️ If you are working with Facebook Audience Network then you must set [Facebook Data Processing Options](Preparing-Mediated-Networks#facebook-audience-network), but the `Manager Ad Object` does not provide such possibilities. Please use [Script C#](Initialize-CAS) implementation.  
 > We will be working on updating `Manager Ad Object` to resolve issue in future releases.
 
 1. Add an GameObject to your scene using `GameObject > Create Empty` in the Unity Editor.

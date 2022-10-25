@@ -85,7 +85,7 @@ The [CAS Unity Consent](https://github.com/cleveradssolutions/CAS-Unity-Consent)
 ***
 > **What’s Next?**  
 > 
-> - [Initialize SDK](Initialize-SDK)
+> - [Initialize SDK](Initialize-CAS)
 > - Follow our integration guides and implement our Ad Units:
 >   - [Banner Ads](Banner-Ads)
 >   - [Interstitial Ads](Interstitial-Ads)

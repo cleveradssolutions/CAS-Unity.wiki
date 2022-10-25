@@ -14,25 +14,22 @@
 - [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
 
 ## Implementation
-- [Regulation Settings](Regulation-Settings)  
-  COPPA | GDPR | CCPA
+- [Privacy Regulations](Privacy-Regulations)  
+  COPA | GDPR | CCPA
 - Initialize Ad Manager  
-[UnityEditor](Manager-Ad-object) | [Script C#](Initialize-SDK)
-- Banner Ad unit  
+[UnityEditor](Manager-Ad-object) | [Script C#](Initialize-CAS)
+- Banner Ad  
 [UnityEditor](Banner-Ad-object) | [Script C#](Banner-Ads)
-- Interstitial Ad unit  
+- Interstitial Ad  
 [UnityEditor](Interstitial-Ad-object) | [Script C#](Interstitial-Ads)
-- Rewarded Ad unit  
+- Rewarded Ad  
 [UnityEditor](Rewarded-Ad-object) | [Script C#](Rewarded-Ads)
 - App Return Ad  
 [UnityEditor](Return-To-Play-Ad-Object) | [Script C#](App-Return-Ad)
+- [Impression Level Data](Impression-Level-Data)
+- [Other options](Other-Options)
+- [Configuring Last Page Ad](Configuring-Last-Page-Ad)
 
 ## Test Your Integration
 - [Enabling test ads](Enabling-test-ads)
 - [Verify Integration](Verify-Integration)
-
-## Advanced Settings
-- [Other options](Other-Options)
-- [Targeting Options](Targeting-Options)
-- [Impression Level Data](Impression-Level-Data)
-- [Configuring Last Page Ad](Configuring-Last-Page-Ad)

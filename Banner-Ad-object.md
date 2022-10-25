@@ -1,5 +1,5 @@
 > :zap: Before you start  
-> Make sure you have correctly initialized Mediaiton Manager via [Script](Initialize-SDK) or [Unity Editor](Manager-Ad-object). 
+> Make sure you have correctly initialized Mediation Manager via [Script](Initialize-CAS) or [Unity Editor](Manager-Ad-object). 
 
 Implementation by **UnityEditor** | [Script C#](Banner-Ads)
 

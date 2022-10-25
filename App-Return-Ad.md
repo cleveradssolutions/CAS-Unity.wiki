@@ -1,5 +1,5 @@
 > :zap: Before you start  
-> Make sure you have correctly [Initialize SDK](Initialize-SDK).  
+> Make sure you have correctly [Initialize SDK](Initialize-CAS).  
 
 Implementation by [UnityEditor](Return-To-Play-Ad-Object) | **Script C#**
 - [Enable the ad](#enable-the-ad)

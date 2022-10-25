@@ -1,4 +1,4 @@
-Chartboost SDK causes a build error if a Gradle Wrapper version lower than 6.5 is used:
+Chartboost SDK causes a build error if a Android Gradle Wrapper version lower than 6.5 is used:
 ```
 java.lang.UnsupportedOperationException: This feature requires ASM7
 ```
