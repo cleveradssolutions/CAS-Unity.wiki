@@ -1,5 +1,5 @@
 > :zap: Before you start  
-> Make sure you have correctly [setup project settings](Project-Setup).
+> Make sure you have correctly [Configuring SDK](Configuring-SDK).
 
 - [Configure Gradle](#configure-gradle)
 - [Configure EDM4U](#configure-edm4u)
@@ -41,8 +41,8 @@ If you would like to enable the MultiDEX support library, you can do so in the `
 > ❕You can read more about MultiDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).
 
 ***
-> **What’s Next?**  
+> 🔗 **Done! What’s Next?**  
 >
-> - [Preparing Mediated Networks](Preparing-Mediated-Networks)
+> - Read about compliance with the [Google Plays Families Policy](Google-Plays-Families-Policy)
+> - Update [Android Manifest](Update-Android-Manifest).
 > - Make sure you are [Include iOS](Include-iOS) platform as well.
-> - [Verify your integration](Verify-Integration)

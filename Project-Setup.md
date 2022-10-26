@@ -48,10 +48,6 @@ Unity still does not generate XML documentation for compiled assemblies in packa
 ![image](https://user-images.githubusercontent.com/22005013/166686831-4f1d8440-7b96-4498-9147-4339eae8f745.png)
 
 ***
-> **What’s Next?**  
+> 🔗 **Done! What’s Next?**  
 > 
-> - Follow our integration guides:
->   - [Configuring SDK](Configuring-SDK)
->   - [Preparing Mediated Networks](Preparing-Mediated-Networks)
->   - [Include Android](Include-Android)
->   - [Include iOS](Include-iOS)
+> - [Configuring native SDK](Configuring-SDK)

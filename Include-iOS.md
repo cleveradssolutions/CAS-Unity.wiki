@@ -1,5 +1,5 @@
 > :zap: Before you start  
-> Make sure you have correctly [setup project settings](Project-Setup).
+> Make sure you have correctly [Configuring SDK](Configuring-SDK).
 
 - [Install Cocoapods](#install-cocoapods)
 - [Link frameworks statically](#link-frameworks-statically)
@@ -7,7 +7,6 @@
 - [Application pause on background](#application-pause-on-background)
 - [iOS 15 Global SKAdNetwork Reporting](#ios-15-global-skadnetwork-reporting)
 - [Mute Other Audio Sources](#mute-other-audio-sources)
-- [App-Bound Domains](#app-bound-domains)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
 
@@ -57,17 +56,9 @@ We will continue to look for ways to solve the conflict.
 Please turn off the option `Mute Other Audio Source` in `Edit > Project Settings > Player > iOS > Other Settings` menu.  
 - [ ] Mute Other Audio Source  
 
-## App-Bound Domains
-In June 2020, Apple introduced [App-Bound Domains](https://webkit.org/blog/10882/app-bound-domains/) as an opt-in feature for developers to limit the domains for all `WKWebView` in an app to 10 or fewer, through the `WKAppBoundDomains` **Info.plist** key.  
-
-⚠️ Currently, the CAS SDK doesn't support this feature.  
-
-If you add the `WKAppBoundDomains` key to your **Info.plist** file, the CAS SDK may fail to load ads.  
-
 ***
-> **What’s Next?**  
+> 🔗 **Done! What’s Next?**  
 >
-> - [Preparing Mediated Networks](Preparing-Mediated-Networks)
 > - Implement [App Tracking Transparency](App-Tracking-Transparency) request.
+> - Read about compliance with the [Apple Kids Category](https://github.com/cleveradssolutions/CAS-iOS/wiki/Apple-Kids-Category).
 > - Make sure you are [Include Android](Include-Android) platform as well.
-> - [Verify your integration](Verify-Integration)

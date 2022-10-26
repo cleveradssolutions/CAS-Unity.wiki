@@ -1,5 +1,5 @@
 > :zap: Before you start  
-> Make sure you have correctly [configure SDK](Configuring-SDK).
+> Make sure you have correctly [Privacy Regulations](Privacy-Regulations). 
 
 Implementation by **UnityEditor** | [Script C#](Initialize-CAS)
 ***
@@ -22,10 +22,12 @@ Automatically invoke the `Initialize()` method on the component awake.
 The Unity event will be invoked when the Mediation Manager is initialized and ready.
 
 ***
-> **What’s Next?**  
-> 
-> - Follow our integration guides and implement our Ad Units:
+>  🔗 **Done! What’s Next?**  
+>
+> - Follow the instructions below to Test the integration:
+>   - [Enabling test ads](Enabling-test-ads)
+>   - [Verify Integration](Verify-Integration)
+> - Follow the instructions below to implement Ad Formats:
 >   - [Banner Ads](Banner-Ad-object)
 >   - [Interstitial Ads](Interstitial-Ad-object)
 >   - [Rewarded Ads](Rewarded-Ad-object)
-> - See the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.

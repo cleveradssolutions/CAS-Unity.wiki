@@ -5,7 +5,6 @@
 - [Request App Tracking Transparency authorization](#request-app-tracking-transparency-authorization)
 - [Authorization Status](#authorization-status)
 - [Avoid Apple rejecting your build](#avoid-apple-rejecting-your-build)
-- [Optional permissions](#optional-permissions)
 ***
 
 In iOS 14, Apple introduced global privacy changes that you need to comply with. This section explains how to comply with these changes and thereby avoid a material drop in revenue.
@@ -58,20 +57,9 @@ When submitting for review, please include one of the following information in t
 - My app have enabled the AppTrackingTransparency framework permission request for iOS 14.5+ only. 
 - My app does not include AppTrackingTransparency framework.
 
-## Optional permissions
-In order to unlock rich, immersive experiences in the SDK that take advantage of these services, please add the following entry to your apps plist:
-```xml
-<key>NSPhotoLibraryUsageDescription</key>
-<string>Some ad content may require access to the photo library.</string>
-<key>NSCameraUsageDescription</key>
-<string>Some ad content may access camera to take picture.</string>
-<key>NSMotionUsageDescription</key>
-<string>Some ad content may require access to accelerometer for interactive ad experience.</string>
-```
-You can also use the settings provided by the Unity `Player Settings > Other Settings > Usage Description`.  
-
 ***
-> **What’s Next?**  
+> 🔗 **Done! What’s Next?**  
 >
-> - Add [iOS solutions](iOS-solutions) to project dependencies.
+> - Read about compliance with the [Apple Kids Category](https://github.com/cleveradssolutions/CAS-iOS/wiki/Apple-Kids-Category).
 > - Make sure you are [Include Android](Include-Android) platform as well.
+> - Get started implementation with [Privacy Regulations](Privacy-Regulations)

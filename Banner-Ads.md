@@ -148,9 +148,9 @@ After calling `Dispose()`, you can use [GetAdView()](#ad-size) method to create 
 - [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleController.cs) — a minimal implementation of all ad formats
 
 ***
-> **What’s Next?**  
-> 
+>  🔗 **Done! What’s Next?**  
+>
 > - Try another ad format:
 >   - [Interstitial Ads](Interstitial-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
-> - Please see the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.
+> - Read more about [Impression level data](Impression-Level-Data).

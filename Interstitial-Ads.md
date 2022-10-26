@@ -98,9 +98,9 @@ While increasing the frequency of interstitial ads in your app might seem like a
 - [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleController.cs) — a minimal implementation of all ad formats
 
 ***
-> **What’s Next?**  
-> 
+>  🔗 **Done! What’s Next?**  
+>
 > - Try another ad format:
 >   - [Banner Ads](Banner-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
-> - Please see the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.
+> - Read more about [Impression level data](Impression-Level-Data).

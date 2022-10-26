@@ -1,5 +1,5 @@
 > :zap: Before you start  
-> Make sure you have correctly [configure SDK](Configuring-SDK).
+> Make sure you have correctly [Privacy Regulations](Privacy-Regulations). 
 
 Implementation by [UnityEditor](Manager-Ad-object) | **Script C#**
 - [Initialize MediationManager](#initialize-mediationmanager)
@@ -90,10 +90,12 @@ CAS.MobileAds.targetingOptions.age = 12;
 ```
 
 ***
-> **What’s Next?**  
-> 
-> - Follow our integration guides and implement our Ad Units:
+>  🔗 **Done! What’s Next?**  
+>
+> - Follow the instructions below to Test the integration:
+>   - [Enabling test ads](Enabling-test-ads)
+>   - [Verify Integration](Verify-Integration)
+> - Follow the instructions below to implement Ad Formats:
 >   - [Banner Ads](Banner-Ads)
 >   - [Interstitial Ads](Interstitial-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
-> - Please see the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.

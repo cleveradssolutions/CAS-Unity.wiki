@@ -1,3 +1,7 @@
+> :zap: Before you start  
+> Make sure you have correctly [Configuring SDK](Configuring-SDK).
+***
+
 Chartboost SDK causes a build error if a Android Gradle Wrapper version lower than 6.5 is used:
 ```
 java.lang.UnsupportedOperationException: This feature requires ASM7
@@ -18,3 +22,10 @@ Although the Android Gradle Wrapper is typically updated in lock-step with Unity
    - [ ] Gradle Installed with Unity(recommended)
 5. Select a path to a `.../gradle-6.5.1` you have downloaded manually.
 6. The CAS Unity plugin will do the rest of the configuration automatically.
+
+***
+> 🔗 **Done! What’s Next?**  
+> 
+> - Follow additional steps to integrate some ad networks if used:
+  >   - [Meta Audience Network](Additional-Meta-AudienceNetwork-steps)
+> - Include [Android](Include-Android) and [iOS](Include-iOS) platforms.

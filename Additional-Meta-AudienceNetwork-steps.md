@@ -1,3 +1,7 @@
+> :zap: Before you start  
+> Make sure you have correctly [Configuring SDK](Configuring-SDK).
+***
+
 ## Meta Data Processing Options for Users in California
 For information about how to implement Meta Limited Data Use flag in California, visit [Meta developer documentation](https://developers.facebook.com/docs/marketing-apis/data-processing-options).  
 CAS provide an alternative way of pass `FBAdSettings.setDataProcessingOptions` flags using `MediationExtras.facebookDataProcessing` with values:
@@ -45,3 +49,10 @@ Add the `android:networkSecurityConfig` tag to your `Assets/Plugins/Android/Andr
     </application>
 </manifest>
 ```
+
+***
+> 🔗 **Done! What’s Next?**  
+> 
+> - Follow additional steps to integrate some ad networks if used:
+  >   - [Chartboost](Additional-Chartboost-steps)
+> - Include [Android](Include-Android) and [iOS](Include-iOS) platforms.

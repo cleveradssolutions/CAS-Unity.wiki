@@ -38,7 +38,7 @@ To remove a specific embedded permission (for example, ACCESS_COARSE_LOCATION), 
 ```
 
 ***
-> **What’s Next?**  
+> 🔗 **Done! What’s Next?**  
 >
 > - Make sure you are [Include iOS](Include-iOS) platform as well.
-> - [Verify your integration](Verify-Integration)
+> - Get started implementation with [Privacy Regulations](Privacy-Regulations)

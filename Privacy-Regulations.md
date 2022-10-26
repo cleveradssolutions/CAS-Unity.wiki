@@ -1,5 +1,6 @@
 > :zap: Before you start  
 > Make sure you have correctly [configure SDK](Configuring-SDK).
+
 - [Prohibition on Personal Information from Children](#prohibition-on-personal-information-from-children)
 - [Consent Flags in GDPR and Other Regions](#consent-flags-in-dgpr-and-other-regions)
 - [California Consumer Privacy Act (CCPA)](#california-consumer-privacy-act)
@@ -83,10 +84,6 @@ Every application, except for children, must make certain disclosures to users i
 The [CAS Unity Consent](https://github.com/cleveradssolutions/CAS-Unity-Consent) provides tools for publishers to request consent for personalized ads as well as to handle [Apple's App Tracking Transparency (ATT)](https://developer.apple.com/documentation/apptrackingtransparency) requirements. Publishers can use the SDK to handle either or both of these requests by showing a single a form, as all of the configuration happens in the unity inspector.
 
 ***
-> **What’s Next?**  
+> 🔗 **Done! What’s Next?**  
 > 
-> - [Initialize SDK](Initialize-CAS)
-> - Follow our integration guides and implement our Ad Units:
->   - [Banner Ads](Banner-Ads)
->   - [Interstitial Ads](Interstitial-Ads)
->   - [Rewarded Ads](Rewarded-Ads)
+> - Initialize CAS before using ad formats using [UnityEditor](Manager-Ad-object) or [Script C#](Initialize-CAS)

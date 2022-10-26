@@ -106,10 +106,6 @@ Start your cross promotion campaign with CAS [here](https://cleveradssolutions.c
 > ⭐ CrossPromotion can be installed/removed using `Solutions` section.
 
 ***
-> **What’s Next?**  
-> 
-> - Follow our integration guides:
->   - [Preparing Mediated Networks](Preparing-Mediated-Networks)
->   - [Include Android](Include-Android)
->   - [Include iOS](Include-iOS)
->   - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
+> 🔗 **Done! What’s Next?**  
+>
+> - Include [Android](Include-Android) and [iOS](Include-iOS) platforms.
