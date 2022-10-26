@@ -33,21 +33,21 @@ In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to c
 
 ## Manager Ids
 A `manager ID` is a unique ID number assigned to each of your ad placements when they're created in CAS.   
-In most cases, the manager Id is the same as the Google Play App  Bundle Id or the iTunes App Id.
+In most cases, the manager Id is the same as the Google Play App  Bundle Id or the Apple iTunes App Id.
 
 > ⚠ In a real app, it is important that you use your actual CAS manager ID.  
 
-> ⭐ To work properly, you must define all identifiers that will be used in the application for a specific platform.
-
 > ❕If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com).  
-> ❕If you're just looking to experiment with the SDK, though, you can use the **Test Ad Mode** with any manager ID.  
+> If you're just looking to experiment with the SDK, though, you can use the **Test Ad Mode** with any manager ID.  
+
+> ⭐ To work properly, you must define all identifiers that will be used in the application for a specific platform.
 
 ## Select ad formats to use
 To improve the performance of your application, we recommend that you only allow ad types that will actually be used in the application.  
 ![image](https://user-images.githubusercontent.com/22005013/149309079-a3f93150-fb13-422e-9b31-961eedcf7429.png)  
 
 Your choice helps us configuring mediation in the most effective way for you, depending on the chosen ad formats.  
-> ❕See more about [Ads processing](Initialize-CAS#ads-processing) with Clever Ads Solutions.
+> ❕Read more about [Ads processing](Initialize-CAS#ads-processing) with Clever Ads Solutions.
 
 ## Select target audience
 Select the audience your game is targeting.  
@@ -56,7 +56,7 @@ The changing audience will change the availability of the mediation network depe
 - Children - Children restrictions and Google Families Ads Program participation apply to this app. Audience under 12 years old.
 - NotChildren - Audience over 12 years old only. There are no restrictions on ad filling.  
 
-> ❕Read more about [COPPA compliance](Regulation-Settings).
+> ❕Read more about [COPPA compliance](Privacy-Regulations).
 
 > ⭐ Please follow the instructions provided in the settings window. 
 
