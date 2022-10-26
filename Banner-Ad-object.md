@@ -40,7 +40,7 @@ The event is invoked when the user clicks on the banner ad.
 - **On Ad Hidden**  
 The event is invoked when the banner ad is hidden from screen.
 
-> ⭐ Using Ad objects automatically enable [Execute Events On Unity Thread](Configuring-SDK#execute-events-on-unity-thread) and invoke all callbacks in the Unity Thread to safe use of Unity API.
+> ⭐ Using Ad objects automatically enable `Execute Events On Unity Thread` option and invoke all callbacks in the Unity Thread to safe use of Unity API.
 
 ## Unity Events sample
 You can implement functions that correspond to ad callbacks. For example, if you want to handle when a banner ad fails to load:
@@ -76,9 +76,10 @@ Set the banner ad size:
 activeBanner.SetAdSize(AdSize.Adaptive);
 ```
 Calculate the actual size of an ad banner in pixels on the screen:
-```c#
-float adHeight = activeBanner.GetBannerHeightInPixels();
-float adWidth = activeBanner.GetBannerWidthInPixels();
+```csharp
+Rect rect = activeBanner.rectInPixels;
+Vector2 adSizePixels = rect.size;
+Vector2 adPositionInPixels = rect.position; 
 ```
 
 ***
@@ -87,4 +88,4 @@ float adWidth = activeBanner.GetBannerWidthInPixels();
 > - Follow our integration guides and implement our Ad Units:
 >   - [Interstitial Ads](Interstitial-Ad-object)
 >   - [Rewarded Ads](Rewarded-Ad-object)
-> - See the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.
+> - Read more about [Impression level data](Impression-Level-Data).

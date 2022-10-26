@@ -1,4 +1,4 @@
-This guide is for publishers who want to monetize an Unity app with [Clever Ads Solutions](https://cleveradssolutions.com/).
+This guide is for publishers who want to monetize a Unity app with [Clever Ads Solutions](https://cleveradssolutions.com/).
 
 Prerequisites:
 - Unity Editor version
@@ -8,14 +8,12 @@ Prerequisites:
   - Target API Level: 31
   - Gradle 3.4.3 or higher
 - iOS
-  - XCode version 13.3 or higher
-  - iOS version 10 or higher
+  - XCode version 14.0 or higher
+  - Target iOS version: 11
   - Cocoapods 1.10 or higher
 
 Integrating the CAS SDK into an app is the first step toward displaying ads and earning revenue.  
 - [Integration SDK](Project-Setup)
-- [Configuring SDK](Configuring-SDK)
-- [Preparing Mediated Networks](Preparing-Mediated-Networks)
 
 Once you've integrated the SDK, you can choose an ad format (such as banner or rewarded video) and follow the steps to implement it.
 - Implement Banner Ads via [Script](Banner-Ads) or [Unity Editor](Banner-Ad-object).

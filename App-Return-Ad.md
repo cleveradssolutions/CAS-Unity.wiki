@@ -30,7 +30,6 @@ manager.OnAppReturnAdClicked += () => Debug.Log("App return ad clicked");
 // Executed when the ad is closed.
 manager.OnAppReturnAdClosed += () => Debug.Log("App return ad closed");
 ```
-> ⚠️ Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Read more about [Execute events on Unity Thread](Configuring-SDK#execute-events-on-unity-thread).
 
 ### Skip next return
 You can call this method when you intentionally redirect the user to another application (for example Google Play) and do not want them to see ads when they return to your application.
@@ -51,4 +50,3 @@ manager.SetAppReturnAdsEnabled(false);
 >   - [Banner Ads](Banner-Ads)
 >   - [Interstitial Ads](Interstitial-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
-> - Please see the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.

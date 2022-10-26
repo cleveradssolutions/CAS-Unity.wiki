@@ -3,10 +3,7 @@
 
 Implementation by [UnityEditor](Manager-Ad-object) | **Script C#**
 - [Initialize MediationManager](#initialize-mediationmanager)
-- [Always test with test ads](#always-test-with-test-ads)
-- [Subscribe to Ad Loading response](#subscribe-to-ad-loading-response)
 - [Ads processing](#ads-processing)
-- [Get the manager](#get-the-manager)
 - [Retrieve the Version Number](#retrieve-the-version-number)
 - [Targeting options](#targeting-options)
 ***
@@ -22,18 +19,23 @@ The CASInitSettings is unique for each supported runtime platform and can be cre
 Also you can change any properties of the asset using `CAS.MobileAds.BuildManager()`.  
 
 Here's an example of how to call `Initialize()` within the `Start()` method of a script attached to a GameObject:
+> ⚠️ Do not initialize mediated advertising SDKs (CAS does that for you).  
+> Not following this step will result in noticeable integration issues.
+
 ```c#
 using CAS;
 
 class CleverAdsSolutionsDemoScript : MonoBehaviour
 {
-    IMediationManager manager;
-    void Start()
+    public void Start()
+    {
+        IMediationManager manager = GetAdManager();
+    }
+    
+    public static IMediationManager GetAdManager()
     {
         // Configure MobileAds.settings before initialize
-        manager = MobileAds.BuildManager()
-           // Select first Manager Id from list in settings asset
-           .WithManagerIdAtIndex(0) 
+        return MobileAds.BuildManager()
            // Add initialize listener
            .WithInitListener((success, error) => {
               // CAS manager initialization done
@@ -42,8 +44,6 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
     }
 }
 ```
-> ⚠️ Do not initialize mediated advertising SDKs (CAS does that for you).  
-> Not following this step will result in noticeable integration issues.
 
 ## Ads processing
 CAS have functionality to limit the processing of specific `AdType`.  
@@ -57,17 +57,6 @@ manager.SetEnabledAd(AdType.Interstitial, false);
 - If processing is inactive then all calls to the selected ad type will fail with error `AdError.ManagerIsDisabled`.  
 - ⚠️ Turning off the processing leads to the complete destruction of the ready ads from memory. And reactivation after destruction requires a new load of ads to memory.
 - The state will not be saved between sessions.
-
-## Get the manager
-Feel free to call initialize again to get the manager when you've lost it:
-```cs
-IMediationManager manager = 
-  CAS.MobileAds.BuildManager()
-       .WithManagerIdAtIndex(indexInList)
-       .Initialize();
-```
-Initialization will only occur if it is needed.
-> ❕Static property `CAS.MobileAds.manager` can give you the first initialized manager or Null, but we do not recommend the property and it may be removed in future releases.
 
 ## Retrieve the Version Number
 To programmatically retrieve the Unity Plugin and the native SDK version number at runtime, CAS provides the following strings:

@@ -40,7 +40,7 @@ The event is invoked when the user clicks on the interstitial ad.
 - **On Ad Closed**  
 The event is invoked when the interstitial ad is closed.
 
-> ⭐ Using Ad objects automatically enable [Execute Events On Unity Thread](Configuring-SDK#execute-events-on-unity-thread) and invoke all callbacks in the Unity Thread to safe use of Unity API.
+> ⭐ Using Ad objects automatically enable `Execute Events On Unity Thread` option and invoke all callbacks in the Unity Thread to safe use of Unity API.
 
 ## Unity Events sample
 You can implement functions that correspond to ad callbacks. For example, if you want to handle when a interstitial ad fails to show:
@@ -78,4 +78,4 @@ While increasing the frequency of interstitial ads in your app might seem like a
 > - Follow our integration guides and implement our Ad Units:
 >   - [Banner Ads](Banner-Ad-object)
 >   - [Rewarded Ads](Rewarded-Ad-object)
-> - See the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.
+> - Read more about [Impression level data](Impression-Level-Data).

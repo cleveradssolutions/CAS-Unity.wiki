@@ -45,7 +45,7 @@ The event is invoked when the user clicks on the rewarded ad.
 - **On Ad Closed**  
 The event is invoked when the rewarded ad is closed.
 
-> ⭐ Using Ad objects automatically enable [Execute Events On Unity Thread](Configuring-SDK#execute-events-on-unity-thread) and invoke all callbacks in the Unity Thread to safe use of Unity API.
+> ⭐ Using Ad objects automatically enable `Execute Events On Unity Thread` option and invoke all callbacks in the Unity Thread to safe use of Unity API.
 
 ## Unity Events sample
 You can implement functions that correspond to ad callbacks. For example, if you want to handle when a banner ad fails to load:
@@ -62,14 +62,14 @@ public void OnReward() {
 ## Use RewardedAdObject from script
 Get the rewarded ad instance from the script:
 ```c#
-RewardedAdObject interstitial = interstitialObject.GetComponent<RewardedAdObject>();
+RewardedAdObject rewarded = rewardedObject.GetComponent<RewardedAdObject>();
 ```
 
 Before displaying a rewarded ad to users, you must present the user with an explicit choice to view rewarded ad content in exchange for a reward. Rewarded ads must always be an opt-in experience.  
 
 Show the rewarded ad:
 ```c#
-interstitial.Present();
+rewarded.Present();
 ```
 
 ***
@@ -78,4 +78,4 @@ interstitial.Present();
 > - Follow our integration guides and implement our Ad Units:
 >   - [Banner Ads](Banner-Ad-object)
 >   - [Rewarded Ads](Rewarded-Ad-object)
-> - See the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.
+> - Read more about [Impression level data](Impression-Level-Data).

@@ -37,7 +37,7 @@ The event is invoked when the user clicks on the ad.
 - **On Ad Closed**  
 The event is invoked when the ad is closed.
 
-> ⭐ Using Ad objects automatically enable [Execute Events On Unity Thread](Configuring-SDK#execute-events-on-unity-thread) and invoke all callbacks in the Unity Thread to safe use of Unity API.
+> ⭐ Using Ad objects automatically enable `Execute Events On Unity Thread` option and invoke all callbacks in the Unity Thread to safe use of Unity API.
 
 ## Unity Events sample
 You can implement functions that correspond to ad callbacks. For example, if you want to handle when the ad fails to shown:
@@ -72,4 +72,4 @@ adObject.allowReturnToPlayAd = false;
 >   - [Banner Ads](Banner-Ad-object)
 >   - [Interstitial Ads](Interstitial-Ad-object)
 >   - [Rewarded Ads](Rewarded-Ad-object)
-> - See the [Privacy page](Regulation-Settings) to learn how to ensure that your application complies with privacy regulations.
+> - Read more about [Impression level data](Impression-Level-Data).
