@@ -32,13 +32,12 @@ In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to c
 > ⭐ Repeat the following steps for each platform in Android Settings and iOS Settings windows.
 
 ## Manager Ids
-A `manager ID` is a unique ID number assigned to each of your ad placements when they're created in CAS.   
-In most cases, the manager Id is the same as the Google Play App  Bundle Id or the Apple iTunes App Id.
-
-> ⚠ In a real app, it is important that you use your actual CAS manager ID.  
-
-> ❕If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com).  
-> If you're just looking to experiment with the SDK, though, you can use the **Test Ad Mode** with any manager ID.  
+In most cases, a CAS Manager Id is the same as the Android App's package name, and the iOS App's store Id.
+- A [package name](https://developer.android.com/studio/build/application-id) uniquely identifies your app on the device and in the Google Play Store.
+- The store ID of an iOS app uniquely identifies your app in the Apple App Store.
+- You can find an app's store ID in the URL of your app’s Apple App Store listing. For example, the URL of an app page is `apps.apple.com/us/app/id123456789`. The app's store ID is `123456789`.
+-  If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com). 
+- In a real app, it is important that you use your actual CAS manager ID.  
 
 > ⭐ To work properly, you must define all identifiers that will be used in the application for a specific platform.
 
