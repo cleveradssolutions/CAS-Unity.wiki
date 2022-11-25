@@ -12,7 +12,7 @@ In your open Unity project, navigate to `Window -> Package Manager -> + -> Add p
 ![image](https://user-images.githubusercontent.com/22005013/135641554-c38422fa-995e-4e56-9c3a-a89a72172081.png)
 
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#2.9.6
+https://github.com/cleveradssolutions/CAS-Unity.git#2.9.7
 ```
 
 > ⭐ To receive release updates, please [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Unity?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Unity/subscription)
@@ -22,7 +22,7 @@ Open `YourProject/Packages/manifest.json` file in any text editor and add line i
 ```json
 { 
 "dependencies": {
-"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.9.6",
+"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#2.9.7",
 } 
 }
 ```
