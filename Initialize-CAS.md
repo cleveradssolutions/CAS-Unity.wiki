@@ -14,11 +14,11 @@ This needs to be done only once for each manager, ideally at app launch.
 
 If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com). In a real app, it is important that you use your actual CAS manager ID.  
 
-The settings for initializing the mediation manager are contained in a `CASInitSettings` asset.  
-The CASInitSettings is unique for each supported runtime platform and can be created and modified using the editor `Assets > CleverAdsSolutions > Settings` menu.  
+The settings for initializing the mediation manager are contained in a [IManagerBuilder](Configuring-SDK#allowed-ads-types-in-app) implementation.  
+The IManagerBuilder is unique for each supported runtime platform and can be created and modified using the editor `Assets > CleverAdsSolutions > Platform Settings` menu.  
 Also you can change any properties of the asset using `CAS.MobileAds.BuildManager()`.  
 
-Here's an example of how to call `Initialize()` within the `Start()` method of a script attached to a GameObject:
+Here's an example of how to call `Build()` within the `Start()` method of a script attached to a GameObject:
 > ⚠️ Do not initialize mediated advertising SDKs (CAS does that for you).  
 > Not following this step will result in noticeable integration issues.
 
@@ -36,11 +36,11 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
     {
         // Configure MobileAds.settings before initialize
         return MobileAds.BuildManager()
-           // Add initialize listener
+           // Optional initialize listener
            .WithInitListener((success, error) => {
               // CAS manager initialization done
            })
-           .Initialize();
+           .Build();
     }
 }
 ```
