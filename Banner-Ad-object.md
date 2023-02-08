@@ -24,7 +24,8 @@ This guide shows you how to integrate banner ads into a Unity app. In addition t
 
 ![image](https://user-images.githubusercontent.com/22005013/111324084-1fee3d00-8673-11eb-94a2-6cd2b6d001fd.png)
 
-> ⭐ An BannerAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
+> **Note**
+> An BannerAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
 
 ## Load Ad callbacks
 - **On Ad Loaded**  
@@ -40,7 +41,8 @@ The event is invoked when the user clicks on the banner ad.
 - **On Ad Hidden**  
 The event is invoked when the banner ad is hidden from screen.
 
-> ⭐ Using Ad objects automatically enable `Execute Events On Unity Thread` option and invoke all callbacks in the Unity Thread to safe use of Unity API.
+> **Note**
+> Using Ad objects automatically enable `Execute Events On Unity Thread` option and invoke all callbacks in the Unity Thread to safe use of Unity API.
 
 ## Unity Events sample
 You can implement functions that correspond to ad callbacks. For example, if you want to handle when a banner ad fails to load:

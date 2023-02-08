@@ -23,7 +23,8 @@ Enable Interstitial Ads (Third switch) for your game in `Assets > CleverAdsSolut
 > ❕For easier ads integration using the Unity Editor, try the new [InterstitialAdObject](Interstitial-Ad-object).
 
 ## Load an Ad
-> ⭐ By default, the **auto-load ads mode is used** and a load method does not need to be called.
+> **Note**
+> By default, the **auto-load ads mode is used** and a load method does not need to be called.
 > Call manual load ad before each show if you use `LoadingManagerMode.Manual only.
 
 Manual load ad.
@@ -36,7 +37,8 @@ You can ask for the ad availability directly by calling the following function:
 ```c#
 bool adLoaded = manager.IsReadyAd(AdType.Interstitial);
 ```
-> ⚠️ We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnInterstitialAdLoaded` event instead.
+> **Warning**
+> We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnInterstitialAdLoaded` event instead.
 
 ## Show the Ad
 To display the ad, call the following method with `AdType.Interstitial`:
@@ -61,7 +63,8 @@ manager.OnInterstitialAdClicked += () => Debug.Log("Interstitial clicked");
 // Called when the ad is closed.
 manager.OnInterstitialAdClosed += () => Debug.Log("Interstitial closed");
 ```
-> ⭐ Read more about event `OnInterstitialAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+> **Note**
+> Read more about event `OnInterstitialAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
 ## Minimum interval between impressions
 You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail.
@@ -78,7 +81,8 @@ If you need to wait for a period of time after the start of the game or after sh
 CAS.MobileAds.settings.RestartInterstitialInterval();
 ```
 
-> ⭐ We recommend define the interstitial ad impression interval once before mediation manager is initialized to be able to override the value remotely via the web interface.
+> **Note**
+> We recommend define the interstitial ad impression interval once before mediation manager is initialized to be able to override the value remotely via the web interface.
 
 ## Muted Ads Sounds
 Sounds in Interstitial and Rewarded ads mute state. Disabled by default.  

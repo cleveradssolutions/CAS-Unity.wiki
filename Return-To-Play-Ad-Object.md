@@ -19,7 +19,8 @@ This guide explains how to integrate interstitial ads into a Unity app.
 
 ![image](https://user-images.githubusercontent.com/22005013/124477297-8cb94e80-ddac-11eb-80d5-035875ed0eb1.png)
 
-> ⭐ An ReturnToPlayAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
+> **Note**
+> An ReturnToPlayAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
 
 ## Load Ad callbacks
 - **On Ad Loaded**  
@@ -37,7 +38,8 @@ The event is invoked when the user clicks on the ad.
 - **On Ad Closed**  
 The event is invoked when the ad is closed.
 
-> ⭐ Using Ad objects automatically enable `Execute Events On Unity Thread` option and invoke all callbacks in the Unity Thread to safe use of Unity API.
+> **Note**
+> Using Ad objects automatically enable `Execute Events On Unity Thread` option and invoke all callbacks in the Unity Thread to safe use of Unity API.
 
 ## Unity Events sample
 You can implement functions that correspond to ad callbacks. For example, if you want to handle when the ad fails to shown:

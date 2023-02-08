@@ -21,7 +21,8 @@ Enable Rewarded Ads (Fourth switch) for your game in `Assets > CleverAdsSolution
 > ❕For easier ads integration using the Unity Editor, try the new [RewardedAdObject](Rewarded-Ad-object).
 
 ## Load an Ad
-> ⭐ By default, the **auto-load ads mode is used** and a load method does not need to be called.
+> **Note**
+> By default, the **auto-load ads mode is used** and a load method does not need to be called.
 > Call manual load ad before each show if you use `LoadingManagerMode.Manual only.
 
 Manual load ad.
@@ -34,7 +35,8 @@ You can ask for the ad availability directly by calling the following function:
 ```cs
 bool adLoaded = manager.IsReadyAd(AdType.Rewarded);
 ```
-> ⚠️ We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnRewardedAdLoaded` event instead.
+> **Warning**
+> We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnRewardedAdLoaded` event instead.
 
 ## Show the Ad
 Before displaying a rewarded ad to users, you must present the user with an explicit choice to view rewarded ad content in exchange for a reward. Rewarded ads must always be an opt-in experience.
@@ -65,7 +67,8 @@ manager.OnRewardedAdCompleted += () => Debug.Log("The user earned the reward.");
 // Called when the ad is closed.
 manager.OnRewardedAdClosed += () => Debug.Log("Rewarded ad closed");
 ```
-> ⭐ Read more about event `OnRewardedAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+> **Note**
+> Read more about event `OnRewardedAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
 ## Muted Ads Sounds
 Sounds in Interstitial and Rewarded ads mute state. Disabled by default.  

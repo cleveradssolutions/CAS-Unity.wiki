@@ -22,7 +22,8 @@ CAS.MobileAds.settings.isExecuteEventsOnUnityThread = enable;
 Managing ad availability is not easy. Keeping a balance between maximum ad availability while minimizing waste (network calls - which may affect user experience and data usage - and calls to mediated networks APIs - which may negatively impact eCPM if their inventory never gets to be shown to a user) can turn out to be harder than expected. In fact, often, it is simply guess work as you cannot predict ahead of time when a user will reach a moment in your application or game where it makes sense to show an Interstitial or offer the possibility to watch a Rewarded ad.
 
 When you try to time your ad requests, this often results in not having a fill when you need it or having wasted fills that are never shown.  
-> ⭐ The CAS SDK provides an “auto-request” feature to address this problem.   
+> **Note**
+> The CAS SDK provides an “auto-request” feature to address this problem.   
 > By default, CAS SDK starts with auto-request enabled for all managers.  
 
 This means two things:
@@ -50,7 +51,8 @@ Change the Waterfall loading mode using the following method:
 ```c#
 CAS.MobileAds.settings.loadingMode = mode;
 ```
-> ❕You can set this option using the `Assets > CleverAdsSolutions > Settings > Other Settings`  window.
+> **Note**
+> You can set this option using the `Assets > CleverAdsSolutions > Settings > Other Settings`  window.
 
 ## Impression Analytics collection
 If your application uses [Google Analytics (Firebase)](https://firebase.google.com/docs/analytics) then Clever Ads Solutions collects ad impressions and states to analytic.  
@@ -61,7 +63,8 @@ Change the analytics collection flag at any time using the following method:
 ```c#
 CAS.MobileAds.settings.analyticsCollectionEnabled = enabled;
 ```
-> ❕You can set this option using the `Assets > CleverAdsSolutions > Settings > Other Settings`  window.
+> **Note**
+> You can set this option using the `Assets > CleverAdsSolutions > Settings > Other Settings`  window.
 
 ## Delay measurement of the Google SDK initialization
 By default, the Google Mobile Ads SDK initializes app measurement and begins sending user-level event data to Google immediately when the app starts. This initialization behavior ensures you can enable AdMob user metrics without making additional code changes.
@@ -69,16 +72,19 @@ By default, the Google Mobile Ads SDK initializes app measurement and begins sen
 However, if your app requires user consent before these events can be sent or you want increase start app performance, you can delay app measurement until CAS explicitly initialize the Mobile Ads SDK.
 
 To delay app measurement, just check option in `Assets > CleverAdsSolutions > Settings > Other Settings` 
-> ❕CAS Unity plugin will add the `<meta-data>` tag with `com.google.android.gms.ads.DELAY_APP_MEASUREMENT_INIT` to `AndroidManifest.xml`.
+> **Note**
+> CAS Unity plugin will add the `<meta-data>` tag with `com.google.android.gms.ads.DELAY_APP_MEASUREMENT_INIT` to `AndroidManifest.xml`.
 
 ## Auto check for CAS updates
 CAS check for new versions of the unity plugin when opening the settings window. If a new version is found then you will be prompted to update the plugin.  
 You can disable the auto check update and use the `Check for Updated` button at the top of the settings window.
-> ❕You can set this option using the `Assets > CleverAdsSolutions > Settings > Other Settings`  window.
+> **Note**
+> You can set this option using the `Assets > CleverAdsSolutions > Settings > Other Settings`  window.
 
 ## Most popular country of users
 CAS uses a mediation configuration caching system to handle unexpected situations.  
 You can select the country for which the configuration cache will be prepared in build resources.  
 The country must be specified by [ISO 3166-1 alpha-2 codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). 
 
-> ❕You can set this option using the `Assets > CleverAdsSolutions > Settings > Other Settings`  window.
+> **Note**
+> You can set this option using the `Assets > CleverAdsSolutions > Settings > Other Settings`  window.

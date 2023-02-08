@@ -55,7 +55,8 @@ string networkSDKVersion = impression.versionInfo;
 string casUnitId = impression.identifier;
 ```
 
-> ⚠ `impression.creativeIdentifier` may return null.
+> **Warning**
+>  `impression.creativeIdentifier` may return null.
 
 A list of all supported networks can be found in `AdNetwork` class. For example:
 ```csharp

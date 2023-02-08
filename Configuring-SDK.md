@@ -39,7 +39,8 @@ In most cases, a CAS Manager Id is the same as the Android App's package name, a
 -  If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com). 
 - In a real app, it is important that you use your actual CAS manager ID.  
 
-> ⭐ To work properly, you must define all identifiers that will be used in the application for a specific platform.
+> **Note**
+> To work properly, you must define all identifiers that will be used in the application for a specific platform.
 
 ## Select ad formats to use
 To improve the performance of your application, we recommend that you only allow ad types that will actually be used in the application.  
@@ -68,8 +69,6 @@ Clever Ads Solutions provide ready-made solutions for you to choose from.
 
 In the following table, you can see all the ad networks supported by Clever Ads Solutions. And a list of partners that are included in the Optimal and Families Ads solutions.  
 
-> ⚠️ Please note that some ad networks require you to do Additional integration steps: [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps), [Chartboost](Additional-Chartboost-steps).  
-
 | Network | Banner | Interstitial | Rewarded | Optimal | Families |
 |:-------:|:------:|:------------:|:--------:|:-------:|:---------:|
 | [CAS Base] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
@@ -91,7 +90,11 @@ In the following table, you can see all the ad networks supported by Clever Ads 
 | [Chartboost] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :heavy_minus_sign: |
 | [DigitalTurbine] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :heavy_minus_sign: |
 
-> ⚠️ Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
+> **Warning**
+> Some ad networks require you to do Additional integration steps: [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps), [Chartboost](Additional-Chartboost-steps).  
+
+> **Warning**
+> Changing dependencies will change the Android project setting. Please use Android Resolver after the change complete at bottom of the window.
 
 ## Advanced Integration
 Advanced integration makes it possible to choose any variations of mediation networks.
@@ -102,7 +105,7 @@ Cross-promotion is an app marketing strategy in which app developers promote one
 
 Start your cross promotion campaign with CAS [here](https://cleveradssolutions.com).  
 
-> ⭐ CrossPromotion can be installed/removed using `Solutions` section.
+> ⭐ CrossPromotion can be installed/removed using `Advanced` section.
 
 ***
 > 🔗 **Done! What’s Next?**  
