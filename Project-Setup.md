@@ -15,7 +15,7 @@ In your open Unity project, navigate to `Window -> Package Manager -> + -> Add p
 https://github.com/cleveradssolutions/CAS-Unity.git#3.0.1
 ```
 
-> **Note**
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > To receive release updates, please [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Unity?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Unity/subscription)
 
 ### Option 2 Modify manifest.json

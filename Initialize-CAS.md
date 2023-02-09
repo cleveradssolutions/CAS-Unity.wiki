@@ -19,7 +19,8 @@ The IManagerBuilder is unique for each supported runtime platform and can be cre
 Also you can change any properties of the asset using `CAS.MobileAds.BuildManager()`.  
 
 Here's an example of how to call `Build()` within the `Start()` method of a script attached to a GameObject:
-> **Warning**
+
+> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
 > Do not initialize mediated advertising SDKs (CAS does that for you).  
 > Not following this step will result in noticeable integration issues.
 

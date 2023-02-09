@@ -44,7 +44,7 @@ manager.SetAppReturnAdsEnabled(false);
 ```
 
 ***
-> **What’s Next?**  
+> 🔗 **Done! What’s Next?**  
 > 
 > - Try another ad format:
 >   - [Banner Ads](Banner-Ads)

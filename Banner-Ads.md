@@ -12,7 +12,6 @@ Implementation by [UnityEditor](Banner-Ad-object) | **Script C#**
 - [Current rect in pixels](#current-rect-in-pixels)
 - [Ad refresh rate](#ad-refresh-rate)
 - [Free ad memory](#free-ad-memory)
-- [Samples](#samples)
 ***
 
 Banner ads are rectangular image or text ads that occupy a spot on screen. They stay on screen while users are interacting with the app, and can refresh automatically after a certain period of time. If you're new to mobile advertising, they're a great place to start.  
@@ -40,8 +39,10 @@ Get the ad view interface for specific `AdSize`:
 ```cs
 IAdView adView = manager.GetAdView( AdSize.Banner );
 ```
-> **Note**
+
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > If a view for specific size has already been created then a reference to it will be returned without creating a new one.  
+
 
 ### Adaptive banners 
 Adaptive banners are the next generation of responsive ads, maximizing performance by optimizing ad size for each device.  
@@ -65,7 +66,7 @@ You can ask for the ad availability directly by calling the following function:
 ```cs
 bool bannerLoaded = adView.isReady;
 ```
-> **Warning**
+> <img alt="Issue" src="https://github.com/cleveradssolutions/.github/blob/main/badge/issue.svg"><br>
 > We don’t recommend waiting for `isReady` to change in an Update or Coroutine. This property call the native SDK and can affect the performance of your game. Subscribe to the `OnLoaded` event instead.
 
 ## Display the Ad
@@ -78,7 +79,7 @@ When you need to hide AdView from the user, just deactivate it:
 ```cs
 adView.SetActive(false);
 ```
-> **Note**
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > You can change the banner's activity even if it is not ready to be shown yet. When the ad is ready, banner will shown automatically.
 
 ## Ad events
@@ -113,7 +114,8 @@ adView.SetPosition(xOffsetInDP, yOffsetInDP);
 ```
 The top-left corner of the AdView will be positioned at the `x` and `y` values passed to the method, where the origin is the top-left of the screen.  
 The coordinates on the screen are determined not in pixels, but in Density-independent Pixels(DP).  
-> **Note**
+
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > When the ad view is positioned using coordinates, the `adView.position` == `AdPosition.TopLeft`.
 
 ## Current rect in pixels
@@ -130,7 +132,8 @@ Vector2 adPositionInPixels = rect.position;
 ## Ad Refresh rate
 An ad unit’s automatic refresh rate (in seconds) determines how often a new ad request is generated for that ad unit.  
 We recommended using refresh rate 30 seconds. However, you can choose any value you want longer than 10 seconds.  
-> **Note**
+
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > Ad requests should not be made when the device screen is turned off.  
 
 Change the banner automatic refresh rate using the following method:
@@ -149,8 +152,8 @@ adView.Dispose();
 ```
 After calling `Dispose()`, you can use [GetAdView()](#ad-size) method to create a new view.
 
-## Samples
-- [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleController.cs) — a minimal implementation of all ad formats
+> <img alt="Example" src="https://github.com/cleveradssolutions/.github/blob/main/badge/example.svg"><br>
+> - [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleCSharp/CSharpSampleController.cs) — a minimal implementation of all ad formats 
 
 ***
 >  🔗 **Done! What’s Next?**  

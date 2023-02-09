@@ -9,8 +9,6 @@ Implementation by [UnityEditor](Interstitial-Ad-object) | **Script C#**
 - [Minimum interval between impressions](#minimum-interval-between-impressions)
 - [Muted Ads Sounds](#muted-ads-sounds)
 - [Some best practices](#some-best-practices)
-- [Samples](#samples)
-
 ***
 
 Interstitial ads are full-screen ads that cover the interface of their host app. They're typically displayed at natural transition points in the flow of an app, such as during the pause between levels in a game. When an app shows an interstitial ad, the user has the choice to either tap on the ad and continue to its destination or close it and return to the app.  
@@ -23,7 +21,7 @@ Enable Interstitial Ads (Third switch) for your game in `Assets > CleverAdsSolut
 > ❕For easier ads integration using the Unity Editor, try the new [InterstitialAdObject](Interstitial-Ad-object).
 
 ## Load an Ad
-> **Note**
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > By default, the **auto-load ads mode is used** and a load method does not need to be called.
 > Call manual load ad before each show if you use `LoadingManagerMode.Manual only.
 
@@ -37,8 +35,9 @@ You can ask for the ad availability directly by calling the following function:
 ```c#
 bool adLoaded = manager.IsReadyAd(AdType.Interstitial);
 ```
-> **Warning**
-> We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnInterstitialAdLoaded` event instead.
+> <img alt="Issue" src="https://github.com/cleveradssolutions/.github/blob/main/badge/issue.svg"><br>
+> We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game.  
+> Subscribe to the `OnInterstitialAdLoaded` event instead.
 
 ## Show the Ad
 To display the ad, call the following method with `AdType.Interstitial`:
@@ -63,8 +62,8 @@ manager.OnInterstitialAdClicked += () => Debug.Log("Interstitial clicked");
 // Called when the ad is closed.
 manager.OnInterstitialAdClosed += () => Debug.Log("Interstitial closed");
 ```
-> **Note**
-> Read more about event `OnInterstitialAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> Read more about event `OnInterstitialAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
 ## Minimum interval between impressions
 You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail.
@@ -81,7 +80,7 @@ If you need to wait for a period of time after the start of the game or after sh
 CAS.MobileAds.settings.RestartInterstitialInterval();
 ```
 
-> **Note**
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > We recommend define the interstitial ad impression interval once before mediation manager is initialized to be able to override the value remotely via the web interface.
 
 ## Muted Ads Sounds
@@ -98,8 +97,8 @@ There are a number of different types of interstitial ads: text, image, video, a
 - **Don't flood the user with ads.**  
 While increasing the frequency of interstitial ads in your app might seem like a great way to increase revenue, it can also degrade the user experience and lower clickthrough rates. Make sure that users aren't so frequently interrupted that they're no longer able to enjoy the use of your app.
 
-## Samples
-- [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleController.cs) — a minimal implementation of all ad formats
+> <img alt="Example" src="https://github.com/cleveradssolutions/.github/blob/main/badge/example.svg"><br>
+> - [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleCSharp/CSharpSampleController.cs) — a minimal implementation of all ad formats 
 
 ***
 >  🔗 **Done! What’s Next?**  

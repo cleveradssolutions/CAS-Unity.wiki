@@ -12,36 +12,40 @@
 CleverAdsSolutions enables you to access detailed information for each impression through the impressions callback APIs. The information includes, for example, which demand source served the ad, the expected or exact revenue associated with it. In addition, it contains granular details to allow you to analyze and, ultimately, optimize user acquisition strategies. 
 
 ## Ad Impression
-`CASImpression` (`CASStatusHandler` for Objective-C) is an interface for getting detailed information about the current ad impression, such as revenue and ad creative details.  
+`AdMetaData` is an class for getting detailed information about the current ad impression, such as revenue and ad creative details.  
 
 Each ad format has a callback to receive an `AdImpression` about the current impression.  
 The code below demonstrates how to handle impression events for Interstitial ad and Banner ad:
 ```csharp
-manager.OnInterstitialAdOpening += (impression) =>
-{
-    // Get ad details using impression parameter
-}
+
 manager.GetAdView(AdSize.Banner).OnImpression += (view, impression) =>
 {
-    // Get ad details using impression parameter
+    // Get ad details of Banner Ad using impression parameter
+}
+manager.OnInterstitialAdImpression += (impression) =>
+{
+    // Get ad details of Interstitial Ad using impression parameter
+}
+manager.OnRewardedAdImpression += (impression) =>
+{
+    // Get ad details of Rewarded Ad using impression parameter
 }
 ```
 
 ### Ad revenue
-Use the `cpm` property to get a revenue estimate for the current impression.  
-The value of the `cpm` property is Cost Per Mille estimated impressions. To earn per impression revenue, follow these steps: 
+The revenue generated for the impression (USD). The revenue value is either estimated or exact, according to the `priceAccuracy` property. 
 ```csharp
-double cpm = impression.cpm;
+double revenue = impression.revenue;
 ```
-You can also check the precision estimate for the `cpm` value, as shown in the following example:
+You can also check the precision estimate for the `revenue` value, as shown in the following example:
 ```csharp
 PriceAccuracy precision = impression.priceAccuracy;
 if (precision == PriceAccuracy.Floor) {
-    // The value is minimum eCPM, obtained from the ad network waterfall configuration.
+    // The estimated revenue, can also be a minimum price (floor) for ad impression.
 } else if (precision == PriceAccuracy.Bid) {
-    // The value is exact and committed per 1000 impressions
+    // The revenue provided as part of the real-time auction.
 } else{
-    // The value is not disclosed by the demand source. cpm will return 0. 
+    // The revenue is '0', when the demand source does not agree to disclose the payout of impression. 
 }
 ```
 
@@ -55,8 +59,8 @@ string networkSDKVersion = impression.versionInfo;
 string casUnitId = impression.identifier;
 ```
 
-> **Warning**
->  `impression.creativeIdentifier` may return null.
+> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
+> `impression.creativeIdentifier` may return null.
 
 A list of all supported networks can be found in `AdNetwork` class. For example:
 ```csharp
@@ -71,7 +75,9 @@ CAS count the number of ad impressions and the total revenue of all formats at t
 int totalImpressions = impression.impressionDepth;
 double totalRevenue = impression.lifetimeRevenue;
 ```
-> ⭐ Progress is saved between sessions until the user clears your app's data.
+
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> Progress is saved between sessions until the user clears your app's data.
 
 ## Automatic collect ad revenue
 The CleverAdsSolution SDK have feature to automatically logs the [ad_impression](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.Event#public-static-final-string-ad_impression) event whenever your users see an ad impression. Optionally, the alternative event name can be `CAS_Impression`.  
@@ -86,15 +92,13 @@ if (impression.priceAccuracy == PriceAccuracy.Undisclosed)
     return;
 }
         
-double revenue = impression.cpm / 1000.0;
-
 Firebase.Analytics.Parameter[] AdParameters = {
     new Firebase.Analytics.Parameter("ad_platform", "CAS"),
     new Firebase.Analytics.Parameter("ad_source", impression.network),
     new Firebase.Analytics.Parameter("ad_unit_name", impression.identifier),
     new Firebase.Analytics.Parameter("ad_format", impression.adType.ToString()),
-    new Firebase.Analytics.Parameter("currency","USD"),
-    new Firebase.Analytics.Parameter("value", revenue)
+    new Firebase.Analytics.Parameter("currency", "USD"),
+    new Firebase.Analytics.Parameter("value", impression.revenue)
 };
 Firebase.Analytics.FirebaseAnalytics.LogEvent("ad_impression", AdParameters);
 ```

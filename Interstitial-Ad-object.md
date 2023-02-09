@@ -22,7 +22,7 @@ This guide explains how to integrate interstitial ads into a Unity app.
 
 ![image](https://user-images.githubusercontent.com/22005013/111333835-b45c9d80-867b-11eb-8c80-eca9dace2f7e.png)
 
-> **Note**
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > An InterstitialAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
 
 ## Load Ad callbacks
@@ -40,9 +40,6 @@ The event is invoked when the interstitial ad is shown.
 The event is invoked when the user clicks on the interstitial ad.
 - **On Ad Closed**  
 The event is invoked when the interstitial ad is closed.
-
-> **Note**
-> Using Ad objects automatically enable `Execute Events On Unity Thread` option and invoke all callbacks in the Unity Thread to safe use of Unity API.
 
 ## Unity Events sample
 You can implement functions that correspond to ad callbacks. For example, if you want to handle when a interstitial ad fails to show:
@@ -75,7 +72,7 @@ There are a number of different types of interstitial ads: text, image, video, a
 While increasing the frequency of interstitial ads in your app might seem like a great way to increase revenue, it can also degrade the user experience and lower clickthrough rates. Make sure that users aren't so frequently interrupted that they're no longer able to enjoy the use of your app.
 
 ***
-> **What’s Next?**  
+> 🔗 **Done! What’s Next?**  
 > 
 > - Follow our integration guides and implement our Ad Units:
 >   - [Banner Ads](Banner-Ad-object)

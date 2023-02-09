@@ -27,7 +27,7 @@ The interstitial ad interval will restart after the rewarded ad is closed.
 - **OnReward**  
 The most important event is called when the user is rewarded for watching a video
 
-> **Note**
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > An RewardedAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
 
 ## Load Ad callbacks
@@ -45,9 +45,6 @@ The event is invoked when the rewarded ad is shown.
 The event is invoked when the user clicks on the rewarded ad.
 - **On Ad Closed**  
 The event is invoked when the rewarded ad is closed.
-
-> **Note**
-> Using Ad objects automatically enable `Execute Events On Unity Thread` option and invoke all callbacks in the Unity Thread to safe use of Unity API.
 
 ## Unity Events sample
 You can implement functions that correspond to ad callbacks. For example, if you want to handle when a banner ad fails to load:

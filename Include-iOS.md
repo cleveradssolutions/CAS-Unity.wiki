@@ -11,13 +11,12 @@
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
 
 ## Install Cocoapods
-Make sure that [Cocoapods](https://cocoapods.org) is installed.  
+iOS dependencies are identified using  [Cocoapods](https://cocoapods.org). CocoaPods resolve is run as a post build process step.  
+Make sure that Cocoapods is installed: 
 In the Unity editor, select: `Assets > External Dependency Manager > iOS Resolver > Install Cocoapods`  
 
-> **Warning**
+> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
 > Use the generated `.xcworkspace` instead of the standard Xcode project. An xcworkspace is generated that includes the required dependency libraries. 
-
-> 🌟 iOS dependencies are identified using CocoaPods. CocoaPods is run as a post build process step.
 
 ## Link frameworks statically
 In the Unity editor, open `Assets > External Dependency Manager > iOS Resolver > Settings` menu. 

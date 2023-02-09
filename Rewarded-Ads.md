@@ -8,7 +8,6 @@ Implementation by [UnityEditor](Rewarded-Ad-object) | **Script C#**
 - [Ad events](#ad-events)
 - [Muted Ads Sounds](#muted-ads-sounds)
 - [Allow Interstitial ads](#allow-interstitial-ads)
-- [Samples](#samples)
 ***
 
 Rewarded ads are ads that users have the option of interacting with in exchange for in-app rewards. 
@@ -21,7 +20,7 @@ Enable Rewarded Ads (Fourth switch) for your game in `Assets > CleverAdsSolution
 > ❕For easier ads integration using the Unity Editor, try the new [RewardedAdObject](Rewarded-Ad-object).
 
 ## Load an Ad
-> **Note**
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > By default, the **auto-load ads mode is used** and a load method does not need to be called.
 > Call manual load ad before each show if you use `LoadingManagerMode.Manual only.
 
@@ -35,7 +34,7 @@ You can ask for the ad availability directly by calling the following function:
 ```cs
 bool adLoaded = manager.IsReadyAd(AdType.Rewarded);
 ```
-> **Warning**
+> <img alt="Issue" src="https://github.com/cleveradssolutions/.github/blob/main/badge/issue.svg"><br>
 > We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnRewardedAdLoaded` event instead.
 
 ## Show the Ad
@@ -67,8 +66,8 @@ manager.OnRewardedAdCompleted += () => Debug.Log("The user earned the reward.");
 // Called when the ad is closed.
 manager.OnRewardedAdClosed += () => Debug.Log("Rewarded ad closed");
 ```
-> **Note**
-> Read more about event `OnRewardedAdOpening` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> Read more about event `OnRewardedAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
 ## Muted Ads Sounds
 Sounds in Interstitial and Rewarded ads mute state. Disabled by default.  
@@ -86,8 +85,8 @@ Change the flag at any time using the following method:
 CAS.MobileAds.settings.allowInterstitialAdsWhenVideoCostAreLower = allow;
 ```
 
-## Samples
-- [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleController.cs) — a minimal implementation of all ad formats
+> <img alt="Example" src="https://github.com/cleveradssolutions/.github/blob/main/badge/example.svg"><br>
+> - [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleCSharp/CSharpSampleController.cs) — a minimal implementation of all ad formats 
 
 ***
 >  🔗 **Done! What’s Next?**  

@@ -6,7 +6,7 @@ Implementation by **UnityEditor** | [Script C#](Initialize-CAS)
 To display ads, you must initialize the mediation manager with a unique Manager ID.   
 This needs to be done only once for each manager, ideally on first scene.  
 
-> **Warning**
+> <img alt="Issue" src="https://github.com/cleveradssolutions/.github/blob/main/badge/issue.svg"><br>
 > If you are working with Facebook Audience Network then you must set [Facebook Data Processing Options](Preparing-Mediated-Networks#facebook-audience-network), but the `Manager Ad Object` does not provide such possibilities. Please use [Script C#](Initialize-CAS) implementation.  
 
 1. Add an GameObject to your scene using `GameObject > Create Empty` in the Unity Editor.

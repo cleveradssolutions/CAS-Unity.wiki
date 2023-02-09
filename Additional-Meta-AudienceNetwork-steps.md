@@ -29,7 +29,9 @@ CAS.ATTrackingStatus.Request((status) => {
     .Initialize();
 });
 ```
-> ⭐ This functionality is for iOS only and will not have any effect on Android.
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> This functionality is for iOS only and will not have any effect on Android.
+
 
 ## Facebook SDK Migration
 If your project uses the [Facebook Unity SDK](https://developers.facebook.com/docs/unity/change-log), you must be on version 11.0 or later for the MAX Facebook Audience Network adapter to function. To migrate from an older version of Facebook Unity SDK, delete the `Assets/FacebookSDK` directory, then download and re-import the latest version [here](https://developers.facebook.com/docs/unity/downloads).❕
