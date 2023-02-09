@@ -62,6 +62,11 @@ manager.OnInterstitialAdClicked += () => Debug.Log("Interstitial clicked");
 // Called when the ad is closed.
 manager.OnInterstitialAdClosed += () => Debug.Log("Interstitial closed");
 ```
+
+> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
+> When an error occurs during ad impression, executed the `OnInterstitialAdFailedToShow` only.  
+> `OnInterstitialAdClosed` in this case will not be executed, since the impression is not considered successful.
+
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > Read more about event `OnInterstitialAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 

@@ -66,6 +66,11 @@ manager.OnRewardedAdCompleted += () => Debug.Log("The user earned the reward.");
 // Called when the ad is closed.
 manager.OnRewardedAdClosed += () => Debug.Log("Rewarded ad closed");
 ```
+
+> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
+> When an error occurs during ad impression, executed the `OnRewardedAdFailedToShow` only.  
+> `OnRewardedAdClosed` in this case will not be executed, since the impression is not considered successful.
+
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
 > Read more about event `OnRewardedAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
