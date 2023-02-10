@@ -5,6 +5,7 @@
 - [Link frameworks statically](#link-frameworks-statically)
 - [Track Location Enabled](#track-location-enabled)
 - [Application pause on background](#application-pause-on-background)
+- [SKAdNetwork](#skadnetwork)
 - [iOS 15 Global SKAdNetwork Reporting](#ios-15-global-skadnetwork-reporting)
 - [Mute Other Audio Sources](#mute-other-audio-sources)
 ***
@@ -41,6 +42,11 @@ Change the flag at any time using the following method:
 ```c#
 CAS.MobileAds.settings.iOSAppPauseOnBackground = false;
 ```
+
+## SKAdNetwork
+SKAdNetwork is a privacy safe method provided by Apple for ad networks to track installs. Up until iOS 14, most ad network campaign attribution has been based on a user's IDFA, but on iOS 14 and beyond, IDFAs will be less usable as a way to attribute which users have installed based on which ads they have interacted with.
+
+The CAS Unity Plugin **automatically updates** your app’s `Info.plist` with network-specific identifiers.
 
 ## iOS 15 Global SKAdNetwork Reporting
 Starting with iOS 15, Apple allows developers to send a copy of their SKAdNetwork install postbacks to an endpoint of their choice.  
