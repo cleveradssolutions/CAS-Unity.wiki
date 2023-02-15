@@ -128,7 +128,7 @@ The following instructions apply if you are using your own or a third-party part
 > <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
 > You must set the privacy options before creating the CAS Manager to disable the automatic CAS consent flow and advertising SDKs are initialized respecting the user's consent.
 
-## Request Apple App Tracking Transparency framework
+### Request Apple App Tracking Transparency framework
 Call `CAS.ATTrackingStatus.Request()` to present the app-tracking authorization request to the end user.  
 We recommend waiting for the completion callback prior to initialize CAS SDK so that if the user grants the App Tracking Transparency permission, the CAS mediation can use the IDFA in ad requests.
 ```cs
