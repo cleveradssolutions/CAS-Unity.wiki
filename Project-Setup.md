@@ -1,6 +1,5 @@
 - [Add the CAS package to Your Project](#add-the-cas-package-to-your-project)
 - [Add the External Dependency Manager for Unity](#add-the-external-dependency-manager-for-unity)
-- [Documentation comments issue with Assembly Definition](#documentation-comments-issue-with-assembly-definition)
 ***
 
 ## Add the CAS package to Your Project
@@ -12,7 +11,7 @@ In your open Unity project, navigate to `Window -> Package Manager -> + -> Add p
 ![image](https://user-images.githubusercontent.com/22005013/135641554-c38422fa-995e-4e56-9c3a-a89a72172081.png)
 
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#3.0.1
+https://github.com/cleveradssolutions/CAS-Unity.git#3.0.2
 ```
 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
@@ -23,7 +22,7 @@ Open `YourProject/Packages/manifest.json` file in any text editor and add line i
 ```json
 { 
 "dependencies": {
-"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#3.0.1",
+"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#3.0.2",
 } 
 }
 ```
@@ -38,15 +37,6 @@ The CAS Unity plugin is distributed with the [External Dependency Manager for Un
 1. Download latest [external-dependency-manager.unitypackage](https://github.com/googlesamples/unity-jar-resolver/blob/master/external-dependency-manager-latest.unitypackage).
 2. In your open Unity project, navigate to `Assets > Import Package > Custom Package`.
 3. In the `Import Unity Package` window, make sure all of the files are selected and click **Import**.
-
-## Documentation comments issue with Assembly Definition
-Unity still does not generate XML documentation for compiled assemblies in packages. It does however provide options to reference the package sources instead of the compiled assemblies, in which case the documentation will be picked up (and your editor will have to index more files).
-1. Go to `Preferences > External Tools`
-2. Check the Generate `.csproj` files for:
-   - [x] Git packages
-3. Press Regenerate project files button.  
-
-![image](https://user-images.githubusercontent.com/22005013/166686831-4f1d8440-7b96-4498-9147-4339eae8f745.png)
 
 ***
 > 🔗 **Done! What’s Next?**  
