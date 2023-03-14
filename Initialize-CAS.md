@@ -54,7 +54,7 @@ Or if you have determined that the user will no longer need to be shown ads, for
 The default ad type activity is selected in the [settings window](Configuring-SDK#allowed-ads-types-in-app).  
 However, the state can be changed after initialization using the following methods:
 ```cs
-manager.SetEnabledAd(AdType.Interstitial, false);
+manager.SetEnableAd(AdType.Interstitial, false);
 ```
 - If processing is inactive then all calls to the selected ad type will fail with error `AdError.ManagerIsDisabled`.  
 - ⚠️ Turning off the processing leads to the complete destruction of the ready ads from memory. And reactivation after destruction requires a new load of ads to memory.
