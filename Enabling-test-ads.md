@@ -35,11 +35,9 @@ To get test ads on this device, set "12345678901234567890123456789012"
 3. Copy your alphanumeric test device ID to your clipboard.
 4. Modify your code to set the test device ID through `SetTestDeviceIds` before CAS manager initialize.
 ```csharp
-void Start(){
-  var deviceIds = new List<string>();
-  deviceIds.Add("2077ef9a63d2b398840261c8221a0c9b");
-  CAS.MobileAds.settings.SetTestDeviceIds(deviceIds);
-}
+CAS.MobileAds.settings.SetTestDeviceIds(new[] {
+   "12345678901234567890123456789012"
+});
 ```
 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
