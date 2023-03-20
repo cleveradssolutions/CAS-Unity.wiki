@@ -4,12 +4,12 @@ Prerequisites:
 - Unity Editor version
   - 2018.4, 2019, 2020, 2021.2
 - Android
-  - Minimum API Level: 19
+  - Minimum API Level: 21
   - Target API Level: 31
   - Gradle 3.4.3 or higher
 - iOS
   - XCode version 14.0 or higher
-  - Target iOS version: 11
+  - Target iOS version: 12
   - Cocoapods 1.10 or higher
 
 Integrating the CAS SDK into an app is the first step toward displaying ads and earning revenue.  
