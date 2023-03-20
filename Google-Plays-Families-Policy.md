@@ -12,4 +12,4 @@ The [advertising ID](https://support.google.com/googleplay/android-developer/ans
 
 With Android 12 many mediation partners are starting to include the `com.google.android.gms.permission.AD_ID` permission in the SDK’s library manifest but Families Policy, require that apps not use the Ad ID.  
 You must prevent the permission from getting merged into your app by including the following element in your manifest.  
-To do this, just check `Remove permission to use Advertising ID` option in `Android Settings` window to remove the permission for all manifests.
+To do this, just select `Removed` for `Advertiser ID permission` option in `Assets > CleverAdsSolutions > Android Settings > Other settings` window.
