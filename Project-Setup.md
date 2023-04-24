@@ -11,7 +11,7 @@ In your open Unity project, navigate to `Window -> Package Manager -> + -> Add p
 ![image](https://user-images.githubusercontent.com/22005013/135641554-c38422fa-995e-4e56-9c3a-a89a72172081.png)
 
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#3.1.2
+https://github.com/cleveradssolutions/CAS-Unity.git#3.1.3
 ```
 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
@@ -22,7 +22,7 @@ Open `YourProject/Packages/manifest.json` file in any text editor and add line i
 ```json
 { 
 "dependencies": {
-"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#3.1.2",
+"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#3.1.3",
 } 
 }
 ```
