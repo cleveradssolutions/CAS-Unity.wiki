@@ -1,9 +1,8 @@
 ## Integration
-- [Project Setup](Project-Setup)
+- [Project Setup](Home)
 - [Configuring SDK](Configuring-SDK)
 - [Include Android](Include-Android)
   - [Google Play’s Families Policy](Google-Plays-Families-Policy)
-  - [Update Android Manifest](Update-Android-Manifest)
 - [Include iOS](Include-iOS)  
   - [Apple Kids Category](https://github.com/cleveradssolutions/CAS-iOS/wiki/Apple-Kids-Category)
   - [AppStore data disclosure](https://github.com/cleveradssolutions/CAS-iOS/wiki/AppStore-data-disclosure)

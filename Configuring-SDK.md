@@ -20,13 +20,14 @@
 [DigitalTurbine]: https://www.digitalturbine.com
 
 > :zap: Before you start  
-> Make sure you have correctly [setup project](Project-Setup).  
+> Make sure you have correctly [setup project](Home).  
 
 1. [Set Manager Ids](#manager-ids)
 2. [Select ad formats to use](#select-ad-formats-to-use)
-3. [Add Ads Solution](#add-ads-solution)
-4. [Advanced Integration](#advanced-integration)
-5. [Cross-promotion](#cross-promotion)
+3. [Select target audience](#select-target-audience)
+4. [Add Ads Solution](#add-ads-solution)
+5. [Advanced Integration](#advanced-integration)
+6. [Cross-promotion](#cross-promotion)
 ***
 In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to create and modify default settings for each native platform.  
 > ⭐ Repeat the following steps for each platform in Android Settings and iOS Settings windows.
@@ -98,7 +99,7 @@ In the following table, you can see all the ad networks supported by Clever Ads 
 
 ## Advanced Integration
 Advanced integration makes it possible to choose any variations of mediation networks.
-Feel free not to use ready-made solutions, and choose which mediated ad networks you want to integrate by checking the boxes in `Advanced Integration` section of settings window.
+Feel free not to use ready-made solutions, and choose which mediated ad networks you want to integrate by checking the boxes in `Mediation Adapters` section of settings window.
 
 ## Cross-promotion
 Cross-promotion is an app marketing strategy in which app developers promote one of their titles on another one of their titles. Cross promoting is especially effective for developers with large portfolios of games as a means to move users across titles and use the opportunity to scale each of their apps. This is most commonly used by hyper-casual publishers who have relatively low retention, and use cross promotion to keep users within their app portfolio.  
@@ -106,7 +107,7 @@ Cross-promotion is an app marketing strategy in which app developers promote one
 Start your cross promotion campaign with CAS [here](https://cleveradssolutions.com).  
 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
->  CrossPromotion can be installed/removed using `Advanced` section.
+>  CrossPromotion can be installed/removed using `Mediation Adapters` section.
 
 ***
 > 🔗 **Done! What’s Next?**  
