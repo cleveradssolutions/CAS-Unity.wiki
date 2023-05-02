@@ -16,11 +16,14 @@ To enable this process, follow these steps:
 - Go to: `Player Settings > Publishing Settings > Build`
 - [x] `Custom Main Gradle Template` to configure third party dependencies.
 - [x] `Custom Launcher Gradle Template` to enable MultiDEX.  
-You can read more about MuliDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).  
+  You can read more about MuliDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).  
 - [x] `Custom Base Gradle Template` to update Gradle plugin with fix support Android 11.  
-You can read more about fix Gradle plugin with support Android 11 on the [Android Deleveloper page](https://android-developers.googleblog.com/2020/07/preparing-your-build-for-package-visibility-in-android-11.html).  
+  You can read more about fix Gradle plugin with support Android 11 on the [Android Deleveloper page](https://android-developers.googleblog.com/2020/07/preparing-your-build-for-package-visibility-in-android-11.html).  
 - [x] `Custom Gradle Properties Template` to use Jetfier by EDM4U.
 - [x] `Custom Main Manifest` to modify application manifest.
+- Unity 2022.2+
+- [x] `Custom Gradle Settings Template` to include maven repositories  
+  Support Android Gradle Plugin version 7.1.0+
 
 ![image](https://user-images.githubusercontent.com/22005013/118801877-2afb5e80-b8aa-11eb-8cbf-1a59499c5d5d.png)
 
@@ -35,49 +38,6 @@ You can read more about fix Gradle plugin with support Android 11 on the [Androi
 - Save your changes, by pressing `OK`
 
 In the Unity editor, select `Assets > External Dependency Manager > Android Resolver > Resolve`. The Unity External Dependency Manager library will append dependencies to `mainTemplate.gradle` of your Unity app.
-
-### Unity 2022.2+ Support
-Unity switched to the new Android Gradle Plugin version (7.1.0). In this version, the repository setting was moved from the top-level `build.gradle` file to the `setting.gradle` file.  
-
-<details><summary>The error example from Unity Editor Log</summary>
-
-```
-Execution failed for task ':launcher:checkReleaseDuplicateClasses'.
-> Could not resolve all files for configuration ':launcher:releaseRuntimeClasspath'.
-   > Could not find com.***.ads.sdk:sdk:1.0.0.
-     Searched in the following locations:
-       - ***
-     Required by:
-         project :launcher > project :unityLibrary
-```
-</details>
-
-To support this change, you must complete the following steps:
-- Go to: `Player Settings > Publishing Settings > Build` 
-  - [x] `Custom Gradle Settings Template` to create `Assets/Plugins/Android/settingsTemplate.gradle` file
-- Modify the `settingsTemplate.gradle` file by adding to the `dependencyResolutionManagement` all the `repositories` required for the project's dependencies.
-```gradle
-dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
-    repositories {
-        **ARTIFACTORYREPOSITORY**
-        google()
-        mavenCentral()
-        flatDir {
-            dirs "${project(':unityLibrary').projectDir}/libs"
-        }
-        // Add CAS Mediation repositories
-        maven { url = "https://android-sdk.is.com/" } // IronSource
-        maven { url = "https://aa-sdk.s3-eu-west-1.amazonaws.com/android_repo" } // SuperAwesome
-        maven { url = "https://dl-maven-android.mintegral.com/repository/mbridge_android_sdk_oversea" } // Mintegral
-        maven { url = "https://artifact.bytedance.com/repository/pangle" } // Pangle
-        maven { url = "https://sdk.tapjoy.com/" } // TapJoy
-        // Add other repositories
-    }
-}
-```
-
-> We believe that the next EDM4U update will automate this support.
 
 ## Android 12 Support
 If your app targets Android 12, then you must explicitly declare the `android:exported` attribute. For all changes in Android 12, see [Behavior changes in Android 12](https://developer.android.com/about/versions/12/behavior-changes-12#exported)  
