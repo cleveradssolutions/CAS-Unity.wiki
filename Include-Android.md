@@ -14,8 +14,6 @@ Using [EDM4U](https://github.com/googlesamples/unity-jar-resolver), you will be 
 To enable this process, follow these steps:  
 - Go to: `Player Settings > Publishing Settings > Build`
 - [x] `Custom Main Gradle Template` to configure third party dependencies.
-- [x] `Custom Launcher Gradle Template` to enable MultiDEX.  
-  You can read more about MuliDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).  
 - [x] `Custom Base Gradle Template` to update Gradle plugin with fix support Android 11.  
   You can read more about fix Gradle plugin with support Android 11 on the [Android Deleveloper page](https://android-developers.googleblog.com/2020/07/preparing-your-build-for-package-visibility-in-android-11.html).  
 - [x] `Custom Gradle Properties Template` to use Jetfier by EDM4U.
