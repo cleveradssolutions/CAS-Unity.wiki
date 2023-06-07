@@ -6,7 +6,6 @@
 - [Unity 2022.2+ Support](#unity-2022.2+-support)
 - [Android 12 Support](#android-12-support)
 - [Included permissions in SDK](#included-permissions-in-sdk)
-- [Enable MultiDEX](#enable-multidex)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
 
@@ -65,29 +64,6 @@ To remove a specific embedded permission (for example, ACCESS_COARSE_LOCATION), 
   <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove"/>
 </manifest>
 ```
-
-## Enable MultiDEX
-At times, including the CAS SDK may cause the 64K limit on methods that can be packaged in an Android dex file to be breached. This can happen if, for example, your app packs a lot of features for your users and includes substantive code to realize this.  
-
-<details><summary>The error example from Unity Editor Log</summary>
-
-```
-stderr[
-D8: Cannot fit requested classes in a single dex file (# methods: 136481 > 65536)
-
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Execution failed for task ':launcher:transformDexArchiveWithExternalLibsDexMergerForRelease'.
-> com.android.builder.dexing.DexArchiveMergerException: Error while merging dex archives:
-The number of method references in a .dex file cannot exceed 64K.
-```
-</details>
-
-If you would like to enable the MultiDEX support library, you can do so in the `Assets > CleverAdsSolutions > Android Settings > Other Settings` by check:
-- [x] MultiDEX enabled
-
-> ❕You can read more about MultiDex on the [Android Deleveloper page](https://developer.android.com/studio/build/multidex).
 
 ***
 > 🔗 **Done! What’s Next?**  
