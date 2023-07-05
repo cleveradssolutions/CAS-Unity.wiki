@@ -97,7 +97,7 @@ Firebase.Analytics.Parameter[] AdParameters = {
     new Firebase.Analytics.Parameter("ad_source", impression.network),
     new Firebase.Analytics.Parameter("ad_unit_name", impression.identifier),
     new Firebase.Analytics.Parameter("ad_format", impression.adType.ToString()),
-    new Firebase.Analytics.Parameter("currency", "USD"),
+    new Firebase.Analytics.Parameter("currency", "USD"), // All CAS revenue is sent in USD 
     new Firebase.Analytics.Parameter("value", impression.revenue)
 };
 Firebase.Analytics.FirebaseAnalytics.LogEvent("ad_impression", AdParameters);
