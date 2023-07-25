@@ -6,6 +6,7 @@
   - [Privacy policy URL](#privacy-policy-url)
   - [Overview flow](#overview-flow)
   - [Disable flow](#disable-flow)
+- [Manual consent flow](#manual-consent-flow)
 - [CAS Unity Consent plugin](#cas-unity-consent-plugin)
 - [Custom Consent Logic](#custom-consent-logic)
   - [Request Apple App Tracking Transparency framework](#request-apple-app-tracking-transparency-framework)
@@ -103,24 +104,35 @@ builder.WithConsentFlow(
 #### Users will not see the Consent dialog if at least one of following is true
 - Users located in regions that are not covered by information protection
 - Users who are subject to COPPA restrictions.
+- Users who have seen the Google User Messaging Platform form.
 - Users for whom consent is defined in the `CAS.MobileAds.settings.userConsent`
 
 ### Disable flow
 CAS consent flow is enabled by default. You can disable the consent flow by creating CAS Manager `WithConsentFlow()`:
-```c#
+```csharp
 builder.WithConsentFlow(
     new ConsentFlow(isEnabled: false)
 );
 ```
 
+## Manual consent flow
+You can use the `ShowConsentFlow()` method with the `ConsentFlow` instance to present the dialog.
+```csharp
+MobileAds.ShowConsentFlow(
+  new ConsentFlow()
+    .WithCompletionListener(() => {
+        if (MobileAds.settings.userConsent == ConsentStatus.Accepted) {
+            // any actions here
+        }
+    })
+);
+```
+If you need to perform any actions after the user has made a choice the dialog, place that logic in the `CompletionListener`.  
+
 ## Meta Audience Network Data Processing Options for Users in California
 The CAS does not support your handling of CCPA opt-out values for Meta Audience Network, you must work directly with the network to  purposes of your obligations for CCPA compliance.  
 
 To learn how to implement Meta Audience Network’s “Limited Data Use” flag, read the [Additional Meta AudienceNetwork steps](Additional-Meta-AudienceNetwork-steps).
-
-## CAS Unity Consent plugin
-The [CAS Unity Consent](https://github.com/cleveradssolutions/CAS-Unity-Consent) provides plugin for publishers to request consent for personalized ads as well as to handle Apple's App Tracking Transparency requirements. Publishers can use the plugin to handle either or both of these requests by showing a single a form, as all of the configuration happens in the unity inspector.  
-You can customize the dialogue prefabs to match the look and feel of your game.
 
 ## Custom Consent Logic
 The following instructions apply if you are using your own or a third-party party consent mechanism. 

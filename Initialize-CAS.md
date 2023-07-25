@@ -39,8 +39,11 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
         // Configure MobileAds.settings before initialize
         return MobileAds.BuildManager()
            // Optional initialize listener
-           .WithInitListener((success, error) => {
-              // CAS manager initialization done
+           .WithCompletionListener((config) => {
+              string initErrorOrNull = config.error;
+              string userCountryISO2OrNull = config.countryCode;
+              bool protectionApplied = config.isConsentRequired;
+              IMediationManager manager = config.manager;
            })
            .Build();
     }
