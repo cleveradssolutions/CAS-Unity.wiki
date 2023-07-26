@@ -3,7 +3,7 @@
 - Android Minimum API Level: 21
 - Android Target API Level: 33
 - iOS Target version: 12
-- XCode 14.0 or higher
+- XCode 14.3 or higher
 
 ## Add the CAS package to Your Project
 If you are using Unity 2018.4 or newer then you can add CAS SDK to your Unity project using the [Unity Package Manager](https://docs.unity3d.com/Manual/upm-ui.html), or you can import the package manually.  
