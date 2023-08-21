@@ -53,16 +53,6 @@ Add the `android:exported="true"` attribute to the `<activity>` tag to `Assets/P
 </application>
 ```
 
-## Included permissions in SDK
-Sometimes permissions are included in the partner SDK’s internal AndroidManifest.  
-To remove a specific embedded permission (for example, ACCESS_COARSE_LOCATION), add the following tag to your top level AndroidManifest during integration:
-```xml
-<manifest>
-  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" tools:node="remove" />
-  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove"/>
-</manifest>
-```
-
 ***
 > 🔗 **Done! What’s Next?**  
 >
