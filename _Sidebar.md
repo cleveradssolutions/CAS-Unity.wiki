@@ -8,7 +8,6 @@
   - [AppStore data disclosure](https://github.com/cleveradssolutions/CAS-iOS/wiki/AppStore-data-disclosure)
 - Additional mediation steps
   - [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
-  - [Chartboost](Additional-Chartboost-steps)
 - [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
 
 ## Implementation

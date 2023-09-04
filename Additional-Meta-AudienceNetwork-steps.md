@@ -55,6 +55,4 @@ Add the `android:networkSecurityConfig` tag to your `Assets/Plugins/Android/Andr
 ***
 > 🔗 **Done! What’s Next?**  
 > 
-> - Follow additional steps to integrate some ad networks if used:
-  >   - [Chartboost](Additional-Chartboost-steps)
 > - Include [Android](Include-Android) and [iOS](Include-iOS) platforms.

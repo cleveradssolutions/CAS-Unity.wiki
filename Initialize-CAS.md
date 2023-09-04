@@ -50,6 +50,11 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
 }
 ```
 
+> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> If you are using Assembly Definition for scripts and see the following  
+> `error CS0103: The name 'MobileAds' does not exist in the current context`  
+> then add Assembly Definition Reference to our assembly with name `CleverAdsSolutions`.
+
 ## Ads processing
 CAS have functionality to limit the processing of specific `AdType`.  
 This can be useful when you need to improve application performance by turning off unused formats.  

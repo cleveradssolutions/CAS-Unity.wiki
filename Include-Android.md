@@ -3,9 +3,7 @@
 
 - [Configure Gradle](#configure-gradle)
 - [Configure EDM4U](#configure-edm4u)
-- [Unity 2022.2+ Support](#unity-2022.2+-support)
 - [Android 12 Support](#android-12-support)
-- [Included permissions in SDK](#included-permissions-in-sdk)
 ***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
 
