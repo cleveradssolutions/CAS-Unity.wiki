@@ -9,15 +9,17 @@
 If you are using Unity 2018.4 or newer then you can add CAS SDK to your Unity project using the [Unity Package Manager](https://docs.unity3d.com/Manual/upm-ui.html), or you can import the package manually.  
 
 ### Option 1 Unity Package Manager window
-In your open Unity project, navigate to `Window -> Package Manager -> + -> Add package from Git URL` and add url:  
+In your open Unity project, navigate to `Window -> Package Manager -> + -> Add package from Git URL` and add url:   
 
 ![image](https://user-images.githubusercontent.com/22005013/135641554-c38422fa-995e-4e56-9c3a-a89a72172081.png)
 
+Enter the CAS Git URL in the text box and click `Add`:
 ```
 https://github.com/cleveradssolutions/CAS-Unity.git#3.2.4
 ```
 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> Check Prerequisites and Troubleshooting on [Install a package from a Git URL](https://docs.unity3d.com/Manual/upm-ui-giturl.html) page of Unity Documentation.  
 > To receive release updates, please [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Unity?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Unity/subscription)
 
 ### Option 2 Modify manifest.json
