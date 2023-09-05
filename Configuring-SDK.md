@@ -14,7 +14,6 @@
 [MyTarget]: https://target.my.com
 [Mintegral]: https://www.mintegral.com
 [Pangle]: https://www.pangleglobal.com
-[Tapjoy]: https://www.tapjoy.com
 [Yandex Ads]: https://yandex.com/dev/mobile-ads
 [Chartboost]: https://www.chartboost.com
 [DigitalTurbine]: https://www.digitalturbine.com
@@ -85,7 +84,6 @@ In the following table, you can see all the ad networks supported by Clever Ads 
 | [Mintegral] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
 | [Pangle] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
 | [Yandex Ads] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
-| [Tapjoy] | :heavy_minus_sign: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
 | [AppLovin] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
 | [Meta AN] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: |
 | [Kidoz] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :ballot_box_with_check: |

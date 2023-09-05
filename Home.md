@@ -15,7 +15,7 @@ In your open Unity project, navigate to `Window -> Package Manager -> + -> Add p
 
 Enter the CAS Git URL in the text box and click `Add`:
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#3.2.4
+https://github.com/cleveradssolutions/CAS-Unity.git#3.2.5
 ```
 
 > <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
@@ -27,7 +27,7 @@ Open `YourProject/Packages/manifest.json` file in any text editor and add line i
 ```json
 { 
 "dependencies": {
-"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#3.2.4",
+"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#3.2.5",
 } 
 }
 ```
