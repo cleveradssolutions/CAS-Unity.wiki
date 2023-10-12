@@ -18,9 +18,9 @@ Enter the CAS Git URL in the text box and click `Add`:
 https://github.com/cleveradssolutions/CAS-Unity.git#3.3.1
 ```
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
-> Check Prerequisites and Troubleshooting on [Install a package from a Git URL](https://docs.unity3d.com/Manual/upm-ui-giturl.html) page of Unity Documentation.  
-> To receive release updates, please [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Unity?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Unity/subscription)
+> [!NOTE]  
+> - Check Prerequisites and Troubleshooting on [Install a package from a Git URL](https://docs.unity3d.com/Manual/upm-ui-giturl.html) page of Unity Documentation.  
+> - To receive release updates, please [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Unity?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Unity/subscription)
 
 ### Option 2 Modify manifest.json
 Open `YourProject/Packages/manifest.json` file in any text editor and add line in `dependencies` scope:

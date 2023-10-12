@@ -22,7 +22,7 @@ This guide explains how to integrate interstitial ads into a Unity app.
 
 ![image](https://user-images.githubusercontent.com/22005013/111333835-b45c9d80-867b-11eb-8c80-eca9dace2f7e.png)
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > An InterstitialAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
 
 ## Load Ad callbacks

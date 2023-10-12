@@ -20,8 +20,8 @@ Also you can change any properties of the asset using `CAS.MobileAds.BuildManage
 
 Here's an example of how to call `Build()` within the `Start()` method of a script attached to a GameObject:
 
-> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
-> Do not initialize mediated advertising SDKs (CAS does that for you).  
+> [!WARNING]  
+>  Do not initialize mediated advertising SDKs (CAS does that for you).  
 > Not following this step will result in noticeable integration issues.
 
 ```c#
@@ -50,7 +50,7 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
 }
 ```
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > If you are using Assembly Definition for scripts and see the following  
 > `error CS0103: The name 'MobileAds' does not exist in the current context`  
 > then add Assembly Definition Reference to our assembly with name `CleverAdsSolutions`.

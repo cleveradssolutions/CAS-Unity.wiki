@@ -21,7 +21,7 @@ Enable Interstitial Ads (Third switch) for your game in `Assets > CleverAdsSolut
 > ❕For easier ads integration using the Unity Editor, try the new [InterstitialAdObject](Interstitial-Ad-object).
 
 ## Load an Ad
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > By default, the **auto-load ads mode is used** and a load method does not need to be called.
 > Call manual load ad before each show if you use `LoadingManagerMode.Manual only.
 
@@ -35,7 +35,7 @@ You can ask for the ad availability directly by calling the following function:
 ```c#
 bool adLoaded = manager.IsReadyAd(AdType.Interstitial);
 ```
-> <img alt="Issue" src="https://github.com/cleveradssolutions/.github/blob/main/badge/issue.svg"><br>
+> [!IMPORTANT]  
 > We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game.  
 > Subscribe to the `OnInterstitialAdLoaded` event instead.
 
@@ -63,11 +63,11 @@ manager.OnInterstitialAdClicked += () => Debug.Log("Interstitial clicked");
 manager.OnInterstitialAdClosed += () => Debug.Log("Interstitial closed");
 ```
 
-> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
+> [!WARNING]  
 > When an error occurs during ad impression, executed the `OnInterstitialAdFailedToShow` only.  
 > `OnInterstitialAdClosed` in this case will not be executed, since the impression is not considered successful.
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > Read more about event `OnInterstitialAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
 ## Minimum interval between impressions
@@ -85,7 +85,7 @@ If you need to wait for a period of time after the start of the game or after sh
 CAS.MobileAds.settings.RestartInterstitialInterval();
 ```
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > We recommend define the interstitial ad impression interval once before mediation manager is initialized to be able to override the value remotely via the web interface.
 
 ## Muted Ads Sounds

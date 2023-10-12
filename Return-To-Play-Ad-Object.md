@@ -19,7 +19,7 @@ This guide explains how to integrate interstitial ads into a Unity app.
 
 ![image](https://user-images.githubusercontent.com/22005013/124477297-8cb94e80-ddac-11eb-80d5-035875ed0eb1.png)
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > An ReturnToPlayAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
 
 ## Load Ad callbacks

@@ -16,7 +16,7 @@ iOS dependencies are identified using  [Cocoapods](https://cocoapods.org). Cocoa
 Make sure that Cocoapods is installed: 
 In the Unity editor, select: `Assets > External Dependency Manager > iOS Resolver > Install Cocoapods`  
 
-> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
+> [!IMPORTANT]  
 > Use the generated `.xcworkspace` instead of the standard Xcode project. An xcworkspace is generated that includes the required dependency libraries. 
 
 ## Link frameworks statically
@@ -53,7 +53,8 @@ Starting with iOS 15, Apple allows developers to send a copy of their SKAdNetwor
 This feature is available to you in the CAS Unity plugin, starting with version 2.6.0. If you would like to enable this feature, you can do so in the `Assets > CleverAdsSolution > iOS Settings` by following these instructions:
 - [x] Set Attribution Report endpoint
 
-> More about [Configuring an Advertised App](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_an_advertised_app)
+> [!NOTE]  
+> Read more about [Configuring an Advertised App](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_an_advertised_app)
 
 ## Mute Other Audio Sources
 ⚠️ Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option. 

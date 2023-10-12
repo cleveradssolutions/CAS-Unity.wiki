@@ -29,7 +29,8 @@
 6. [Cross-promotion](#cross-promotion)
 ***
 In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to create and modify default settings for each native platform.  
-> ⭐ Repeat the following steps for each platform in Android Settings and iOS Settings windows.
+> [!NOTE]  
+> Repeat the following steps for each platform in Android Settings and iOS Settings windows.
 
 ## Manager Ids
 In most cases, a CAS Manager Id is the same as the Android App's package name, and the iOS App's store Id.
@@ -39,7 +40,7 @@ In most cases, a CAS Manager Id is the same as the Android App's package name, a
 -  If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com). 
 - In a real app, it is important that you use your actual CAS manager ID.  
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > You must define all identifiers that will be used in the application for each platform.
 
 ## Select ad formats to use
@@ -56,7 +57,7 @@ The changing audience will change the availability of the mediation network depe
 - Children - Children restrictions and Google Families Ads Program participation apply to this app. Audience under 12 years old.
 - NotChildren - Audience over 12 years old only. There are no restrictions on ad filling.  
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > Follow the instructions provided in the settings window.   
 > Read more about [COPPA compliance](Privacy-Regulations).
 
@@ -89,17 +90,17 @@ In the following table, you can see all the ad networks supported by Clever Ads 
 | [Kidoz] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :ballot_box_with_check: |
 | [SuperAwesome] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :ballot_box_with_check: |
 
-> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
+> [!WARNING]  
 > Some ad networks require you to do Additional integration steps: [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
 
-> <img alt="Issue" src="https://github.com/cleveradssolutions/.github/blob/main/badge/issue.svg"><br>
+> [!IMPORTANT]  
 > Changing dependencies will change the Android project setting. Use Android Resolver at bottom of the window after the dependencies changed.
 
 ## Advanced Integration
 Advanced integration makes it possible to choose any variations of mediation networks.
 Feel free not to use ready-made solutions, and choose which mediated ad networks you want to integrate by checking the boxes in `Mediation Adapters` section of settings window.
 
-> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
+> [!WARNING]  
 > Access to the monetization of the beta ad sources is closed.  
 > If you would like to monetize by one of these ad sources, please contact your account manager.
 
@@ -108,8 +109,8 @@ Cross-promotion is an app marketing strategy in which app developers promote one
 
 Start your cross promotion campaign with CAS [here](https://cleveradssolutions.com).  
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
->  CrossPromotion can be installed/removed using `Mediation Adapters` section.
+> [!NOTE]  
+> CrossPromotion can be installed/removed using `Mediation Adapters` section.
 
 ***
 > 🔗 **Done! What’s Next?**  

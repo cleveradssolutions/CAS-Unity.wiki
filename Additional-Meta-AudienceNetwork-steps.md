@@ -29,7 +29,7 @@ CAS.ATTrackingStatus.Request((status) => {
     .Initialize();
 });
 ```
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > This functionality is for iOS only and will not have any effect on Android.
 
 

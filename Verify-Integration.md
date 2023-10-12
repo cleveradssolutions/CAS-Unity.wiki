@@ -17,7 +17,7 @@ You can enable logging in `Assets > CleverAdsSolutions > Settings` menu or chang
 CAS.MobileAds.settings.isDebugMode = enabled;
 ```
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > If you have discovered the problem in the work of the SDK, please provide us with a description of the problem along with the full log of your device.
 
 ## Don’t forget to implement app-ads.txt

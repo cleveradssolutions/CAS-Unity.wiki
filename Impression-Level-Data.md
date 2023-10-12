@@ -59,7 +59,7 @@ string networkSDKVersion = impression.versionInfo;
 string casUnitId = impression.identifier;
 ```
 
-> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
+> [!WARNING]  
 > `impression.creativeIdentifier` may return null.
 
 A list of all supported networks can be found in `AdNetwork` class. For example:
@@ -76,7 +76,7 @@ int totalImpressions = impression.impressionDepth;
 double totalRevenue = impression.lifetimeRevenue;
 ```
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > Progress is saved between sessions until the user clears your app's data.
 
 ## Automatic collect ad revenue

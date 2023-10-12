@@ -20,7 +20,7 @@ Enable Rewarded Ads (Fourth switch) for your game in `Assets > CleverAdsSolution
 > ❕For easier ads integration using the Unity Editor, try the new [RewardedAdObject](Rewarded-Ad-object).
 
 ## Load an Ad
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > By default, the **auto-load ads mode is used** and a load method does not need to be called.
 > Call manual load ad before each show if you use `LoadingManagerMode.Manual only.
 
@@ -34,7 +34,7 @@ You can ask for the ad availability directly by calling the following function:
 ```cs
 bool adLoaded = manager.IsReadyAd(AdType.Rewarded);
 ```
-> <img alt="Issue" src="https://github.com/cleveradssolutions/.github/blob/main/badge/issue.svg"><br>
+> [!IMPORTANT]  
 > We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnRewardedAdLoaded` event instead.
 
 ## Show the Ad
@@ -67,11 +67,11 @@ manager.OnRewardedAdCompleted += () => Debug.Log("The user earned the reward.");
 manager.OnRewardedAdClosed += () => Debug.Log("Rewarded ad closed");
 ```
 
-> <img alt="Warning" src="https://github.com/cleveradssolutions/.github/blob/main/badge/warning.svg"><br>
+> [!WARNING]  
 > When an error occurs during ad impression, executed the `OnRewardedAdFailedToShow` only.  
 > `OnRewardedAdClosed` in this case will not be executed, since the impression is not considered successful.
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > Read more about event `OnRewardedAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
 ## Muted Ads Sounds

@@ -7,9 +7,8 @@ CleverAdsSolutions requires you to set flags indicating whether users are in an 
 ## Prohibition on Personal Information from Children
 Publishers may designate all inventory within their applications as being child-directed or as COPPA-applicable though our UI. Publishers who have knowledge of specific individuals as being COPPA-applicable should make use of the API discussed below to inform CAS and all downstream consumers of this information.  
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > Read more about [Children’s Online Privacy Protection Act (COPPA)](https://www.ftc.gov/tips-advice/business-center/privacy-and-security/children%27s-privacy)
-
 ### Audience.Children
 If you know that the user falls within an age-restricted category (i.e., under the age of 16), you must set the `Children` audience flag:
 ```csharp
@@ -38,5 +37,5 @@ A neutral age screen is a mechanism to verify a user's age in a way that doesn't
 
 ***
 > 🔗 **Done! What’s Next?**  
-
+>
 > - Read about [User Consent Flow](User-Consent-Flow)

@@ -24,9 +24,8 @@ This guide shows you how to integrate banner ads into a Unity app. In addition t
 
 ![image](https://user-images.githubusercontent.com/22005013/111324084-1fee3d00-8673-11eb-94a2-6cd2b6d001fd.png)
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > An BannerAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
-
 
 ## Load Ad callbacks
 - **On Ad Loaded**  

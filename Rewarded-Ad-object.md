@@ -27,7 +27,7 @@ The interstitial ad interval will restart after the rewarded ad is closed.
 - **OnReward**  
 The most important event is called when the user is rewarded for watching a video
 
-> <img alt="Info" src="https://github.com/cleveradssolutions/.github/blob/main/badge/info.svg"><br>
+> [!NOTE]  
 > An RewardedAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
 
 ## Load Ad callbacks
