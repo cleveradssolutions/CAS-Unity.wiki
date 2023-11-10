@@ -7,16 +7,17 @@
 [AdColony]: https://www.adcolony.com
 [Kidoz]: https://kidoz.net
 [SuperAwesome]: https://www.superawesome.com
-[Vungle]: https://vungle.com
+[LiftoffMonetize]: https://vungle.com
 [AppLovin]: https://www.applovin.com
 [InMobi]: https://www.inmobi.com
-[Meta AN]: https://www.facebook.com/business/marketing/audience-network
+[AudienceNetwork]: https://www.facebook.com/business/marketing/audience-network
 [MyTarget]: https://target.my.com
 [Mintegral]: https://www.mintegral.com
 [Pangle]: https://www.pangleglobal.com
 [Yandex Ads]: https://yandex.com/dev/mobile-ads
 [Chartboost]: https://www.chartboost.com
-[DigitalTurbine]: https://www.digitalturbine.com
+[DTEchange]: https://www.digitalturbine.com
+[Bigo]: https://www.adsbigo.com
 
 > :zap: Before you start  
 > Make sure you have correctly [setup project](Home).  
@@ -70,25 +71,25 @@ Clever Ads Solutions provide ready-made solutions for you to choose from.
 
 In the following table, you can see all the ad networks supported by Clever Ads Solutions. And a list of partners that are included in the Optimal and Families Ads solutions.  
 
-| Network | Banner | Interstitial | Rewarded | Optimal | Families |
-|:-------:|:------:|:------------:|:--------:|:-------:|:---------:|
-| [CAS Base] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
-| [Google Ads] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
-| [Unity Ads] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
-| [IronSource] | :heavy_minus_sign: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
-| [AdColony] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
-| [Vungle] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
-| [InMobi] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
-| [Chartboost] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
-| [DigitalTurbine] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: |
-| [MyTarget] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
-| [Mintegral] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
-| [Pangle] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: |
-| [Yandex Ads] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
-| [AppLovin] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | iOS Only |
-| [Meta AN] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :heavy_minus_sign: |
-| [Kidoz] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :ballot_box_with_check: |
-| [SuperAwesome] | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :heavy_minus_sign: | :ballot_box_with_check: |
+| Network | Optimal Ads | Families Ads |
+|:-------:|:-------:|:---------:|
+| [Google Ads] | :ballot_box_with_check: | :ballot_box_with_check: |
+| [Unity Ads] | :ballot_box_with_check: | :ballot_box_with_check: |
+| [IronSource] | :ballot_box_with_check: | :ballot_box_with_check: |
+| [LiftoffMonetize] | :ballot_box_with_check: | :ballot_box_with_check: |
+| [InMobi] | :ballot_box_with_check: | :ballot_box_with_check: |
+| [Chartboost] | :ballot_box_with_check: | :ballot_box_with_check: |
+| [DTEchange] | :ballot_box_with_check: | :ballot_box_with_check: |
+| [Mintegral] | :ballot_box_with_check: | iOS Only |
+| [Yandex Ads] | :ballot_box_with_check: | iOS Only |
+| [AppLovin] | :ballot_box_with_check: | :heavy_minus_sign: |
+| [Pangle] | :ballot_box_with_check: | :heavy_minus_sign: |
+| [Kidoz] | :heavy_minus_sign: | :ballot_box_with_check: |
+| [SuperAwesome] | :heavy_minus_sign: | :ballot_box_with_check: |
+| [AudienceNetwork] | :heavy_minus_sign: | :heavy_minus_sign: |
+| [Bigo] | :heavy_minus_sign: | :heavy_minus_sign: |
+| [MyTarget] | :heavy_minus_sign: | :heavy_minus_sign: |
+| [AdColony] | :heavy_minus_sign: | :heavy_minus_sign: |
 
 > [!WARNING]  
 > Some ad networks require you to do Additional integration steps: [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)

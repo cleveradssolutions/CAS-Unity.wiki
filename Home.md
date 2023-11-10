@@ -1,8 +1,7 @@
 :zap: Prerequisites:
 - Unity Editor 2018.4+
 - Android Minimum API Level: 21
-- Android Target API Level: 33
-- iOS Target version: 12
+- iOS Minimum version: 13
 - XCode 14.3 or higher
 
 ## Add the CAS package to Your Project
@@ -15,7 +14,7 @@ In your open Unity project, navigate to `Window -> Package Manager -> + -> Add p
 
 Enter the CAS Git URL in the text box and click `Add`:
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#3.3.2
+https://github.com/cleveradssolutions/CAS-Unity.git#3.4.1
 ```
 
 > [!NOTE]  
@@ -27,7 +26,7 @@ Open `YourProject/Packages/manifest.json` file in any text editor and add line i
 ```json
 { 
 "dependencies": {
-"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#3.3.2",
+"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#3.4.1",
 } 
 }
 ```

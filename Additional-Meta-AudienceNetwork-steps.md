@@ -2,7 +2,7 @@
 > Make sure you have correctly [Configuring SDK](Configuring-SDK).
 ***
 
-## Meta Data Processing Options for Users in California
+## Data Processing Options for US Users
 For information about how to implement Meta Limited Data Use flag in California, visit [Meta developer documentation](https://developers.facebook.com/docs/marketing-apis/data-processing-options).  
 CAS provide an alternative way of pass `FBAdSettings.setDataProcessingOptions` flags using `MediationExtras.facebookDataProcessing` with values:
 - `""` to explicitly not enable Limited Data Use (LDU) mode
