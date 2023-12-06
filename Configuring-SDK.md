@@ -18,6 +18,7 @@
 [Chartboost]: https://www.chartboost.com
 [DTEchange]: https://www.digitalturbine.com
 [Bigo]: https://www.adsbigo.com
+[BidMachine]: https://bidmachine.io
 
 > :zap: Before you start  
 > Make sure you have correctly [setup project](Home).  
@@ -84,12 +85,12 @@ In the following table, you can see all the ad networks supported by Clever Ads 
 | [Yandex Ads] | :ballot_box_with_check: | iOS Only |
 | [AppLovin] | :ballot_box_with_check: | :heavy_minus_sign: |
 | [Pangle] | :ballot_box_with_check: | :heavy_minus_sign: |
+| [AudienceNetwork] | :ballot_box_with_check: | :heavy_minus_sign: |
+| [Bigo] | :ballot_box_with_check: | :heavy_minus_sign: |
 | [Kidoz] | :heavy_minus_sign: | :ballot_box_with_check: |
 | [SuperAwesome] | :heavy_minus_sign: | :ballot_box_with_check: |
-| [AudienceNetwork] | :heavy_minus_sign: | :heavy_minus_sign: |
-| [Bigo] | :heavy_minus_sign: | :heavy_minus_sign: |
 | [MyTarget] | :heavy_minus_sign: | :heavy_minus_sign: |
-| [AdColony] | :heavy_minus_sign: | :heavy_minus_sign: |
+| [BidMachine] | :heavy_minus_sign: | :heavy_minus_sign: |
 
 > [!WARNING]  
 > Some ad networks require you to do Additional integration steps: [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
@@ -102,7 +103,7 @@ Advanced integration makes it possible to choose any variations of mediation net
 Feel free not to use ready-made solutions, and choose which mediated ad networks you want to integrate by checking the boxes in `Mediation Adapters` section of settings window.
 
 > [!WARNING]  
-> Access to the monetization of the beta ad sources is closed.  
+> Access to the monetization of the `beta` ad sources is closed.  
 > If you would like to monetize by one of these ad sources, please contact your account manager.
 
 ## Cross-promotion
