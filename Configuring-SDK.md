@@ -39,7 +39,7 @@ In most cases, a CAS Manager Id is the same as the Android App's package name, a
 - A [package name](https://developer.android.com/studio/build/application-id) uniquely identifies your app on the device and in the Google Play Store.
 - The store ID of an iOS app uniquely identifies your app in the Apple App Store.
 - You can find an app's store ID in the URL of your app’s Apple App Store listing. For example, the URL of an app page is `apps.apple.com/us/app/id123456789`. The app's store ID is `123456789`.
--  If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com). 
+-  If you haven't created an CAS account and registered an app yet, now's a great time to do so at [CAS.ai](https://cas.ai). 
 - In a real app, it is important that you use your actual CAS manager ID.  
 
 > [!NOTE]  
