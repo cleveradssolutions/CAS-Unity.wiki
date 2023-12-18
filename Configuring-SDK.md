@@ -4,7 +4,6 @@
 [Google Ads]: https://admob.google.com/home
 [Unity Ads]: https://unity.com/solutions/unity-ads
 [IronSource]: https://www.ironsrc.com
-[AdColony]: https://www.adcolony.com
 [Kidoz]: https://kidoz.net
 [SuperAwesome]: https://www.superawesome.com
 [LiftoffMonetize]: https://vungle.com
@@ -90,7 +89,6 @@ In the following table, you can see all the ad networks supported by Clever Ads 
 | [Kidoz] | :heavy_minus_sign: | :ballot_box_with_check: |
 | [SuperAwesome] | :heavy_minus_sign: | :ballot_box_with_check: |
 | [MyTarget] | :heavy_minus_sign: | :heavy_minus_sign: |
-| [BidMachine] | :heavy_minus_sign: | :heavy_minus_sign: |
 
 > [!WARNING]  
 > Some ad networks require you to do Additional integration steps: [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
