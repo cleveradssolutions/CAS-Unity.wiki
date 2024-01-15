@@ -6,6 +6,18 @@
 - [Most popular country of users](#most-popular-country-of-users)
 ***
 
+## Trial ad-free interval
+
+Set the time interval during which users can enjoy an ad-free experience while retaining access
+to Rewarded Ads and App Open Ads formats. This interval is defined from the moment of the initial
+app installation, in seconds. Within this interval, users enjoy privileged access to the
+application's features without intrusive advertisements.
+
+```csharp
+int secondsIn7Days = 604800;
+CAS.getSettings().setTrialAdFreeInterval(secondsIn7Days);
+```
+
 ## Execute events on Unity Thread
 Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Enabled by default.  
 You can use EventExecutor to schedule each calls on the next `Update()` loop:
