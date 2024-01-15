@@ -15,7 +15,7 @@ application's features without intrusive advertisements.
 
 ```csharp
 int secondsIn7Days = 604800;
-CAS.getSettings().setTrialAdFreeInterval(secondsIn7Days);
+CAS.MobileAds.settings.trialAdFreeInterval = secondsIn7Days;
 ```
 
 ## Execute events on Unity Thread
