@@ -13,7 +13,7 @@ to the segment the user belongs to.
 Set user age. Limitation: 1-99 and 0 is 'unknown'.
 
 ```csharp
-CAS.getTargetingOptions().setAge(12);
+CAS.MobileAds.targetingOptions.age = 12;
 ```
 
 ## User Gender
@@ -21,7 +21,7 @@ CAS.getTargetingOptions().setAge(12);
 Set user gender.
 
 ```csharp
-CAS.getTargetingOptions().setGender(TargetingOptions.GENDER_MALE);
+CAS.MobileAds.targetingOptions.gender = Gender.Male;
 ```
 
 ## App Keywords
@@ -30,7 +30,7 @@ Set a list of keywords, interests, or intents related to your application. Words
 the current activity of the user for targeting purposes.
 
 ```csharp
-CAS.getTargetingOptions().setKeywords(keywords);
+CAS.MobileAds.targetingOptions.SetKeywords(new[] { "words" });
 ```
 
 ## App Content URL
@@ -39,5 +39,5 @@ Set the content URL for a website whose content matches the app's primary conten
 content is used for targeting and brand safety purposes. Limitation: max URL length 512.
 
 ```csharp
-CAS.getTargetingOptions().setContentUrl(contentUrl);
+CAS.MobileAds.targetingOptions.contentUrl = contentUrl;
 ```
