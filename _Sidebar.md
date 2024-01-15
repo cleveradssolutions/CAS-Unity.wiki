@@ -15,6 +15,7 @@
 [UnityEditor](Manager-Ad-object) | [Script C#](Initialize-CAS)
 - [Privacy Regulations](Privacy-Regulations)  
 - [User Consent Flow](User-Consent-Flow)
+- [Targeting Options](Targeting-options)
 - Banner Ad  
 [UnityEditor](Banner-Ad-object) | [Script C#](Banner-Ads)
 - Interstitial Ad  
