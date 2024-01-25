@@ -10,7 +10,7 @@ Once you’ve successfully verified your integration, please remember to **remov
 The Integration Helper tool reviews everything, including ad networks you may have intentionally chosen NOT to include in your application. These will appear as MISSING and there is no reason for concern. In the case the ad network’s integration has not been completed successfully, it will be marked as NOT VERIFIED.
 
 ## Verbose Debug logging
-The enabled Debug Mode will display a lot of useful information for debugging about the states of the SDK with tag `CAS`.  
+The enabled Debug Mode will display a lot of useful information for debugging about the states of the SDK with tag `CAS.AI`.  
 Disabled by default. Disabling Debug Mode may improve application performance.  
 You can enable logging in `Assets > CleverAdsSolutions > Settings` menu or change the flag at any time using the following method:
 ```cs

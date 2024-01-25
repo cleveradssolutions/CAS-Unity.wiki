@@ -3,7 +3,9 @@
 ***
 
 ## Data Processing Options for US Users
-For information about how to implement Meta Limited Data Use flag in California, visit [Meta developer documentation](https://developers.facebook.com/docs/marketing-apis/data-processing-options).  
+Meta Audience Network Data Processing Options for US Users Limited Data Use is a data processing option that gives you more control over how your data is used in Meta’s systems and better supports your compliance efforts with various US state privacy regulations. To utilize this feature, you must proactively enable Limited Data Use.  
+Visit [Meta’s developer documentation](https://developers.facebook.com/docs/marketing-apis/data-processing-options) for details.
+
 CAS provide an alternative way of pass `FBAdSettings.setDataProcessingOptions` flags using `MediationExtras.facebookDataProcessing` with values:
 - `""` to explicitly not enable Limited Data Use (LDU) mode
 - `"LDU"` to enable LDU mode using geolocation

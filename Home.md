@@ -3,9 +3,9 @@
 - Android Minimum API Level: 21
 - iOS Minimum version: 13
 - XCode 14.3 or higher
-
+***
 ## Add the CAS package to Your Project
-If you are using Unity 2018.4 or newer then you can add CAS SDK to your Unity project using the [Unity Package Manager](https://docs.unity3d.com/Manual/upm-ui.html), or you can import the package manually.  
+Add CAS Unity plugin to your Unity project using the [Unity Package Manager](https://docs.unity3d.com/Manual/upm-ui.html), or you can import the package manually.  
 
 ### Option 1 Unity Package Manager window
 In your open Unity project, navigate to `Window -> Package Manager -> + -> Add package from Git URL` and add url:   

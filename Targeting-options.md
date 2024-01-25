@@ -1,5 +1,3 @@
-## Targeting options
-
 You can now easily tailor the way you serve your ads to fit a specific audience!  
 You’ll need to inform our servers of the users’ details so the SDK will know to serve ads according
 to the segment the user belongs to.
@@ -37,3 +35,8 @@ content is used for targeting and brand safety purposes. Limitation: max URL len
 ```csharp
 CAS.MobileAds.targetingOptions.contentUrl = contentUrl;
 ```
+
+***
+>  🔗 **Done! What’s Next?**  
+> 
+> - Initialize CAS before using ad formats using [UnityEditor](Manager-Ad-object) or [Script C#](Initialize-CAS)

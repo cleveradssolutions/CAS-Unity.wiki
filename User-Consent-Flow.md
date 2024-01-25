@@ -1,7 +1,6 @@
 > :zap: Before you start  
 > Make sure you have correctly [Privacy Regulations](Privacy-Regulations). 
 
-- [Add Apple User Tracking usage description](#add-apple-user-tracking-usage-description)
 - [Automatic consent flow](#automatic-consent-flow)
   - [Privacy policy URL](#privacy-policy-url)
   - [Overview flow](#overview-flow)
@@ -14,6 +13,12 @@
   - [Multi-State Consumer privacy laws](#multi-state-consumer-privacy-laws)
 ***
 In order for CAS and our ad providers to deliver ads that are more relevant to your users, as a mobile app publisher, you need to collect explicit user consent.
+
+> [!NOTE]  
+> If you implement a CMP that is compliant with IAB TCF v2 ([Transparency & Consent Framework](https://iabeurope.eu/tcf-2-0/)) for your user consent flow, the CAS SDK supports sending the TCF v2 consent to networks. In this case, the CAS Consent Flow will not be shown to the user.
+
+> [!WARNING]  
+> If you integrate your own CMP flow, make sure the flow completes before you initialize the CAS SDK.
 
 ### 1. Asking Apple's user permission to track them or access their device’s advertising identifier
 With iOS 14.5 and later, you need to receive the user’s permission through the AppTrackingTransparency framework in order to track them or access their device’s advertising identifier. 
@@ -38,18 +43,7 @@ Any businesses established are required to comply with GDPR in Europe, CCPA in C
 
 To provide users of your app with a consent dialog, review the possible solutions and select one for your app.
  - Standalone CAS [Automatic Consent Flow](#automatic-consent-flow). This means you don't need to add anything else.
- - [CAS Unity Consent plugin](#cas-unity-consent-plugin). You can customize the dialogue to match the look and feel of your game.
  - [Custom Consent Logic](#custom-consent-logic) if you are using your own or a third-party party consent mechanism. 
-
-## Add Apple User Tracking usage description
-To use the AppTrackingTransparency framework:
-Set up a `NSUserTrackingUsageDescription` to display a system-permission alert request for your app installed on end-user devices.  
-In Unity, use `Assets > Clever Ads Solutions > iOS Settings` menu to check:  
-- [x] User Tracking Usage description  
-
-And fill table for every language yon want with the [ISO-639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) in the first column and localized description in second column.  
-If you want to use the description in English only, remove the rest of the languages.  
-
 ## Automatic consent flow
 The automatic ask for consent from the user introduced in CAS 3.0. To get consent for collecting personal data of your users, we suggest you use a built-in Consent Flow, comes with a pre-made consent form that you can easily present to your users. That means you no longer need to create your own consent window.  
 
@@ -94,6 +88,8 @@ builder.WithConsentFlow(
 2. System request from Apple App Tracking Transparency framework.
 3. Opt-in consent for the collection and use of personal data in the regions covered by GDPR, CCPA, LGPD, PIPEDA.
 
+> [!NOTE]  
+>  Above are screenshots of the built-in CAS Consent Flow; Google User Messaging Platform dialog looks different. 
 #### Users will not see the ATT request if at least one of the following is true
 - Users using iOS versions below 14.5
 - Users who have indicated that they do not allow apps to ask to track them, by setting *Settings > Privacy, Allow Apps to Request to Track*
@@ -116,7 +112,7 @@ builder.WithConsentFlow(
 ```
 
 ## Manual consent flow
-You can use the `ShowConsentFlow()` method with the `ConsentFlow` instance to present the dialog.
+To display the consent dialog at any time separately from the initialization of advertising using the following method.
 ```csharp
 MobileAds.ShowConsentFlow(
   new ConsentFlow()
@@ -136,6 +132,9 @@ To learn how to implement Meta Audience Network’s “Limited Data Use” flag,
 
 ## Custom Consent Logic
 The following instructions apply if you are using your own or a third-party party consent mechanism. 
+
+> [!IMPORTANT]  
+> If you access Google demand through CAS, it’s critical that you review the [Google CMP requirements](https://support.google.com/adsense/answer/13554116) before you start the integration process.
 
 > [!WARNING]  
 > You must set the privacy options before creating the CAS Manager to disable the automatic CAS consent flow and advertising SDKs are initialized respecting the user's consent.
@@ -185,4 +184,4 @@ You do not need to set this flag for users who are outside California. If you do
 ***
 >  🔗 **Done! What’s Next?**  
 > 
-> - Initialize CAS before using ad formats using [UnityEditor](Manager-Ad-object) or [Script C#](Initialize-CAS)
+> - Improve ads targeting with [Targeting options](Targeting-options)

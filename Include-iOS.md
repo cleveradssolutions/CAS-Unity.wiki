@@ -2,6 +2,7 @@
 > Make sure you have correctly [Configuring SDK](Configuring-SDK).
 
 - [Install Cocoapods](#install-cocoapods)
+- [Add User Tracking usage description](#add-user-tracking-usage-description)
 - [Link frameworks statically](#link-frameworks-statically)
 - [Track Location Enabled](#track-location-enabled)
 - [Application pause on background](#application-pause-on-background)
@@ -18,6 +19,15 @@ In the Unity editor, select: `Assets > External Dependency Manager > iOS Resolve
 
 > [!IMPORTANT]  
 > Use the generated `.xcworkspace` instead of the standard Xcode project. An xcworkspace is generated that includes the required dependency libraries. 
+
+## Add User Tracking usage description
+To use the AppTrackingTransparency framework:
+Set up a `NSUserTrackingUsageDescription` to display a system-permission alert request for your app installed on end-user devices.  
+In Unity, use `Assets > Clever Ads Solutions > iOS Settings` menu to check:  
+- [x] User Tracking Usage description  
+
+And fill table for every language yon want with the [ISO-639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) in the first column and localized description in second column.  
+If you want to use the description in English only, remove the rest of the languages.  
 
 ## Link frameworks statically
 In the Unity editor, open `Assets > External Dependency Manager > iOS Resolver > Settings` menu. 
@@ -65,6 +75,5 @@ Please turn off the option `Mute Other Audio Source` in `Edit > Project Settings
 ***
 > 🔗 **Done! What’s Next?**  
 >
-> - Implement [App Tracking Transparency](App-Tracking-Transparency) request.
 > - Read about compliance with the [Apple Kids Category](https://github.com/cleveradssolutions/CAS-iOS/wiki/Apple-Kids-Category).
 > - Make sure you are [Include Android](Include-Android) platform as well.
