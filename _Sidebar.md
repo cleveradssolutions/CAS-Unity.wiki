@@ -4,11 +4,13 @@
 - [Include Android](Include-Android)
   - [Google Play’s Families Policy](Google-Plays-Families-Policy)
 - [Include iOS](Include-iOS)  
-  - [Apple Kids Category](https://github.com/cleveradssolutions/CAS-iOS/wiki/Apple-Kids-Category)
-  - [AppStore data disclosure](https://github.com/cleveradssolutions/CAS-iOS/wiki/AppStore-data-disclosure)
+  - [Apple Kids Category](https://github.com/cleveradssolutions/CAS-iOS/wiki/Apple-Kids-Category)🔗
+  - [AppStore data disclosure](https://github.com/cleveradssolutions/CAS-iOS/wiki/AppStore-data-disclosure)🔗
 - Additional mediation steps
   - [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
-- [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
+- [Enabling test ads](Enabling-test-ads)
+- [Verify Integration](Verify-Integration)
+- [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)🔗
 
 ## Implementation
 - Initialize Ad Manager  
@@ -27,7 +29,3 @@
 - [Impression Level Data](Impression-Level-Data)
 - [Other options](Other-Options)
 - [Configuring Last Page Ad](Configuring-Last-Page-Ad)
-
-## Test Your Integration
-- [Enabling test ads](Enabling-test-ads)
-- [Verify Integration](Verify-Integration)
