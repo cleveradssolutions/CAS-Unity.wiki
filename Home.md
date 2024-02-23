@@ -1,9 +1,10 @@
-:zap: Prerequisites:
-- Unity Editor 2018.4+
-- Android Minimum API Level: 21
-- iOS Minimum version: 13
-- XCode 14.3 or higher
-***
+
+| Prerequisites             |         |
+| ------------------------- | ------- |
+| Unity Editor              | 2018.4+ |
+| Android Minimum API Level | 21+     |
+| iOS Minimum version       | 13+     |
+| XCode                     | 14.3+   |
 ## Add the CAS package to Your Project
 Add CAS Unity plugin to your Unity project using the [Unity Package Manager](https://docs.unity3d.com/Manual/upm-ui.html), or you can import the package manually.  
 
