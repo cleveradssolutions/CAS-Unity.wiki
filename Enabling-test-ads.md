@@ -1,28 +1,33 @@
-> :zap: Before you start  
-> Make sure you have correctly [Initialize CAS](Initialize-CAS). 
+> :zap: Prerequisite  
+> Make sure you have correctly [Initialize Manager](Initialize-CAS).
 ***
 
 This guide explains how to enable test ads in your ads integration. It's important to enable test ads during development so that you can click on them without charging CAS advertisers.
 
 > [!IMPORTANT]  
-> We strongly suggest that you enable test ads mode when you validate the integration. If you test with live traffic, some networks might flag this as fraudulent activity. 
+> We strongly suggest that you enable test ads mode when you validate the integration.  If you click on too many ads without being in test mode, you risk your account being flagged for invalid activity.
 
-## There are two ways to get test ads:
-- [Enable test ad mode](#enable-test-ad-mode).
-- Disable test ad mode and [enable test devices](#enable-test-devices).
+There are two ways to get test ads:
+- [Enable test ad mode](#enable-test-ad-mode) for all devices.
+- [Set device ids to test ad](#enable-test-devices).
+
+Ads with Test Ads mode are safe to click. Requests, impressions, and clicks on test ads will not show up in your account's reports.  
+Test full-screen ads displays details of CAS integration and tips for solving errors. Go to the Mediation Adapters section to make sure that the advertising networks you want are integrated correctly.
+
+<img height="500" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/47b5b555-92d3-4977-b802-37ac39df1d84">
+<img height="500" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/16362c7c-9fe9-4217-82db-b669b99c6818">
 
 ## Enable test ad mode
 The quickest way to enable testing is to use test ad mode. The test ad mode are not associated with your CAS account, so there's no risk of your account generating invalid traffic when using these test ad mode.
 
-> [!WARNING]  
-> Make sure you disable test ad mode and replace test manager ID with your own ad manager ID before publishing your app!
-
 1. In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to create and modify default settings for each native platform.
-2. Enable Test Ad mode.
+2. Check Test ad mode.
 3. Use any no empty Manager ID. For example `demo` or your CAS Manager ID.
 
-![image](https://user-images.githubusercontent.com/22005013/119313804-a418fe00-bc7c-11eb-99f5-295b8902e821.png)  
+<img width="411" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/7e6ca60a-357f-4971-a017-2c181f1626e6">  
 
+> [!NOTE]  
+> Test Ad mode is automatically enabled for builds marked as development in the Unity Build Settings.
 ## Enable test devices
 If you want to do more rigorous testing with production-looking ads, you can now configure your device as a test device and use your own manager id. Test devices can either be added programmatically.
 
@@ -49,8 +54,7 @@ CAS.MobileAds.settings.SetTestDeviceIds(new[] {
 ***
 >  🔗 **Done! What’s Next?**  
 >
-> - Follow the instructions below to Test the integration:
->   - [Verify Integration](Verify-Integration)
+> - Learn about [Privacy Regulations](Privacy-Regulations)
 > - Follow the instructions below to implement Ad Formats:
 >   - [Banner Ads](Banner-Ads)
 >   - [Interstitial Ads](Interstitial-Ads)

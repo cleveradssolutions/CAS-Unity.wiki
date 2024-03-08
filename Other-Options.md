@@ -1,3 +1,4 @@
+- [Verbose Debug logging](#verbose-debug-logging)
 - [Execute events on Unity Thread](#execute-events-on-unity-thread)
 - [Loading mode](#loading-mode)
 - [Impression Analytics collection](#impression-analytics-collection)
@@ -5,6 +6,17 @@
 - [Auto check for CAS updates](#auto-check-for-cas-updates)
 - [Most popular country of users](#most-popular-country-of-users)
 ***
+
+## Verbose Debug logging
+The enabled Debug Mode will display a lot of useful information for debugging about the states of the SDK with tag `CAS.AI`.  
+Disabled by default. Disabling Debug Mode may improve application performance.  
+You can enable logging in `Assets > CleverAdsSolutions > Settings` menu or change the flag at any time using the following method:
+```cs
+CAS.MobileAds.settings.isDebugMode = enabled;
+```
+
+> [!NOTE]  
+> If you have discovered the problem in the work of the SDK, please provide us with a description of the problem along with the full log of your device.
 
 ## Trial ad-free interval
 

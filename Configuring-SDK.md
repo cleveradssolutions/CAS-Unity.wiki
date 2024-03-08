@@ -55,7 +55,7 @@ Your choice helps us configuring mediation in the most effective way for you, de
 Select the audience your game is targeting.  
 The changing audience will change the availability of the mediation network dependency.  
 - Mixed - The app is intended for audiences of all ages.
-- Children - Children restrictions and Google Families Ads Program participation apply to this app. Audience under 12 years old.
+- Children - Children restrictions and [Google Play Families Policies](https://support.google.com/googleplay/android-developer/answer/12918983?hl=en) participation apply to the app. Audience under 12 years old.
 - NotChildren - Audience over 12 years old only. There are no restrictions on ad filling.  
 
 > [!NOTE]  
@@ -66,7 +66,7 @@ The changing audience will change the availability of the mediation network depe
 Clever Ads Solutions provide ready-made solutions for you to choose from.
 - An **Optimal Ads Solutions** contains a number of stable partner networks that are recommended for use in most applications.  
 - A **Families Ads Solutions** designed for applications tagged at a children's audience.  
-  - For Android, solution is fully compatible with apps in the [Google Plays Families Policy](Google-Plays-Families-Policy).
+  - For Android, solution is fully compatible with the Google Play Families Policies.
   - For iOS, solution is NOT intended for apps in [Apple Kids Category].
 
 In the following table, you can see all the ad networks supported by Clever Ads Solutions. And a list of partners that are included in the Optimal and Families Ads solutions.  

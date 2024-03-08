@@ -2,19 +2,16 @@
 - [Project Setup](Home)
 - [Configuring SDK](Configuring-SDK)
 - [Include Android](Include-Android)
-  - [Google Play’s Families Policy](Google-Plays-Families-Policy)
 - [Include iOS](Include-iOS)  
-  - [Apple Kids Category](https://github.com/cleveradssolutions/CAS-iOS/wiki/Apple-Kids-Category)🔗
   - [AppStore data disclosure](https://github.com/cleveradssolutions/CAS-iOS/wiki/AppStore-data-disclosure)🔗
 - Additional mediation steps
   - [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)
-- [Enabling test ads](Enabling-test-ads)
-- [Verify Integration](Verify-Integration)
 - [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)🔗
 
 ## Implementation
 - Initialize Ad Manager  
 [UnityEditor](Manager-Ad-object) | [Script C#](Initialize-CAS)
+- [Test ads](Enabling-test-ads)
 - [Privacy Regulations](Privacy-Regulations)  
 - [User Consent Flow](User-Consent-Flow)
 - [Targeting Options](Targeting-options)

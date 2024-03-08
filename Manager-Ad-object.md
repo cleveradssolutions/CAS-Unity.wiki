@@ -26,7 +26,6 @@ Wait for the OnInitialized event to call the manager.
 >
 > - Follow the instructions below to Test the integration:
 >   - [Enabling test ads](Enabling-test-ads)
->   - [Verify Integration](Verify-Integration)
 > - Follow the instructions below to implement Ad Formats:
 >   - [Banner Ads](Banner-Ad-object)
 >   - [Interstitial Ads](Interstitial-Ad-object)
