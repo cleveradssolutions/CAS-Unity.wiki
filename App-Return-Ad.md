@@ -36,6 +36,13 @@ manager.OnAppReturnAdClicked += () => Debug.Log("App return ad clicked");
 manager.OnAppReturnAdClosed += () => Debug.Log("App return ad closed");
 ```
 
+> [!WARNING]  
+> When an error occurs during ad impression, executed the `OnAppReturnAdFailedToShow` only.  
+> `OnAppReturnAdClosed` in this case will not be executed, since the impression is not considered successful.
+
+> [!NOTE]  
+> Read more about event `OnAppReturnAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+
 ### Skip next return
 You can call this method when you intentionally redirect the user to another application (for example Google Play) and do not want them to see ads when they return to your application.
 ```c#

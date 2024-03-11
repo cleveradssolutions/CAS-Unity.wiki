@@ -54,7 +54,7 @@ manager.OnInterstitialAdLoaded += () => Debug.Log("Interstitial loaded");
 // Called when ad failed to load with error.
 manager.OnInterstitialAdFailedToLoad += (error) => Debug.Log("Interstitial failed to load: " + error.GetMessage());
 // Called when the ad shown with `AdMetaData` about the impression. 
-manager.OnInterstitialAdOpening += (data) => Debug.Log("Interstitial Ad " + data.ToString());
+manager.OnInterstitialAdShown += () => Debug.Log("Interstitial shown");
 // Called when the ad is failed to display.
 manager.OnInterstitialAdFailedToShow += (error) => Debug.LogError(error);
 // Called when the user clicks on the Ad.
