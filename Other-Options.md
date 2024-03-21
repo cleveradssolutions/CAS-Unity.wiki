@@ -31,17 +31,17 @@ CAS.MobileAds.settings.trialAdFreeInterval = secondsIn7Days;
 ```
 
 ## Execute events on Unity Thread
-Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread. Enabled by default.  
-You can use EventExecutor to schedule each calls on the next `Update()` loop:
-```c#
-CAS.EventExecutor.Initialize();
-CAS.EventExecutor.Add(callback);
-```
-OR enable `isExecuteEventsOnUnityThread` property to automatically schedule all calls on the next `Update()` loop.
-```c#
-CAS.MobileAds.settings.isExecuteEventsOnUnityThread = enable;
-```
+> [!NOTE]  
+> Required for Android runtime only.
 
+Advertising events for the Android runtime are queued to be called during the next `Update()` cycle. This behavior is safe for using UnityEngine components in advertising events. However, because Unity does not call `Update` while displaying fullscreen ads, all ad events will only be triggered after closing the fullscreen ad and returning to the Unity game.  
+
+If you want to receive callbacks from the ad without waiting for the ad to close, you can disable the `isExecuteEventsOnUnityThread` property in the settings. Enabled by default.
+
+```c#
+CAS.MobileAds.settings.isExecuteEventsOnUnityThread = false;
+```
+You will also need to use `CAS.EventExecutor.Add(Action)` to access Unity Engine components, where Action will be executed during the next `Update()` cycle.
 ## Loading mode
 Managing ad availability is not easy. Keeping a balance between maximum ad availability while minimizing waste (network calls - which may affect user experience and data usage - and calls to mediated networks APIs - which may negatively impact eCPM if their inventory never gets to be shown to a user) can turn out to be harder than expected. In fact, often, it is simply guess work as you cannot predict ahead of time when a user will reach a moment in your application or game where it makes sense to show an Interstitial or offer the possibility to watch a Rewarded ad.
 
@@ -77,15 +77,6 @@ CAS.MobileAds.settings.loadingMode = mode;
 ```
 > [!NOTE]  
 > You can set this option using the `Assets > CleverAdsSolutions > Settings > Other Settings`  window.
-
-## Delay measurement of the Google SDK initialization
-By default, the Google Mobile Ads SDK initializes app measurement and begins sending user-level event data to Google immediately when the app starts. This initialization behavior ensures you can enable AdMob user metrics without making additional code changes.
-
-However, if your app requires user consent before these events can be sent or you want increase start app performance, you can delay app measurement until CAS explicitly initialize the Mobile Ads SDK.
-
-To delay app measurement, just check option in `Assets > CleverAdsSolutions > Settings > Other Settings` 
-> [!NOTE]  
-> CAS Unity plugin will add the `<meta-data>` tag with `com.google.android.gms.ads.DELAY_APP_MEASUREMENT_INIT` to `AndroidManifest.xml`.
 
 ## Auto check for CAS updates
 CAS check for new versions of the unity plugin when opening the settings window. If a new version is found then you will be prompted to update the plugin.  
