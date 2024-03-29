@@ -1,10 +1,6 @@
 - [Verbose Debug logging](#verbose-debug-logging)
-- [Execute events on Unity Thread](#execute-events-on-unity-thread)
 - [Loading mode](#loading-mode)
-- [Impression Analytics collection](#impression-analytics-collection)
-- [Delay measurement of the Google SDK initialization](#delay-measurement-of-the-google-sdk-initialization)
 - [Auto check for CAS updates](#auto-check-for-cas-updates)
-- [Most popular country of users](#most-popular-country-of-users)
 ***
 
 ## Verbose Debug logging
@@ -29,19 +25,6 @@ application's features without intrusive advertisements.
 int secondsIn7Days = 604800;
 CAS.MobileAds.settings.trialAdFreeInterval = secondsIn7Days;
 ```
-
-## Execute events on Unity Thread
-> [!NOTE]  
-> Required for Android runtime only.
-
-Advertising events for the Android runtime are queued to be called during the next `Update()` cycle. This behavior is safe for using UnityEngine components in advertising events. However, because Unity does not call `Update` while displaying fullscreen ads, all ad events will only be triggered after closing the fullscreen ad and returning to the Unity game.  
-
-If you want to receive callbacks from the ad without waiting for the ad to close, you can disable the `isExecuteEventsOnUnityThread` property in the settings. Enabled by default.
-
-```c#
-CAS.MobileAds.settings.isExecuteEventsOnUnityThread = false;
-```
-You will also need to use `CAS.EventExecutor.Add(Action)` to access Unity Engine components, where Action will be executed during the next `Update()` cycle.
 ## Loading mode
 Managing ad availability is not easy. Keeping a balance between maximum ad availability while minimizing waste (network calls - which may affect user experience and data usage - and calls to mediated networks APIs - which may negatively impact eCPM if their inventory never gets to be shown to a user) can turn out to be harder than expected. In fact, often, it is simply guess work as you cannot predict ahead of time when a user will reach a moment in your application or game where it makes sense to show an Interstitial or offer the possibility to watch a Rewarded ad.
 

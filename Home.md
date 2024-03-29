@@ -1,10 +1,11 @@
 
-| Prerequisites             |         |
-| ------------------------- | ------- |
-| Unity Editor              | 2018.4+ |
-| Android Minimum API Level | 21+     |
-| iOS Minimum version       | 13+     |
-| XCode                     | 14.3+   |
+| Prerequisites       |         |
+| ------------------- | ------- |
+| Unity Editor        | 2018.4+ |
+| Android Minimum API | 21+     |
+| Android Target API  | 33+     |
+| iOS Minimum version | 13+     |
+| iOS XCode           | 15.1+   |
 ## Add the CAS package to Your Project
 Add CAS Unity plugin to your Unity project using the [Unity Package Manager](https://docs.unity3d.com/Manual/upm-ui.html), or you can import the package manually.  
 
@@ -15,7 +16,7 @@ In your open Unity project, navigate to `Window -> Package Manager -> + -> Add p
 
 Enter the CAS Git URL in the text box and click `Add`:
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#3.5.6
+https://github.com/cleveradssolutions/CAS-Unity.git#3.6.0
 ```
 
 > [!NOTE]  
@@ -27,7 +28,7 @@ Open `YourProject/Packages/manifest.json` file in any text editor and add line i
 ```json
 { 
 "dependencies": {
-"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#3.5.6",
+"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#3.6.0",
 } 
 }
 ```

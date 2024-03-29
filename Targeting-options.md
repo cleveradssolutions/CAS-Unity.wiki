@@ -36,6 +36,18 @@ content is used for targeting and brand safety purposes. Limitation: max URL len
 CAS.MobileAds.targetingOptions.contentUrl = contentUrl;
 ```
 
+## Track Location Enabled
+Collect from the device the latitude and longitude coordinated truncated to the hundredths decimal place. Collect only if your application already has the relevant end-user permissions. Does not collect if the target audience is children.
+
+By default selected in `Assets > CleverAdsSolutions > iOS Settings > Other Settings` menu:
+- [x] Location targeting if allowed
+
+Change the flag at any time using the following method:
+```csharp
+CAS.MobileAds.targetingOptions.locationCollectionEnabled = true;
+```
+
+
 ***
 >  🔗 **Done! What’s Next?**  
 > 
