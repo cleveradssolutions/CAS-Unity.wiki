@@ -11,13 +11,19 @@ This needs to be done only once for each manager, ideally on first scene.
 3. Select [Manager ID](Configuring-SDK#manager-ids) from settings asset for each runtime platform.  
 4. Invoke a `Initialize()` method to begin initialization.
 
-![image](https://user-images.githubusercontent.com/22005013/111319757-03e89c80-866f-11eb-878e-fefcb3842ccf.png)
+<img width="421" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/b72a2f11-2781-401f-b0d9-a9b3b1eafc26">
 
 - **Initialize On Awake**  
-Automatically invoke the `Initialize()` method on the component awake.
+Automatically invoke the `Initialize()` method when the component is awake.
+ - **Consent Flow Enabled**  
+ Use Consent Flow in ads initialization.
+  - **Consent Flow**  
+   If desired, select an ConsentFlow Ad Object for additional options or leave it blank.
+- **Meta Audience Network Privacy**  
+Read more about [Additional Meta AudienceNetwork steps](Additional-Meta-AudienceNetwork-steps).
 - **OnInitialized**  
 The Unity event will be invoked when the Mediation Manager is initialized and ready.
-- **OnInitialziationFailed**  
+- **OnInitializationFailed**  
 The Unity event will be invoked when the Mediation Manager initialization failed.  
 Wait for the OnInitialized event to call the manager.
 

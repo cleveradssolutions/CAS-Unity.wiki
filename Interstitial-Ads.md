@@ -2,10 +2,10 @@
 > Make sure you have correctly [Initialize Manager](Initialize-CAS). 
 
 Implementation by [UnityEditor](Interstitial-Ad-object) | **Script C#**
-- [Load an Ad](#load-an-ad)
-- [Ad Availability](#ad-availability)
-- [Show the Ad](#display-the-ad)
 - [Ad events](#ad-events)
+- [Load an Ad](#load-an-ad)
+- [Check the ad availability](#check-the-ad-availability)
+- [Show the Ad](#display-the-ad)
 - [Minimum interval between impressions](#minimum-interval-between-impressions)
 - [Muted Ads Sounds](#muted-ads-sounds)
 - [Some best practices](#some-best-practices)
@@ -15,35 +15,10 @@ Interstitial ads are full-screen ads that cover the interface of their host app.
 
 This guide explains how to integrate interstitial ads into a Unity app.  
 
-Enable Interstitial Ads (Third switch) for your game in `Assets > CleverAdsSolutions > Settings` menu:  
-![image](https://user-images.githubusercontent.com/22005013/149312471-42e7e742-77dd-4eb9-9966-9b0e7def1872.png)  
+Enable Interstitial Ads for your game in `Assets > CleverAdsSolutions > Settings` menu:  
+<img width="257" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/22070d6f-1448-4d4b-b5f8-5ff1affe4440">
 
 > ❕For easier ads integration using the Unity Editor, try the new [InterstitialAdObject](Interstitial-Ad-object).
-
-## Load an Ad
-> [!NOTE]  
-> By default, the **auto-load ads mode is used** and a load method does not need to be called.
-> Call manual load ad before each show if you use `LoadingManagerMode.Manual only.
-
-Manual load ad.
-```c#
-manager.LoadAd(AdType.Interstitial);
-```
-
-## Ad Availability
-You can ask for the ad availability directly by calling the following function:
-```c#
-bool adLoaded = manager.IsReadyAd(AdType.Interstitial);
-```
-> [!IMPORTANT]  
-> We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game.  
-> Subscribe to the `OnInterstitialAdLoaded` event instead.
-
-## Show the Ad
-To display the ad, call the following method with `AdType.Interstitial`:
-```c#
-manager.ShowAd(AdType.Interstitial);
-```
 
 ## Ad events
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
@@ -63,12 +38,33 @@ manager.OnInterstitialAdClicked += () => Debug.Log("Interstitial clicked");
 manager.OnInterstitialAdClosed += () => Debug.Log("Interstitial closed");
 ```
 
-> [!WARNING]  
-> When an error occurs during ad impression, executed the `OnInterstitialAdFailedToShow` only.  
-> `OnInterstitialAdClosed` in this case will not be executed, since the impression is not considered successful.
-
 > [!NOTE]  
-> Read more about event `OnInterstitialAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+> - When an error occurs during ad impression, executed the `OnInterstitialAdFailedToShow` only.  In this case the `OnInterstitialAdClosed` will not be executed, since the impression is not considered successful.
+
+Read more about event `OnInterstitialAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+## Load an Ad
+By default, the **auto-load ads mode is used** and a load method does not need to be called.  
+Call manual load ad before each show if you use `LoadingManagerMode.Manual` only.  
+
+Use `AdType.Interstitial` parameter for load ad:
+```c#
+manager.LoadAd(AdType.Interstitial);
+```
+
+## Check the ad availability
+You can ask for the ad availability directly by calling the following function:
+```c#
+bool adLoaded = manager.IsReadyAd(AdType.Interstitial);
+```
+Avoid using `IsReadyAd` every frame in `Update` or `Coroutine`; instead, subscribe to the `OnInterstitialAdLoaded` event. This method call the native SDK and can affect the performance of your game. 
+
+You don't have to check `IsReadyAd` before showing an ad; instead, subscribe to the `OnInterstitialAdFailedToShow` event, which will be triggered if the ad isn't ready to show.
+
+## Show the Ad
+Use `AdType.Interstitial` parameter to show ad:
+```c#
+manager.ShowAd(AdType.Interstitial);
+```
 
 ## Minimum interval between impressions
 You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail.

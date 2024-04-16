@@ -11,13 +11,21 @@ Implementation by **UnityEditor** | [Script C#](App-Return-Ad)
 
 This guide explains how to integrate interstitial ads into a Unity app.    
 
+> [!IMPORTANT]  
+> - The Ad on Return to App is a regular Interstitial Ad. 
+> - Automatic display is only possible when using autoload Interstitial Ad. 
+> - The Ad will be displayed only if the Interstitial Ad is currently loaded. After displaying the Interstitial Ad, it will be necessary to load a new advertisement.
+> - The Ad will not be shown if the interval since the last closure of the Interstitial Ad has not elapsed.
+> - Do not activate this ad format if your application displays an AppOpen Ad when returning to the app.
+
+
 ## Add a ReturnToPlayAdObject to the scene
 1. Add a GameObject to your scene using `GameObject > Create Empty` in the Unity Editor.
 2. Add Component `CleverAdsSolutions/Return To Play Ad Object` in the inspector to new GameObject.
 3. Select [Manager ID](Configuring-SDK#manager-ids) from the settings asset for each runtime platform.
 4. Check flag `allowReturnToPlayAd`
 
-![image](https://user-images.githubusercontent.com/22005013/124477297-8cb94e80-ddac-11eb-80d5-035875ed0eb1.png)
+<img width="327" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/b18d996c-9123-4b1a-a596-c51e226aaa36">
 
 > [!NOTE]  
 > An ReturnToPlayAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
@@ -35,6 +43,8 @@ The event is invoked when the ad failed to show. The Message parameter describes
 The event is invoked when the ad is shown.
 - **On Ad Clicked**  
 The event is invoked when the user clicks on the ad.
+- **On Ad Impression**  
+The event is invoked when the ad count impression with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.
 - **On Ad Closed**  
 The event is invoked when the ad is closed.
 

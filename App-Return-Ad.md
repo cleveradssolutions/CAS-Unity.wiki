@@ -17,6 +17,8 @@ Return ads are disabled by default.
 > - Automatic display is only possible when using autoload Interstitial Ad. 
 > - The Ad will be displayed only if the Interstitial Ad is currently loaded. After displaying the Interstitial Ad, it will be necessary to load a new advertisement.
 > - The Ad will not be shown if the interval since the last closure of the Interstitial Ad has not elapsed.
+> - Do not activate this ad format if your application displays an AppOpen Ad when returning to the app.
+
 ### Enable the ad
 If you want to enable the Return Ads, simply invoke the following method.
 ```c#
@@ -36,12 +38,10 @@ manager.OnAppReturnAdClicked += () => Debug.Log("App return ad clicked");
 manager.OnAppReturnAdClosed += () => Debug.Log("App return ad closed");
 ```
 
-> [!WARNING]  
-> When an error occurs during ad impression, executed the `OnAppReturnAdFailedToShow` only.  
-> `OnAppReturnAdClosed` in this case will not be executed, since the impression is not considered successful.
-
 > [!NOTE]  
-> Read more about event `OnAppReturnAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+> - When an error occurs during ad impression, executed the `OnAppReturnAdFailedToShow` only.  In this case the `OnAppReturnAdClosed` will not be executed, since the impression is not considered successful.
+
+Read more about event `OnAppReturnAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
 ### Skip next return
 You can call this method when you intentionally redirect the user to another application (for example Google Play) and do not want them to see ads when they return to your application.

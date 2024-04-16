@@ -2,10 +2,10 @@
 > Make sure you have correctly [Initialize SDK](Initialize-CAS). 
 
 Implementation by [UnityEditor](Rewarded-Ad-object) | **Script C#**
-- [Load an Ad](#load-an-ad)
-- [Ad Availability](#ad-availability)
-- [Show the Ad](#display-the-ad)
 - [Ad events](#ad-events)
+- [Load an Ad](#load-an-ad)
+- [Check the ad availability](#check-the-ad-availability)
+- [Show the Ad](#display-the-ad)
 - [Muted Ads Sounds](#muted-ads-sounds)
 - [Allow Interstitial ads](#allow-interstitial-ads)
 ***
@@ -14,38 +14,10 @@ Rewarded ads are ads that users have the option of interacting with in exchange 
 
 This guide shows you how to integrate rewarded ads into a Unity app.  
 
-Enable Rewarded Ads (Fourth switch) for your game in `Assets > CleverAdsSolutions > Settings` menu:  
-![image](https://user-images.githubusercontent.com/22005013/149313530-1687364f-911d-479d-bf2a-b7e80e5f0fa8.png)  
+Enable Rewarded Ads for your game in `Assets > CleverAdsSolutions > Settings` menu:  
+<img width="250" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/86b89e4f-5fba-4335-a0e5-5eca18b2b6e5">
 
 > ❕For easier ads integration using the Unity Editor, try the new [RewardedAdObject](Rewarded-Ad-object).
-
-## Load an Ad
-> [!NOTE]  
-> By default, the **auto-load ads mode is used** and a load method does not need to be called.
-> Call manual load ad before each show if you use `LoadingManagerMode.Manual only.
-
-Manual load ad.
-```cs
-manager.LoadAd(AdType.Rewarded);
-```
-
-## Ad Availability
-You can ask for the ad availability directly by calling the following function:
-```cs
-bool adLoaded = manager.IsReadyAd(AdType.Rewarded);
-```
-> [!IMPORTANT]  
-> We don’t recommend waiting for `IsReadyAd` to change in an Update or Coroutine. This method call the native SDK and can affect the performance of your game. Subscribe to the `OnRewardedAdLoaded` event instead.
-
-## Show the Ad
-Before displaying a rewarded ad to users, you must present the user with an explicit choice to view rewarded ad content in exchange for a reward. Rewarded ads must always be an opt-in experience.
-
-To display the ad, call the following method with `AdType.Rewarded`:
-```cs
-manager.ShowAd(AdType.Rewarded);
-```
-When you show a rewarded ad, you will subscribe to `OnRewardedAdCompleted` event to handle reward.
-
 
 ## Ad events
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
@@ -67,12 +39,38 @@ manager.OnRewardedAdCompleted += () => Debug.Log("The user earned the reward.");
 manager.OnRewardedAdClosed += () => Debug.Log("Rewarded ad closed");
 ```
 
-> [!WARNING]  
-> When an error occurs during ad impression, executed the `OnRewardedAdFailedToShow` only.  
-> `OnRewardedAdClosed` in this case will not be executed, since the impression is not considered successful.
-
 > [!NOTE]  
-> Read more about event `OnRewardedAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+> - When an error occurs during ad impression, executed the `OnRewardedAdFailedToShow` only.  In this case the `OnRewardedAdClosed` will not be executed, since the impression is not considered successful.
+
+Read more about event `OnRewardedAdImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+## Load an Ad
+By default, the **auto-load ads mode is used** and a load method does not need to be called.  
+Call manual load ad before each show if you use `LoadingManagerMode.Manual` only.  
+
+Use `AdType.Rewarded` parameter for load ad:
+```csharp
+manager.LoadAd(AdType.Rewarded);
+```
+
+## Check the ad availability
+You can ask for the ad availability directly by calling the following function:
+```cs
+bool adLoaded = manager.IsReadyAd(AdType.Rewarded);
+```
+
+Avoid using `IsReadyAd` every frame in `Update` or `Coroutine`; instead, subscribe to the `OnRewardedAdLoaded` event. This method call the native SDK and can affect the performance of your game. 
+
+You don't have to check `IsReadyAd` before showing an ad; instead, subscribe to the `OnRewardedAdFailedToShow` event, which will be triggered if the ad isn't ready to show.
+
+## Show the Ad
+Before displaying a rewarded ad to users, you must present the user with an explicit choice to view rewarded ad content in exchange for a reward. Rewarded ads must always be an opt-in experience.  
+
+Subscribe to `OnRewardedAdCompleted` event to reward the user.
+
+Use `AdType.Rewarded` parameter to show ad:
+```cs
+manager.ShowAd(AdType.Rewarded);
+```
 
 ## Muted Ads Sounds
 Sounds in Interstitial and Rewarded ads mute state. Disabled by default.  

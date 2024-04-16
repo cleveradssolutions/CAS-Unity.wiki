@@ -20,7 +20,8 @@ This guide explains how to integrate interstitial ads into a Unity app.
 3. Select [Manager ID](Configuring-SDK#manager-ids) from settings asset for each runtime platform.
 4. Invoke `Present()` method to show the interstitial ad.  
 
-![image](https://user-images.githubusercontent.com/22005013/111333835-b45c9d80-867b-11eb-8c80-eca9dace2f7e.png)
+<img width="326" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/ca29f18b-1366-4273-a914-c4731c30e459">
+
 
 > [!NOTE]  
 > An InterstitialAdObject does not have any rendered components. Therefore, you can place the GameObject anywhere in the scene.
@@ -38,6 +39,8 @@ The event is invoked when the interstitial ad failed to show. The Message parame
 The event is invoked when the interstitial ad is shown.
 - **On Ad Clicked**  
 The event is invoked when the user clicks on the interstitial ad.
+- **On Ad Impression**  
+The event is invoked when the ad count impression with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.
 - **On Ad Closed**  
 The event is invoked when the interstitial ad is closed.
 
@@ -56,7 +59,7 @@ public void OnInterstitialAdFailedToShow(string reason) {
 ## Use InterstitialAdObject from script
 Get the interstitial ad instance from the script:
 ```c#
-InterstitialAdObject interstitial = interstitialObject.GetComponent<InterstitialAdObject>();
+InterstitialAdObject interstitial = adObject.GetComponent<InterstitialAdObject>();
 ```
 Show the interstitial ad:
 ```c#
