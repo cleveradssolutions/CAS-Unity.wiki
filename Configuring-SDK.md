@@ -33,6 +33,7 @@ In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to c
 > [!NOTE]  
 > Repeat the following steps for each platform in Android Settings and iOS Settings windows.
 
+<img width="398" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/e7205cc1-301c-4cc2-a26b-fb6d38da34ff">
 ## Manager Ids
 In most cases, a CAS Manager Id is the same as the Android App's package name, and the iOS App's store Id.
 - A [package name](https://developer.android.com/studio/build/application-id) uniquely identifies your app on the device and in the Google Play Store.
@@ -41,15 +42,9 @@ In most cases, a CAS Manager Id is the same as the Android App's package name, a
 -  If you haven't created an CAS account and registered an app yet, now's a great time to do so at [CAS.ai](https://cas.ai). 
 - In a real app, it is important that you use your actual CAS manager ID.  
 
-> [!NOTE]  
-> You must define all identifiers that will be used in the application for each platform.
-
 ## Select ad formats to use
 To improve the performance of your application, we recommend that you only allow ad types that will actually be used in the application.  
-![image](https://user-images.githubusercontent.com/22005013/149309079-a3f93150-fb13-422e-9b31-961eedcf7429.png)  
-
 Your choice helps us configuring mediation in the most effective way for you, depending on the chosen ad formats.  
-> ❕Read more about [Ads processing](Initialize-CAS#ads-processing) with Clever Ads Solutions.
 
 ## Select target audience
 Select the audience your game is targeting.  
@@ -108,9 +103,6 @@ Feel free not to use ready-made solutions, and choose which mediated ad networks
 Cross-promotion is an app marketing strategy in which app developers promote one of their titles on another one of their titles. Cross promoting is especially effective for developers with large portfolios of games as a means to move users across titles and use the opportunity to scale each of their apps. This is most commonly used by hyper-casual publishers who have relatively low retention, and use cross promotion to keep users within their app portfolio.  
 
 Start your cross promotion campaign with CAS [here](https://cleveradssolutions.com).  
-
-> [!NOTE]  
-> CrossPromotion can be installed/removed using `Mediation Adapters` section.
 
 ***
 > 🔗 **Done! What’s Next?**  

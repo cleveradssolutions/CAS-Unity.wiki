@@ -15,7 +15,6 @@ CAS.MobileAds.settings.isDebugMode = enabled;
 > If you have discovered the problem in the work of the SDK, please provide us with a description of the problem along with the full log of your device.
 
 ## Trial ad-free interval
-
 Set the time interval during which users can enjoy an ad-free experience while retaining access
 to Rewarded Ads and App Open Ads formats. This interval is defined from the moment of the initial
 app installation, in seconds. Within this interval, users enjoy privileged access to the

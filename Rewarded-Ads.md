@@ -22,21 +22,44 @@ Enable Rewarded Ads for your game in `Assets > CleverAdsSolutions > Settings` me
 ## Ad events
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
-```cs
-// Called when ad ready to shown.
-manager.OnRewardedAdLoaded += () => Debug.Log("Rewarded ad loaded");
-// Called when ad failed to load with error.
-manager.OnRewardedAdFailedToLoad += (error) => Debug.Log("Rewarded ad failed to load: " + error.GetMessage());
-// Called when the ad is displayed with `AdMetaData` about the impression. 
-manager.OnRewardedAdShown += () => Debug.Log("Rewarded ad shown");
-// Called when the ad is failed to display.
-manager.OnRewardedAdFailedToShow += (error) => Debug.LogError(error);
-// Called when the user clicks on the Ad.
-manager.OnRewardedAdClicked += () => Debug.Log("Rewarded ad clicked");
-// Called when the ad is completed.
-manager.OnRewardedAdCompleted += () => Debug.Log("The user earned the reward.");
-// Called when the ad is closed.
-manager.OnRewardedAdClosed += () => Debug.Log("Rewarded ad closed");
+
+```csharp
+manager.OnRewardedAdCompleted += AdCompleted;
+manager.OnRewardedAdLoaded += AdLoaded;
+manager.OnRewardedAdFailedToLoad += AdFailedToLoad;
+manager.OnRewardedAdShown += AdShown;
+manager.OnRewardedAdFailedToShow += AdFailedToShow;
+manager.OnRewardedAdClicked += AdClicked;
+manager.OnRewardedAdClosed += AdClosed;
+
+void AdCompleted()
+{
+    Debug.Log("The user earned the reward.")
+}
+void AdLoaded()
+{
+    Debug.Log("Rewarded ad loaded");
+}
+void AdFailedToLoad(AdError error)
+{
+    Debug.Log("Rewarded failed to load an ad with error: " + error.GetMessage());
+}
+void AdShown()
+{
+    Debug.Log("Rewarded ad full screen content opened");
+}
+void AdFailedToShow(string error)
+{
+    Debug.LogError("Rewarded ad failed to open full screen content: " + error);
+}
+void AdClicked()
+{
+    Debug.Log("Rewarded ad was clicked");
+}
+void AdClosed()
+{
+    Debug.Log("Rewarded ad full screen content closed");
+}
 ```
 
 > [!NOTE]  
@@ -89,7 +112,7 @@ Change the flag at any time using the following method:
 CAS.MobileAds.settings.allowInterstitialAdsWhenVideoCostAreLower = allow;
 ```
 
-> <img alt="Example" src="https://github.com/cleveradssolutions/.github/blob/main/badge/example.svg"><br>
+> [!TIP]  
 > - [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleCSharp/CSharpSampleController.cs) — a minimal implementation of all ad formats 
 
 ***

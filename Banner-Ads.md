@@ -18,7 +18,7 @@ Banner ads are rectangular image or text ads that occupy a spot on screen. They 
 
 This guide shows you how to integrate banner ads from CAS into a Unity app. In addition to code snippets and instructions, it also includes information about sizing banners properly.  
 
-Enable Banner Ads (First switch) for your game in `Assets > CleverAdsSolutions > Settings` menu.
+Enable Banner Ads for your game in `Assets > CleverAdsSolutions > Settings` menu.
 
 > For easier ads integration using the Unity Editor, try the new [BannerAdObject](Banner-Ad-object).
 
@@ -89,9 +89,6 @@ To further customize the behavior of your ad, you can hook into a number of even
 adView.OnLoaded += (view) => Debug.Log("Banner Ad Loaded");
 // Сalled when an error occurred with the ad.
 adView.OnFailed += (view, error) => Debug.Log("Banner Ad Failed with error: " + error.ToString());
-
-// Called when the ad view did present for user with `AdMetaData` about the impression.
-adView.OnImpression += (view, data) => Debug.Log(data.ToSting());
 // Called when the user clicks on the Ad.
 adView.OnClicked += (view) => Debug.Log("Banner Ad clicked");
 ```
@@ -125,9 +122,8 @@ Rect rect = adView.rectInPixels;
 Vector2 adSizePixels = rect.size;
 Vector2 adPositionInPixels = rect.position; 
 ```
-- This value is calculated by native implementations in real time and is not buffered.
-- The position on the screen is calculated with the addition of indents for the cutouts.
-- To improve performance, do not call this property too often.
+This value is buffered after calculation, feel free to check ad view rect each frame.  
+The position on the screen is calculated with the addition of indents for the cutouts.
 
 ## Ad Refresh rate
 An ad unit’s automatic refresh rate (in seconds) determines how often a new ad request is generated for that ad unit.  
@@ -152,7 +148,7 @@ adView.Dispose();
 ```
 After calling `Dispose()`, you can use [GetAdView()](#ad-size) method to create a new view.
 
-> <img alt="Example" src="https://github.com/cleveradssolutions/.github/blob/main/badge/example.svg"><br>
+> [!TIP]  
 > - [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleCSharp/CSharpSampleController.cs) — a minimal implementation of all ad formats 
 
 ***

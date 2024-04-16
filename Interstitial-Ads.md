@@ -23,19 +23,38 @@ Enable Interstitial Ads for your game in `Assets > CleverAdsSolutions > Settings
 ## Ad events
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
-```cs
-// Called when ad ready to shown.
-manager.OnInterstitialAdLoaded += () => Debug.Log("Interstitial loaded");
-// Called when ad failed to load with error.
-manager.OnInterstitialAdFailedToLoad += (error) => Debug.Log("Interstitial failed to load: " + error.GetMessage());
-// Called when the ad shown with `AdMetaData` about the impression. 
-manager.OnInterstitialAdShown += () => Debug.Log("Interstitial shown");
-// Called when the ad is failed to display.
-manager.OnInterstitialAdFailedToShow += (error) => Debug.LogError(error);
-// Called when the user clicks on the Ad.
-manager.OnInterstitialAdClicked += () => Debug.Log("Interstitial clicked");
-// Called when the ad is closed.
-manager.OnInterstitialAdClosed += () => Debug.Log("Interstitial closed");
+```csharp
+manager.OnInterstitialAdLoaded += AdLoaded;
+manager.OnInterstitialAdFailedToLoad += AdFailedToLoad;
+manager.OnInterstitialAdShown += AdShown;
+manager.OnInterstitialAdFailedToShow += AdFailedToShow;
+manager.OnInterstitialAdClicked += AdClicked;
+manager.OnInterstitialAdClosed += AdClosed;
+
+void AdLoaded()
+{
+    Debug.Log("Interstitial ad loaded");
+}
+void AdFailedToLoad(AdError error)
+{
+    Debug.Log("Interstitial failed to load an ad with error: " + error.GetMessage());
+}
+void AdShown()
+{
+    Debug.Log("Interstitial ad full screen content opened");
+}
+void AdFailedToShow(string error)
+{
+    Debug.LogError("Interstitial ad failed to open full screen content: " + error);
+}
+void AdClicked()
+{
+    Debug.Log("Interstitial ad was clicked");
+}
+void AdClosed()
+{
+    Debug.Log("Interstitial ad full screen content closed");
+}
 ```
 
 > [!NOTE]  
@@ -98,7 +117,7 @@ There are a number of different types of interstitial ads: text, image, video, a
 - **Don't flood the user with ads.**  
 While increasing the frequency of interstitial ads in your app might seem like a great way to increase revenue, it can also degrade the user experience and lower clickthrough rates. Make sure that users aren't so frequently interrupted that they're no longer able to enjoy the use of your app.
 
-> <img alt="Example" src="https://github.com/cleveradssolutions/.github/blob/main/badge/example.svg"><br>
+> [!TIP]  
 > - [HelloWorld example](https://github.com/cleveradssolutions/CAS-Unity-Sample/blob/master/Assets/SampleCSharp/CSharpSampleController.cs) — a minimal implementation of all ad formats 
 
 ***

@@ -24,7 +24,7 @@ Cons:
 ## Ad events
 To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
-```c#
+```csharp
 manager.OnAppOpenAdLoaded += AdLoaded;
 manager.OnAppOpenAdFailedToLoad += AdFailedToLoad;
 manager.OnAppOpenAdShown += AdShown;
@@ -38,7 +38,7 @@ void AdLoaded()
 }
 void AdFailedToLoad(AdError error)
 {
-    Debug.Log("App open failed to load an ad with error: " + error.GetMessage());
+    Debug.Log("AppOpen failed to load an ad with error: " + error.GetMessage());
 }
 void AdShown()
 {
@@ -50,7 +50,7 @@ void AdFailedToShow(string error)
 }
 void AdClicked()
 {
-    Debug.Log("AppOpen ad ad was clicked");
+    Debug.Log("AppOpen ad was clicked");
 }
 void AdClosed()
 {
@@ -107,6 +107,8 @@ void ApplicationForeground()
 }
 ```
 
+> [!NOTE]  
+> Note that the Android runtime triggers app state events not from the main Unity thread. However, you can call CAS plugin methods without leaving the current thread
 ## Show the ad
 Use `AdType.AppOpen` parameter to show loaded ad:
 ```c#

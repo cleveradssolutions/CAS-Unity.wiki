@@ -2,7 +2,6 @@
 > Make sure you have correctly [Privacy Regulations](Privacy-Regulations). 
 
 - [Automatic consent flow](#automatic-consent-flow)
-  - [Privacy policy URL](#privacy-policy-url)
   - [Overview flow](#overview-flow)
   - [Disable flow](#disable-flow)
 - [Manual consent flow](#manual-consent-flow)
@@ -64,32 +63,9 @@ Don't forget to apply the configuration by calling the `builder.Build()` functio
 > [!IMPORTANT]  
 >  You must wait until the user finishes the consent flow before you initialize third-party SDKs (such as MMPs or analytics SDKs). For this reason, initialize such SDKs from within your initialization-completion callback. If you were to initialize these third-party SDKs before the user completes the consent flow, these third-party SDKs would not be able to access relevant identifiers and you would suffer a material impact on measurement, reporting, and ad revenue.
 
-### Privacy Policy URL
-One requirement of the consent dialog is to provide the user with a link to the Privacy Policy.  
-To add a link to the Privacy policy, create CAS Manager `WithConsentFlow()`:
-```c#
-builder.WithConsentFlow(
-    new ConsentFlow()
-        .WithPrivacyPolicy("https://url_to_privacy_policy")
-);
-```
-> [!NOTE]  
-> If you don't define a link to your application's policy, the user will follow the link to [Clever Ads Solutions policy](https://cleveradssolutions.com/privacy-policy).
-
 ### Overview flow
-### Android Consent Flow
+<img height="400" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/0f9b1c62-b329-44a2-b94d-b1d4960f8891">
 
-<img src="https://user-images.githubusercontent.com/22005013/218118535-3df0c988-93ab-435a-83e0-5f737f627a0b.jpg"  width="300" height="330">
-
-#### iOS Consent Flow
-![iOSConsentFlow](https://user-images.githubusercontent.com/22005013/218103785-ae6d0ad8-cc7a-41d6-9132-3dd2bfbdb8b1.jpg)
-
-1. Pre-request user permission form for tracking.
-2. System request from Apple App Tracking Transparency framework.
-3. Opt-in consent for the collection and use of personal data in the regions covered by GDPR, CCPA, LGPD, PIPEDA.
-
-> [!NOTE]  
->  Above are screenshots of the built-in CAS Consent Flow; Google User Messaging Platform dialog looks different. 
 #### Users will not see the ATT request if at least one of the following is true
 - Users using iOS versions below 14.5
 - Users who have indicated that they do not allow apps to ask to track them, by setting *Settings > Privacy, Allow Apps to Request to Track*
@@ -106,9 +82,11 @@ builder.WithConsentFlow(
 ### Disable flow
 CAS consent flow is enabled by default. You can disable the consent flow by creating CAS Manager `WithConsentFlow()`:
 ```csharp
-builder.WithConsentFlow(
-    new ConsentFlow(isEnabled: false)
-);
+CAS.MobileAds.buildManager()
+    .WithConsentFlow(
+        new ConsentFlow(isEnabled: false)
+    )
+    .Build();
 ```
 
 ## Manual consent flow
