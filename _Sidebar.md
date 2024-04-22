@@ -25,4 +25,3 @@
 [UnityEditor](Return-To-Play-Ad-Object) | [Script C#](App-Return-Ad)
 - [Impression Level Data](Impression-Level-Data)
 - [Other options](Other-Options)
-- [Configuring Last Page Ad](Configuring-Last-Page-Ad)
