@@ -6,6 +6,7 @@
 - [Manual consent flow](#manual-consent-flow)
 - [Privacy options button](#privacy-options-button)
 - [Debug geography](#debug-geography)
+- [Inspector implementation](#inspector-implementation)
 - [Custom Consent Logic](#custom-consent-logic)
   - [Request Apple App Tracking Transparency framework](#request-apple-app-tracking-transparency-framework)
   - [Consent in GDPR and Other regions](#consent-in-gdpr-and-other-regions)
@@ -19,16 +20,7 @@ In order for CAS and our ad providers to deliver ads that are more relevant to y
 > [!WARNING]  
 > If you integrate your own CMP flow, make sure the flow completes before you initialize the CAS SDK.
 
-### 1. Asking Apple's user permission to track them or access their device’s advertising identifier
-With iOS 14.5 and later, you need to receive the user’s permission through the AppTrackingTransparency framework in order to track them or access their device’s advertising identifier. 
-
-> [!WARNING]  
->  If an iOS App does not present this request, the IDFA will automatically be zeroed out, which may lead to a significant loss in ad revenue.
-
-> [!NOTE]  
-> Read more about Asking Permission to Track and AppTrackingTransparency Framework on [Apple developer page](https://developer.apple.com/app-store/user-privacy-and-data-use/)
-
-### 2. Opt-in consent for the collection and use of personal data in the regions covered by GDPR, CCPA, LGPD, PIPEDA.
+### 1. Opt-in consent for the collection and use of personal data in the regions covered by GDPR, CCPA, LGPD, PIPEDA.
 Any businesses established are required to comply with GDPR in Europe, CCPA in California, LGPD in Brazil, PIPEDA in Canada or risk facing heavy fines.
 
 > [!NOTE]  
@@ -40,14 +32,18 @@ Any businesses established are required to comply with GDPR in Europe, CCPA in C
 > - LGPD - [General Personal Data Protection Act](https://lgpd-brazil.info)
 > - PIPEDA - [The _Personal Information Protection and Electronic Documents Act](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/)
 
+### 2. Asking Apple's user permission to track them or access their device’s advertising identifier
+With iOS 14.5 and later, you need to receive the user’s permission through the `AppTrackingTransparency` framework in order to track them or access their device’s advertising identifier. Read more about Asking Permission to Track and AppTrackingTransparency Framework on [Apple developer page](https://developer.apple.com/app-store/user-privacy-and-data-use/)
+
+> [!WARNING]  
+>  If an iOS App does not present this request, the IDFA will automatically be zeroed out, which may lead to a significant loss in ad revenue.
+
 ## Overview flow
 <img height="400" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/0f9b1c62-b329-44a2-b94d-b1d4960f8891">
 
 #### Users will not see the Consent dialog if at least one of following is true
 - Users located in regions that are not covered by information protection
 - Users who are subject to COPPA restrictions.
-- Users who have seen the Google User Messaging Platform form.
-- Users for whom consent is defined in the `CAS.MobileAds.settings.userConsent`
 #### Users will not see the ATT request if at least one of the following is true
 - Users using iOS versions below 14.5
 - Users who have indicated that they do not allow apps to ask to track them, by setting *Settings > Privacy, Allow Apps to Request to Track*
@@ -69,7 +65,7 @@ builder.WithCompletionListener((config) =>
 });
 ```
 
-CAS consent flow is enabled by default. You can disable the consent flow by creating CAS Manager `WithConsentFlow()`:
+CAS consent flow is enabled by default. You can disable the consent flow by building CAS Manager `WithConsentFlow()`:
 ```csharp
 builder.WithConsentFlow(
     new ConsentFlow(isEnabled: false)
@@ -80,6 +76,15 @@ Don't forget to apply the configuration by calling the `builder.Build()` functio
 
 > [!IMPORTANT]  
 >  You must wait until the user finishes the consent flow before you initialize third-party SDKs (such as MMPs or analytics SDKs). For this reason, initialize such SDKs from within your initialization-completion callback. If you were to initialize these third-party SDKs before the user completes the consent flow, these third-party SDKs would not be able to access relevant identifiers and you would suffer a material impact on measurement, reporting, and ad revenue.
+
+| ConsentFlow.Status | Description                                                        |
+| ------------------ | ------------------------------------------------------------------ |
+| Obtained           | User consent obtained. Personalized vs non-personalized undefined. |
+| NotRequired        | User consent not required.                                         |
+| Unavailable        | User consent unavailable.                                          |
+| InternalError      | There was an internal error.                                       |
+| InternetError      | There was an error loading data from the network                   |
+| FlowStillShowing   | There was an error with another form is still being displayed      |
 
 ## Manual consent flow
 Call `ShowIfRequired()` on the `ConsentFlow` class. If the consent is required, the SDK loads a form and immediately presents it . 
@@ -124,6 +129,7 @@ The SDK provides a way to test your app's behavior as though the device was loca
 ```c#
 new ConsentFlow()
     .WithDebugGeography(ConsentFlow.DebugGeography.EEA)
+    .ShowIfRequired();
 ```
 
 > [!NOTE]  
@@ -131,6 +137,16 @@ new ConsentFlow()
 > - Active test device defined in `CAS.settings.SetTestDeviceIds()`.
 > - Active Test Ad Mode in CAS Settings window.
 > - Active Unity Development build.
+
+## Inspector implementation
+ Add an GameObject to your scene using `GameObject > Create Empty` in the Unity Editor. Add Component `CleverAdsSolutions/Consent Flow Ad Object` in the inspector.
+
+<img width="300" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/3f063518-12a9-40a4-93d9-bb2f2c977671">
+
+- **OnCompleted**  
+The Unity event will be invoked when the Consent Flow is dismissed with one of the statuses: `Obtained`, `NotRequired`, `Unavailable`.
+- **OnFailed**  
+The Unity event will be invoked when the Consent Flow is failed with error message.
 
 ## Meta Audience Network Data Processing Options for Users in California
 The CAS does not support your handling of CCPA opt-out values for Meta Audience Network, you must work directly with the network to  purposes of your obligations for CCPA compliance.  
