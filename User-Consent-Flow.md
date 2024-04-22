@@ -77,15 +77,6 @@ Don't forget to apply the configuration by calling the `builder.Build()` functio
 > [!IMPORTANT]  
 >  You must wait until the user finishes the consent flow before you initialize third-party SDKs (such as MMPs or analytics SDKs). For this reason, initialize such SDKs from within your initialization-completion callback. If you were to initialize these third-party SDKs before the user completes the consent flow, these third-party SDKs would not be able to access relevant identifiers and you would suffer a material impact on measurement, reporting, and ad revenue.
 
-| ConsentFlow.Status | Description                                                        |
-| ------------------ | ------------------------------------------------------------------ |
-| Obtained           | User consent obtained. Personalized vs non-personalized undefined. |
-| NotRequired        | User consent not required.                                         |
-| Unavailable        | User consent unavailable.                                          |
-| InternalError      | There was an internal error.                                       |
-| InternetError      | There was an error loading data from the network                   |
-| FlowStillShowing   | There was an error with another form is still being displayed      |
-
 ## Manual consent flow
 Call `ShowIfRequired()` on the `ConsentFlow` class. If the consent is required, the SDK loads a form and immediately presents it . 
 The `WithCompletionListener` is called after the form is dismissed. If consent is not required, the `WithCompletionListener` is called immediately.
@@ -104,6 +95,18 @@ void Start()
         .ShowIfRequired();
 }
 ```
+
+| ConsentFlow.Status | Description                                                        |
+| ------------------ | ------------------------------------------------------------------ |
+| Obtained           | User consent obtained. Personalized vs non-personalized undefined. |
+| NotRequired        | User consent not required.                                         |
+| Unavailable        | User consent unavailable.                                          |
+| InternalError      | There was an internal error.                                       |
+| InternetError      | There was an error loading data from the network                   |
+| FlowStillShowing   | There was an error with another form is still being displayed      |
+
+> [!WARNING]  
+> The cache consent status on your app or a previously saved consent string, could lead to a [TCF 3.3](https://support.google.com/admanager/answer/9999955) error if consent is expired.
 
 ## Privacy options button
 Some consent forms require the user to modify their consent at any time. Adhere to the following steps to implement a privacy options button if required.
