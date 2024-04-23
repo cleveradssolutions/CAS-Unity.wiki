@@ -79,7 +79,7 @@ Don't forget to apply the configuration by calling the `builder.Build()` functio
 
 ## Manual consent flow
 Call `ShowIfRequired()` on the `ConsentFlow` class. If the consent is required, the SDK loads a form and immediately presents it . 
-The `WithCompletionListener` is called after the form is dismissed. If consent is not required, the `WithCompletionListener` is called immediately.
+The `WithCompletionListener` is called after the form is dismissed. If consent is not required, the `WithCompletionListener` is called immediately. The `ConsentFlow.Status` with which the form is dismissed will be passed to the event argument.
 
 ```csharp
 void Start()
