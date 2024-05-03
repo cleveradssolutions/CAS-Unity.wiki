@@ -26,7 +26,7 @@ Cons:
 2. Add Component `CleverAdsSolutions/AppOpen Ad Object` in the inspector to new GameObject.
 3. Select [Manager ID](Configuring-SDK#manager-ids) from settings asset for each runtime platform.
 4. Invoke `Load()` method to load ad.
-5. Invoke `Present()` method to show ad.  
+5. Invoke `Show()` method to show ad.  
 
 <img width="326" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/2a70d522-63c4-4592-abd6-44c4ec7d5d87">
 
@@ -91,7 +91,7 @@ The preferred way to use app open ads on cold starts is to use a loading screen 
 App open ads help you monetize your app's loading screen, when the app first launches and during app switches, but it's important to keep best practices in mind so that your users enjoy using your app. It's best to:
 - Show your first app open ad after your users have used your app a few times.
 - Show app open ads during times when your users would otherwise be waiting for your app to load.
-- If you have a loading screen under the app open ad, and your loading screen completes loading before the ad is dismissed, you may want to dismiss your loading screen from the `OnAppOpenAdClosed` and  `AdFailedToShow` events.
+- If you have a loading screen under the app open ad, and your loading screen completes loading before the ad is dismissed, you may want to dismiss your loading screen from the `OnAppOpenAdClosed` and  `OnAppOpenAdFailedToShow` events.
 
 
 ***
