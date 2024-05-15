@@ -54,9 +54,21 @@ With iOS 14.5 and later, you need to receive the user’s permission through the
 ## Automatic consent flow
 To get consent for collecting personal data of your users, we suggest you use a built-in Consent Flow, comes with a pre-made consent form that you can easily present to your users. That means you no longer need to create your own consent window.  
 
+First, create a utility static property wherever convenient in your application to check if a Consent Flow is not required for the user.
+```c#
+public static bool isConsentNotRequired = false;
+```
+
 The user will see the consent flow when your app create CAS Manager. When the user completes the flow, the SDK calls your initialization-completion handler.
 ```c#
 let builder = CAS.MobileAds.BuildManager();
+builder.WithConsentFlow(
+    new ConsentFlow()
+        .WithCompletionListener((status) => 
+        {
+            isConsentNotRequired = status == ConsentFlow.Status.NotRequired;
+        })
+)
 builder.WithCompletionListener((config) => 
 {
     // The user completes the flow here
@@ -87,10 +99,7 @@ void Start()
     new ConsentFlow()
         .WithCompletionListener((status) => 
         {
-            if (status == ConsentFlow.Status.Obtained)
-            {
-                // User consent obtained.
-            }
+            isConsentNotRequired = status == ConsentFlow.Status.NotRequired;
         })
         .ShowIfRequired();
 }
@@ -111,16 +120,30 @@ void Start()
 ## Privacy options button
 Some consent forms require the user to modify their consent at any time. Adhere to the following steps to implement a privacy options button if required.
 1. Implement a UI element, such as a button in your app's settings page, that can trigger a privacy options form.
-2. When a user interacts with your UI element, call `Show()` to show the form so the user can update their privacy options at any time.
+2. Once `ShowIfRequired()` completes, check `isConsentNotRequired` to determine whether to display the UI element that can present the privacy options form.
+3. When a user interacts with your UI element, call `Show()` to show the form so the user can update their privacy options at any time.
+
 ```csharp
+public Button privacyButton;
+
+private void Start()
+{
+    privacyButton.onClick.AddListener(ShowPrivacyOptionsForm);
+    if (isConsentNotRequired)
+    {
+        privacyButton.interactable = false;
+    }
+}
+
 public void ShowPrivacyOptionsForm()
 {
     new ConsentFlow()
         .WithCompletionListener((status) => 
         {
-            if (status == ConsentFlow.Status.Obtained)
+            isConsentNotRequired = status == ConsentFlow.Status.NotRequired;
+            if (isConsentNotRequired)
             {
-                // User consent obtained.
+                privacyButton.interactable = false;
             }
         })
         .Show();
@@ -150,6 +173,9 @@ new ConsentFlow()
 The Unity event will be invoked when the Consent Flow is dismissed with one of the statuses: `Obtained`, `NotRequired`, `Unavailable`.
 - **OnFailed**  
 The Unity event will be invoked when the Consent Flow is failed with error message.
+
+> [!NOTE]  
+> Please note that AdObject implementation currently lacks the capability to disable the button if consent is not required from the user. We are working on adding this feature in the future.
 
 ## Meta Audience Network Data Processing Options for Users in California
 The CAS does not support your handling of CCPA opt-out values for Meta Audience Network, you must work directly with the network to  purposes of your obligations for CCPA compliance.  
