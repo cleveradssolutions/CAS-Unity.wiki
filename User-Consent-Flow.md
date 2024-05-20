@@ -54,7 +54,7 @@ With iOS 14.5 and later, you need to receive the user’s permission through the
 ## Automatic consent flow
 To get consent for collecting personal data of your users, we suggest you use a built-in Consent Flow, comes with a pre-made consent form that you can easily present to your users. That means you no longer need to create your own consent window.  
 
-First, create a utility static property wherever convenient in your application to check if a Consent Flow is not required for the user.
+First, create a utility static property wherever convenient in your application to check if a Consent Flow is obtained for the user.
 ```c#
 public static bool isConsentObtained = true;
 ```
@@ -84,7 +84,7 @@ builder.WithConsentFlow(
 );
 ```
 
-Don't forget to apply the configuration. 
+Don't forget to apply the configuration.
 ```c#
 builder.Build();
 ```
