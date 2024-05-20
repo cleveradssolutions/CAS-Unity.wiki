@@ -164,22 +164,21 @@ new ConsentFlow()
 ## Inspector implementation
  Add an GameObject to your scene using `GameObject > Create Empty` in the Unity Editor. Add Component `CleverAdsSolutions/Consent Flow Ad Object` in the inspector.
 
-<img width="300" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/3f063518-12a9-40a4-93d9-bb2f2c977671">
+<img width="335" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/3d0e3adb-0ec4-4770-be6c-3b61217290e0">
 
 - **OnCompleted**  
 The Unity event will be invoked when the Consent Flow is dismissed with one of the statuses: `Obtained`, `NotRequired`, `Unavailable`.
-- **OnFailed**  
+- **OnFailed** (String)  
 The Unity event will be invoked when the Consent Flow is failed with error message.
-
-> [!NOTE]  
-> Please note that AdObject implementation currently lacks the capability to disable the button if consent is not required from the user. We are working on adding this feature in the future.
+- **EnableOptionsButton** (Boolean) (Coming with CAS 3.7.3)  
+The Unity event will be invoked to change the interactivity of the Options button for the user. Note that the real status will only be determined after calling the `showIfRequired`. 
 
 ## Meta Audience Network Data Processing Options for Users in California
 The CAS does not support your handling of CCPA opt-out values for Meta Audience Network, you must work directly with the network to  purposes of your obligations for CCPA compliance.  
 
 To learn how to implement Meta Audience Network’s “Limited Data Use” flag, read the [Additional Meta AudienceNetwork steps](Additional-Meta-AudienceNetwork-steps).
 
-## Custom Consent Logic
+# Custom Consent Logic
 The following instructions apply if you are using your own or a third-party party consent mechanism. 
 
 > [!IMPORTANT]  
