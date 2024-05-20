@@ -56,19 +56,19 @@ To get consent for collecting personal data of your users, we suggest you use a 
 
 First, create a utility static property wherever convenient in your application to check if a Consent Flow is not required for the user.
 ```c#
-public static bool isConsentNotRequired = false;
+public static bool isConsentObtained = true;
 ```
 
 The user will see the consent flow when your app create CAS Manager. When the user completes the flow, the SDK calls your initialization-completion handler.
 ```c#
-let builder = CAS.MobileAds.BuildManager();
+var builder = CAS.MobileAds.BuildManager();
 builder.WithConsentFlow(
     new ConsentFlow()
         .WithCompletionListener((status) => 
         {
-            isConsentNotRequired = status == ConsentFlow.Status.NotRequired;
+            isConsentObtained = status == ConsentFlow.Status.Obtained;
         })
-)
+);
 builder.WithCompletionListener((config) => 
 {
     // The user completes the flow here
@@ -81,10 +81,13 @@ CAS consent flow is enabled by default. You can disable the consent flow by buil
 ```csharp
 builder.WithConsentFlow(
     new ConsentFlow(isEnabled: false)
-)
+);
 ```
 
-Don't forget to apply the configuration by calling the `builder.Build()` function.
+Don't forget to apply the configuration. 
+```c#
+builder.Build();
+```
 
 > [!IMPORTANT]  
 >  You must wait until the user finishes the consent flow before you initialize third-party SDKs (such as MMPs or analytics SDKs). For this reason, initialize such SDKs from within your initialization-completion callback. If you were to initialize these third-party SDKs before the user completes the consent flow, these third-party SDKs would not be able to access relevant identifiers and you would suffer a material impact on measurement, reporting, and ad revenue.
@@ -99,7 +102,7 @@ void Start()
     new ConsentFlow()
         .WithCompletionListener((status) => 
         {
-            isConsentNotRequired = status == ConsentFlow.Status.NotRequired;
+            isConsentObtained = status == ConsentFlow.Status.Obtained;
         })
         .ShowIfRequired();
 }
@@ -120,7 +123,7 @@ void Start()
 ## Privacy options button
 Some consent forms require the user to modify their consent at any time. Adhere to the following steps to implement a privacy options button if required.
 1. Implement a UI element, such as a button in your app's settings page, that can trigger a privacy options form.
-2. Once `ShowIfRequired()` completes, check `isConsentNotRequired` to determine whether to display the UI element that can present the privacy options form.
+2. Once `ShowIfRequired()` completes, check `isConsentObtained` to determine whether to display the UI element that can present the privacy options form.
 3. When a user interacts with your UI element, call `Show()` to show the form so the user can update their privacy options at any time.
 
 ```csharp
@@ -129,10 +132,7 @@ public Button privacyButton;
 private void Start()
 {
     privacyButton.onClick.AddListener(ShowPrivacyOptionsForm);
-    if (isConsentNotRequired)
-    {
-        privacyButton.interactable = false;
-    }
+    privacyButton.interactable = isConsentObtained;
 }
 
 public void ShowPrivacyOptionsForm()
@@ -140,11 +140,8 @@ public void ShowPrivacyOptionsForm()
     new ConsentFlow()
         .WithCompletionListener((status) => 
         {
-            isConsentNotRequired = status == ConsentFlow.Status.NotRequired;
-            if (isConsentNotRequired)
-            {
-                privacyButton.interactable = false;
-            }
+            isConsentObtained = status == ConsentFlow.Status.Obtained;
+            privacyButton.interactable = isConsentObtained;
         })
         .Show();
 }
