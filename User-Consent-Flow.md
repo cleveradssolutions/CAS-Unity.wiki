@@ -30,7 +30,7 @@ Any businesses established are required to comply with GDPR in Europe, CCPA in C
 > - GDPR - [General Data Protection Regulation](https://gdpr-info.eu)
 > - CCPA - [The California Consumer Privacy Act](https://theccpa.org)
 > - LGPD - [General Personal Data Protection Act](https://lgpd-brazil.info)
-> - PIPEDA - [The _Personal Information Protection and Electronic Documents Act](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/)
+> - PIPEDA - [The Personal Information Protection and Electronic Documents Act](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/)
 
 ### 2. Asking Apple's user permission to track them or access their device’s advertising identifier
 With iOS 14.5 and later, you need to receive the user’s permission through the `AppTrackingTransparency` framework in order to track them or access their device’s advertising identifier. Read more about Asking Permission to Track and AppTrackingTransparency Framework on [Apple developer page](https://developer.apple.com/app-store/user-privacy-and-data-use/)
@@ -170,8 +170,8 @@ new ConsentFlow()
 The Unity event will be invoked when the Consent Flow is dismissed with one of the statuses: `Obtained`, `NotRequired`, `Unavailable`.
 - **OnFailed** (String)  
 The Unity event will be invoked when the Consent Flow is failed with error message.
-- **EnableOptionsButton** (Boolean) (Coming with CAS 3.7.3)  
-The Unity event will be invoked to change the interactivity of the Options button for the user. Note that the real status will only be determined after calling the `showIfRequired`. 
+- **EnableOptionsButton** (Boolean)   
+The Unity event will be invoked to change the interactivity of the Options button for the user. Note that the real status will only be determined after calling the `showIfRequired` or initialize mobile ads. 
 
 ## Meta Audience Network Data Processing Options for Users in California
 The CAS does not support your handling of CCPA opt-out values for Meta Audience Network, you must work directly with the network to  purposes of your obligations for CCPA compliance.  

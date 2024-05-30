@@ -27,3 +27,4 @@
 [UnityEditor](Return-To-Play-Ad-Object) | [Script C#](App-Return-Ad)
 - [Impression Level Data](Impression-Level-Data)
 - [Other options](Other-Options)
+- [Reporting API](https://github.com/cleveradssolutions/CAS-API-Documentation)🔗
