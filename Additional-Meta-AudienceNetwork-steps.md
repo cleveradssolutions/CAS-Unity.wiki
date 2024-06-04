@@ -14,7 +14,7 @@ CAS provide an alternative way of pass `FBAdSettings.setDataProcessingOptions` f
 Define LDU flag in CAS manager builder before initialization:
 ```cs
 CAS.MobileAds.BuildManager()
-    .WithMediationExtras(MediationExtras.facebookDataProcessing, LDU)
+    .WithMediationExtras(MediationExtras.facebookDataProcessing, "LDU")
     ... //Other parameters
     .Initialize();
 ```
