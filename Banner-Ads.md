@@ -53,26 +53,39 @@ When implementing adaptive banners in your app, keep the following points in min
 - For full width banners, you can use the `AdSize.AdaptiveFullWidth` instead of the `AdSize.AdaptiveBanner`.
 
 ## Load an Ad
-**:star:** By default, the auto-load ads mode is used and a load method does not need to be called.  
-If you use `LoadingManagerMode.Manual` then please call load after `manager.GetAdView()`.  
-Also you can use the load for cancel current impression and load next ad.
+By default, the **auto-load ads mode is used** and a load method does not need to be called.  
+Call manual load ad after `manager.GetAdView()` if you use `LoadingManagerMode.Manual` only.  
+ 
 ```cs
 adView.Load();
 ```
 
+Also you can use the load for cancel current impression and load next ad.
 ## Ad events
-To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
+To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, clicking, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
 
 ```cs
-// Called when the ad loaded and ready to present.
-adView.OnLoaded += (view) => Debug.Log("Banner Ad Loaded");
-// Сalled when an error occurred with the ad.
-adView.OnFailed += (view, error) => Debug.Log("Banner Ad Failed with error: " + error.ToString());
-// Called when the user clicks on the Ad.
-adView.OnClicked += (view) => Debug.Log("Banner Ad clicked");
+adView.OnLoaded += AdLoaded;
+adView.OnFailed += AdFailedToLoad;
+adView.OnClicked += AdClicked;
+
+void AdLoaded()
+{
+    // Called when the ad loaded and ready to present.
+    Debug.Log("Banner ad loaded");
+}
+void AdFailedToLoad(AdError error)
+{
+    // Сalled when an error occurred with the ad.
+    Debug.Log("Banner failed to load an ad with error: " + error.GetMessage());
+}
+void AdClicked()
+{
+    // Called when the user clicks on the Ad.
+    Debug.Log("Banner ad was clicked");
+}
 ```
-> [!NOTE]  
-> Read more about event `OnImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
+Read more about event `OnImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
 ## Ad Availability
 You can ask for the ad availability directly by calling the following function:
@@ -93,6 +106,7 @@ When you need to hide AdView from the user, just deactivate it:
 ```cs
 adView.SetActive(false);
 ```
+
 > [!NOTE]  
 > You can change the banner's activity even if it is not ready to be shown yet. When the ad is ready, banner will shown automatically.
 
