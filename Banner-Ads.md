@@ -5,11 +5,11 @@ Implementation by [UnityEditor](Banner-Ad-object) | **Script C#**
 - [Ad size](#ad-size)
   - [Adaptive Banners](#adaptive-banners)
 - [Load an Ad](#load-an-ad)
+- [Ad events](#ad-events)
 - [Ad Availability](#ad-availability)
 - [Display the Ad](#display-the-ad)
-- [Ad events](#ad-events)
 - [Ad position](#ad-position)
-- [Current rect in pixels](#current-rect-in-pixels)
+- [Rect in pixels](#rect-in-pixels)
 - [Ad refresh rate](#ad-refresh-rate)
 - [Free ad memory](#free-ad-memory)
 ***
@@ -44,12 +44,13 @@ IAdView adView = manager.GetAdView( AdSize.Banner );
 ### Adaptive banners 
 Adaptive banners are the next generation of responsive ads, maximizing performance by optimizing ad size for each device.  
 To pick the best ad size, adaptive banners use fixed aspect ratios instead of fixed heights. This results in banner ads that occupy a more consistent portion of the screen across devices and provide opportunities for improved performance.
-- The height of adaptive banners cannot be less than 50 dp and more than 250 dp.  
-- The width of adaptive banners cannot be less than 300 dp.  
-- The adaptive banners use fixed aspect ratios instead of fixed heights.
 
-> [!NOTE]  
-> After changing the screen orientation, the width of the banner changes automatically to the current screen width. This will destroy the current ad content and load a new one.
+When implementing adaptive banners in your app, keep the following points in mind:
+- The adaptive banner sizes are designed to work best when using the full available width. In most cases, this will be the full width of the screen of the device in use. Be sure to take into account applicable safe areas.
+- After changing the screen orientation, the banner width automatically changes to the current screen width. This will destroy the current ad content and initiate the load of new one.
+- The height is never larger than the lesser of 15% of the device's height or 90 density independent pixels and never smaller than 50 density independent pixels.
+- The width cannot be less than 300 density independent pixels and larger than 728 density independent pixels.  
+- For full width banners, you can use the `AdSize.AdaptiveFullWidth` instead of the `AdSize.AdaptiveBanner`.
 
 ## Load an Ad
 **:star:** By default, the auto-load ads mode is used and a load method does not need to be called.  
@@ -58,6 +59,20 @@ Also you can use the load for cancel current impression and load next ad.
 ```cs
 adView.Load();
 ```
+
+## Ad events
+To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
+
+```cs
+// Called when the ad loaded and ready to present.
+adView.OnLoaded += (view) => Debug.Log("Banner Ad Loaded");
+// Сalled when an error occurred with the ad.
+adView.OnFailed += (view, error) => Debug.Log("Banner Ad Failed with error: " + error.ToString());
+// Called when the user clicks on the Ad.
+adView.OnClicked += (view) => Debug.Log("Banner Ad clicked");
+```
+> [!NOTE]  
+> Read more about event `OnImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
 
 ## Ad Availability
 You can ask for the ad availability directly by calling the following function:
@@ -81,41 +96,36 @@ adView.SetActive(false);
 > [!NOTE]  
 > You can change the banner's activity even if it is not ready to be shown yet. When the ad is ready, banner will shown automatically.
 
-## Ad events
-To further customize the behavior of your ad, you can hook into a number of events in the ad's lifecycle: loading, opening, closing, and so on. Listen for these events by registering a delegate for the appropriate event, as shown below.
-
-```cs
-// Called when the ad loaded and ready to present.
-adView.OnLoaded += (view) => Debug.Log("Banner Ad Loaded");
-// Сalled when an error occurred with the ad.
-adView.OnFailed += (view, error) => Debug.Log("Banner Ad Failed with error: " + error.ToString());
-// Called when the user clicks on the Ad.
-adView.OnClicked += (view) => Debug.Log("Banner Ad clicked");
-```
-> [!NOTE]  
-> Read more about event `OnImpression` with [Impression Level Data](Impression-Level-Data) and `AdMetaData`.  
-
 ## Ad position
-The position where the banner ad should be placed. The `CAS.AdPosition` enum lists the valid ad position values.  
-By default, the banner ad is centered at the bottom.  
-Changing the position of a banner ad **does not destroy** the current banner or load a new one.  
+The position where the banner ad should be placed. The `CAS.AdPosition` enum lists the valid ad position values.  By default, the banner ad is centered at the bottom.  
 
-Change the banner position on screen using the following method:
+The table for all positions on the screen. Some position values ​​do not support offset on the X or Y axis, this can be seen in the table as (X, Y). 
+
+|        | Left     | Center |    Right |
+| ------ | -------- | :----: | -------: |
+| Top    | TL(X, Y) | TC(Y)  | TR(X, Y) |
+| Middle | ML(X)    | MC(-)  |    MR(X) |
+| Bottom | BL(X, Y) | BC(Y)  | BR(X, Y) |
+
+Use the `SetPosition(int, int, AdPosition)` to place AdView at the X and Y offset, where the origin is the selected  corner (AdPosition) of the screen. 
+
+The coordinates on the screen are determined in Density-independent Pixels(DP):
+```cs
+adView.SetPosition(xOffsetInDP, yOffsetInDP, AdPosition.TopLeft);
+```
+
+The coordinates on the screen are determined in pixels:
+ ```cs
+adView.SetPositionPx(xOffsetInPx, yOffsetInPx, AdPosition.TopLeft);
+```
+
+To specify a position on the screen without offset, use the position property. `
 ```cs
 adView.position = AdPosition.TopCenter;
 ```
+This is the same as calling `SetPosition(0, 0, AdPosition.TopCenter)`
 
-Use the `SetPosition(x, y)` for greater control over where a AdView is placed on screen than what's offered by `AdPosition` values.
-```cs
-adView.SetPosition(xOffsetInDP, yOffsetInDP);
-```
-The top-left corner of the AdView will be positioned at the `x` and `y` values passed to the method, where the origin is the top-left of the screen.  
-The coordinates on the screen are determined not in pixels, but in Density-independent Pixels(DP).  
-
-> [!NOTE]  
-> When the ad view is positioned using coordinates, the `adView.position` == `AdPosition.TopLeft`.
-
-## Current rect in pixels
+## Rect in pixels
 You can calculate the actual rect of the Ad Banner in pixels on the screen.
 ```cs
 Rect rect = adView.rectInPixels;
