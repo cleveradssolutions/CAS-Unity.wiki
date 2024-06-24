@@ -119,11 +119,11 @@ The coordinates on the screen are determined in pixels:
 adView.SetPositionPx(xOffsetInPx, yOffsetInPx, AdPosition.TopLeft);
 ```
 
-To specify a position on the screen without offset, use the position property. `
+To specify a position on the screen without offset, use the position property. 
 ```cs
 adView.position = AdPosition.TopCenter;
 ```
-This is the same as calling `SetPosition(0, 0, AdPosition.TopCenter)`
+This line is the same as calling `SetPosition(0, 0, AdPosition.TopCenter)`
 
 ## Rect in pixels
 You can calculate the actual rect of the Ad Banner in pixels on the screen.
@@ -134,6 +134,15 @@ Vector2 adPositionInPixels = rect.position;
 ```
 This value is buffered after calculation, feel free to check ad view rect each frame.  
 The position on the screen is calculated with the addition of indents for the cutouts.
+
+CAS plugin provides the ability to get the correct device screen scale value to convert Pixels to Density-independent Pixels(DP) and vice versa.
+```c#
+float scale = CAS.MobileAds.GetDeviceScreenScale();
+float widthInDP = adSizePixels.x / scale;
+float heightInDP = adSizePixels.y / scale;
+
+float someValueInPixels = someValueInDP * scale;
+```
 
 ## Ad Refresh rate
 An ad unit’s automatic refresh rate (in seconds) determines how often a new ad request is generated for that ad unit.  
