@@ -34,10 +34,6 @@ CAS.ATTrackingStatus.Request((status) => {
 > [!NOTE]  
 > This functionality is for iOS only and will not have any effect on Android.
 
-
-## Facebook SDK Migration
-If your project uses the [Facebook Unity SDK](https://developers.facebook.com/docs/unity/change-log), you must be on version 11.0 or later for the MAX Facebook Audience Network adapter to function. To migrate from an older version of Facebook Unity SDK, delete the `Assets/FacebookSDK` directory, then download and re-import the latest version [here](https://developers.facebook.com/docs/unity/downloads).❕
-
 ## Network security configuration
 The Audience Network Android SDK use `127.0.0.1` (localhost) as a caching proxy to cache media files in the SDK. Since Android 9, cleartext traffic (unencrypted HTTP) will be blocked by default, which will affect the functionality of media caching of the SDK and could affect user experience and ads revenue.  
 > Read more on [Meta developers documentation](https://developers.facebook.com/docs/audience-network/android-network-security-config/)  
