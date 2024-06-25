@@ -34,6 +34,7 @@ In your Unity project, navigate to `Assets > CleverAdsSolutions > Settings` to c
 > Repeat the following steps for each platform in Android Settings and iOS Settings windows.
 
 <img width="398" alt="image" src="https://github.com/cleveradssolutions/CAS-Unity/assets/22005013/e7205cc1-301c-4cc2-a26b-fb6d38da34ff">
+
 ## Manager Ids
 In most cases, a CAS Manager Id is the same as the Android App's package name, and the iOS App's store Id.
 - A [package name](https://developer.android.com/studio/build/application-id) uniquely identifies your app on the device and in the Google Play Store.
