@@ -7,36 +7,61 @@
 | iOS Minimum version | 13+     |
 | iOS XCode           | 15.1+   |
 ## Add the CAS package to Your Project
-Add CAS Unity plugin to your Unity project using the [Unity Package Manager](https://docs.unity3d.com/Manual/upm-ui.html), or you can import the package manually.  
+Choose one of the following methods to import the CAS Unity plugin into your Unity project.
+1. OpenUPM-CLI
+2. OpenUPM
+3. Add package from git URL
+4. Import .unitypackage
 
-### Option 1 Unity Package Manager window
+> [!NOTE]  
+> To receive release updates, please [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Unity?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Unity/subscription)
+
+### (Option 1) OpenUPM-CLI
+If you have the [OpenUPM CLI](https://github.com/openupm/openupm-cli#installation) installed, you can install the OpenUPM registry with the following command:
+```
+openupm add com.cleversolutions.ads.unity
+```
+
+### (Option 2) OpenUPM
+1. Open the [package manager settings](https://docs.unity3d.com/Manual/class-PackageManager.html) by selecting the Unity menu option **Edit > Project Settings > Package Manager**.
+2. Add OpenUPM as a scoped registry to the Package Manager window:
+```
+Name: OpenUPM
+URL: https://package.openupm.com
+Scopes: com.cleversolutions
+```
+3. Open the [package manager menu](https://docs.unity3d.com/Manual/upm-ui-install.html) by selecting the Unity menu option **Window > Package Manager**.
+4. Set the manager scope drop-down to select **My Registries**.
+
+![image](https://docs.unity3d.com/uploads/Main/upm-ui-unityregistry.png)
+
+5. Select the **CleverAdsSolutions** package from the package list.
+6. Press **Install**.
+
+### (Option 3) Add package from git URL
 In your open Unity project, navigate to `Window -> Package Manager -> + -> Add package from Git URL` and add url:   
 
-![image](https://user-images.githubusercontent.com/22005013/135641554-c38422fa-995e-4e56-9c3a-a89a72172081.png)
+1. Open the [package manager menu](https://docs.unity3d.com/Manual/upm-ui-install.html) by selecting the Unity menu option **Window > Package Manager**.
+2. Press the **plus (+)** drop-down to select **Add package from Git URL**.
 
-Enter the CAS Git URL in the text box and click `Add`:
+![image](https://user-images.githubusercontent.com/22005013/135641554-c38422fa-995e-4e56-9c3a-a89a72172081.png)
+3. Enter the CAS Git URL in the text box and click **Add**:
 ```
 https://github.com/cleveradssolutions/CAS-Unity.git#3.8.1
 ```
+The CAS Git URL end with the tag name after `#`.
 
 > [!NOTE]  
-> - Check Prerequisites and Troubleshooting on [Install a package from a Git URL](https://docs.unity3d.com/Manual/upm-ui-giturl.html) page of Unity Documentation.  
-> - To receive release updates, please [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Unity?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Unity/subscription)
+> Check Prerequisites and Troubleshooting on [Install a package from a Git URL](https://docs.unity3d.com/Manual/upm-ui-giturl.html) page of Unity Documentation.  
 
-### Option 2 Modify manifest.json
-Open `YourProject/Packages/manifest.json` file in any text editor and add line in `dependencies` scope:
-```json
-{ 
-"dependencies": {
-"com.cleversolutions.ads.unity": "https://github.com/cleveradssolutions/CAS-Unity.git#3.8.1",
-} 
-}
-```
-
-### Option 3 Manual import unity package
+### (Option 4) Import `.unitypackage`
 1. Download latest [CleverAdsSolutions.unitypackage](https://github.com/cleveradssolutions/CAS-Unity/releases/latest)
 2. In your open Unity project, navigate to `Assets > Import Package > Custom Package`.
 3. In the `Import Unity Package` window, make sure all of the files are selected and click **Import**.
+
+### Remove `.unitypackage` plugin assets
+If you are migrating from using a `.unitypackage` to using OpenUPM, you must manually uninstall the assets from the old location. Remove the following directories that were imported from the `.unitypackage`:
+- `Assets/CleverAdsSolutions`
 
 ## Add the External Dependency Manager for Unity  
 The CAS Unity plugin is distributed with the [External Dependency Manager for Unity](https://github.com/googlesamples/unity-jar-resolver#external-dependency-manager-for-unity) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.
