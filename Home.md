@@ -3,9 +3,9 @@
 | ------------------- | ------- |
 | Unity Editor        | 2018.4+ |
 | Android Minimum API | 21+     |
-| Android Target API  | 33+     |
+| Android Compile SDK | 34+     |
 | iOS Minimum version | 13+     |
-| iOS XCode           | 15.1+   |
+| iOS XCode           | 15.3+   |
 ## Add the CAS package to Your Project
 Choose one of the following methods to import the CAS Unity plugin into your Unity project.
 1. OpenUPM-CLI
@@ -48,7 +48,7 @@ In your open Unity project, navigate to `Window -> Package Manager -> + -> Add p
 
 3. Enter the CAS Git URL in the text box and click **Add**:
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#3.8.1
+https://github.com/cleveradssolutions/CAS-Unity.git#3.9.0
 ```
 The CAS Git URL end with the tag name after `#`.
 
