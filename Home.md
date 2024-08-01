@@ -49,7 +49,7 @@ In your open Unity project, navigate to `Window -> Package Manager -> + -> Add p
 
 3. Enter the CAS Git URL in the text box and click **Add**:
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#3.9.1
+https://github.com/cleveradssolutions/CAS-Unity.git#3.9.2
 ```
 The CAS Git URL end with the tag name after `#`.
 
