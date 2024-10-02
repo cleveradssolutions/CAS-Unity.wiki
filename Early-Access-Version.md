@@ -1,12 +1,12 @@
 
 > [!NOTE]  
-> Please note that the new CAS 4.0.0-beta2 version is available as an early release and may have issues.
+> Please note that the new CAS 4.0.0-beta3 version is available as an early release and may have issues.
 
 ## Integration
 
 Add package from git URL
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#4.0.0-beta2
+https://github.com/cleveradssolutions/CAS-Unity.git#4.0.0-beta3
 ```
 
 Or import `CleverAdsSolutions.unitypackage` from releases.
