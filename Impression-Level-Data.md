@@ -77,11 +77,11 @@ else
 ### Ad creative
 You can also retrieve information about the current ad (such as its mediated network and creative ID), and you will be able to report creative issues for that ad to our Ad review team.
 ```csharp
-AdType placementType = impression.adType;
+AdType placementType = impression.type;
 string creativeId = impression.creativeIdentifier;
-string networkName = impression.network;
+AdNetwork network = impression.network;
+string networkUnitId = impression.identifier;
 string networkSDKVersion = impression.versionInfo;
-string casUnitId = impression.identifier;
 ```
 
 > [!WARNING]  
@@ -133,9 +133,9 @@ void CollectImpression(AdMetaData impression)
     
     Firebase.Analytics.Parameter[] AdParameters = {
         new Firebase.Analytics.Parameter("ad_platform", "CAS"),
-        new Firebase.Analytics.Parameter("ad_source", impression.network),
+        new Firebase.Analytics.Parameter("ad_source", impression.network.ToString()),
         new Firebase.Analytics.Parameter("ad_unit_name", impression.identifier),
-        new Firebase.Analytics.Parameter("ad_format", impression.adType.ToString()),
+        new Firebase.Analytics.Parameter("ad_format", impression.type.ToString()),
         new Firebase.Analytics.Parameter("currency", "USD"), // All CAS revenue is sent in USD 
         new Firebase.Analytics.Parameter("value", impression.revenue)
     };
