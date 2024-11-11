@@ -6,7 +6,7 @@
 
 Add package from git URL
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#4.0.0-beta5
+https://github.com/cleveradssolutions/CAS-Unity.git#4.0.0-beta7
 ```
 
 Or import `CleverAdsSolutions.unitypackage` from releases.
@@ -15,6 +15,13 @@ Or import `CleverAdsSolutions.unitypackage` from releases.
 - `AdError` is now a struct instead of an enum, and its message field provides more detailed error information. There can be multiple detailed messages for a single error code. New errors have been added: AdError.Timeout and AdError.NotInitialized.
 - A new method `IMediationManager.DisposeAd(AdType)` has been introduced for freeing up memory from loaded ads. After calling this method, use `IMediationManager.LoadAd(AdType)` to reload ads or to continue automatic ad loading.
 - `AdType.AppOpen` can now be disabled like other formats. It is disabled by default, so make sure to enable it if you plan to use it.
+
+### Beta 7
+- Includes adapter updates from version 3.9.7.
+- Fixed one of the InMobi processes. 
+- Improved Yandex Ads bidding requests.
+- Improved YSO Network bidding requests.
+- Optimized mediation processes.
 
 ### Beta 5
 - Includes adapter updates from version 3.9.5.
