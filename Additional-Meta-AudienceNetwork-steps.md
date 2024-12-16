@@ -34,22 +34,6 @@ CAS.ATTrackingStatus.Request((status) => {
 > [!NOTE]  
 > This functionality is for iOS only and will not have any effect on Android.
 
-## Network security configuration
-The Audience Network Android SDK use `127.0.0.1` (localhost) as a caching proxy to cache media files in the SDK. Since Android 9, cleartext traffic (unencrypted HTTP) will be blocked by default, which will affect the functionality of media caching of the SDK and could affect user experience and ads revenue.  
-> Read more on [Meta developers documentation](https://developers.facebook.com/docs/audience-network/android-network-security-config/)  
-
-Starting from version 2.7.2 CAS plugin generate a `CASPlugin.androidlib/res/xml/meta_network_security_config.xml` file.  
-You can use it or create your own config file.  
-Add the `android:networkSecurityConfig` tag to your `Assets/Plugins/Android/AndroidManifest.xml`:
-```xml
-<manifest>
-    <application 
-		...
-        android:networkSecurityConfig="@xml/meta_network_security_config">
-    </application>
-</manifest>
-```
-
 ***
 > 🔗 **Done! What’s Next?**  
 > 
