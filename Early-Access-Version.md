@@ -6,7 +6,7 @@
 
 Add package from git URL
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#4.0.0-beta8
+https://github.com/cleveradssolutions/CAS-Unity.git#4.0.0-beta9
 ```
 
 Or import `CleverAdsSolutions.unitypackage` from releases.
@@ -15,6 +15,18 @@ Or import `CleverAdsSolutions.unitypackage` from releases.
 - `AdError` is now a struct instead of an enum, and its message field provides more detailed error information. There can be multiple detailed messages for a single error code. New errors have been added: AdError.Timeout and AdError.NotInitialized.
 - A new method `IMediationManager.DisposeAd(AdType)` has been introduced for freeing up memory from loaded ads. After calling this method, use `IMediationManager.LoadAd(AdType)` to reload ads or to continue automatic ad loading.
 - `AdType.AppOpen` can now be disabled like other formats. It is disabled by default, so make sure to enable it if you plan to use it.
+
+### Beta 9
+- Includes adapter updates from version 3.9.8.
+- Added automatic initialization of the Tenjin SDK when you provide the API key in the CAS SDK initialization parameters. The CAS SDK will handle the `Connect()`, `OptIn()`, or `OptOut()` functions calls for Tenjin SDK. 
+```csharp
+CAS.MobileAds.BuildManager()
+   .WithMediationExtras("tenjin_key", <TENJIN_SDK_KEY>)
+   .Build()
+```
+- Fixed an issue where automatic loading of banner ads was not triggered if the banner was inactive.
+- Fixed a rare issue where on some tablets the banner size would load in Leaderboard format instead of the normal one.
+- Fixed a tracking issues for YsoNetwork and Yandex Ads impressions.
 
 ### Beta 8
 - Fixed an issue where Native Ads did not trigger loading callbacks.
