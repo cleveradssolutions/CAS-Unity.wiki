@@ -49,9 +49,8 @@ SKAdNetwork is a privacy safe method provided by Apple for ad networks to track 
 The CAS Unity Plugin **automatically updates** your app’s `Info.plist` with network-specific identifiers.
 
 ## Mute Other Audio Sources
-Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option. 
+Known issue when the **sounds is disabled in the application** after closing advertising with enabled "Mute Other Audio Sources" option. We will continue to look for ways to solve the conflict.  
 
-We will continue to look for ways to solve the conflict. 
 Please turn off the option `Mute Other Audio Source` in `Edit > Project Settings > Player > iOS > Other Settings` menu.  
 - [ ] Mute Other Audio Source  
 
