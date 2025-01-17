@@ -6,7 +6,7 @@
 
 Add package from git URL
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#4.0.0-beta9
+https://github.com/cleveradssolutions/CAS-Unity.git#4.0.1-rc1
 ```
 
 Or import `CleverAdsSolutions.unitypackage` from releases.
@@ -15,6 +15,14 @@ Or import `CleverAdsSolutions.unitypackage` from releases.
 - `AdError` is now a struct instead of an enum, and its message field provides more detailed error information. There can be multiple detailed messages for a single error code. New errors have been added: AdError.Timeout and AdError.NotInitialized.
 - A new method `IMediationManager.DisposeAd(AdType)` has been introduced for freeing up memory from loaded ads. After calling this method, use `IMediationManager.LoadAd(AdType)` to reload ads or to continue automatic ad loading.
 - `AdType.AppOpen` can now be disabled like other formats. It is disabled by default, so make sure to enable it if you plan to use it.
+
+### RC 1
+- Includes adapter updates from version 3.9.9.
+- [Critical DTExchange fix] Fixed usage of Android Advertising ID to be compliant with Google Play Ads policy.
+- Fixed InMobi Bidding.
+- Fixed some issues with the native ad format.
+- Improved various aspects to accelerate ad loading process.
+- Enhanced performance of Bidding requests. 
 
 ### Beta 9
 - Includes adapter updates from version 3.9.8.
