@@ -19,11 +19,13 @@ Or import `CleverAdsSolutions.unitypackage` from releases.
 ### RC 2
 - **Added support iOS platform with CAS 4.0.1-rc2**
 - [iOS] Added YsoNetwork adapter support.
+- Added collection of internal ads metrics for CAS.
 - To support testing with regulated US states, added `DebugGeography.RegulatedUSState` option.
 - Renamed `DebugGeography.NotEEA` to `DebugGeography.Other`.
 - Renamed `AdMetaData.identifier` to `sourceUnitId`.
 - Removed LoopMe adapter support.
 - [Editor] Fixed banner size in editor mode.
+- Internal fixes.
 
 ### RC 1
 - Includes adapter updates from version 3.9.9.
