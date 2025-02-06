@@ -6,7 +6,7 @@
 
 Add package from git URL
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#4.0.1-rc1
+https://github.com/cleveradssolutions/CAS-Unity.git#4.0.1-rc2
 ```
 
 Or import `CleverAdsSolutions.unitypackage` from releases.
@@ -15,6 +15,15 @@ Or import `CleverAdsSolutions.unitypackage` from releases.
 - `AdError` is now a struct instead of an enum, and its message field provides more detailed error information. There can be multiple detailed messages for a single error code. New errors have been added: AdError.Timeout and AdError.NotInitialized.
 - A new method `IMediationManager.DisposeAd(AdType)` has been introduced for freeing up memory from loaded ads. After calling this method, use `IMediationManager.LoadAd(AdType)` to reload ads or to continue automatic ad loading.
 - `AdType.AppOpen` can now be disabled like other formats. It is disabled by default, so make sure to enable it if you plan to use it.
+
+### RC 2
+- **Added support iOS platform with CAS 4.0.1-rc2**
+- [iOS] Added YsoNetwork adapter support.
+- To support testing with regulated US states, added `DebugGeography.RegulatedUSState` option.
+- Renamed `DebugGeography.NotEEA` to `DebugGeography.Other`.
+- Renamed `AdMetaData.identifier` to `sourceUnitId`.
+- Removed LoopMe adapter support.
+- [Editor] Fixed banner size in editor mode.
 
 ### RC 1
 - Includes adapter updates from version 3.9.9.
