@@ -6,7 +6,7 @@
 
 Add package from git URL
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#4.0.1-rc3
+https://github.com/cleveradssolutions/CAS-Unity.git#4.0.1-rc4
 ```
 
 Or import `CleverAdsSolutions.unitypackage` from releases.
@@ -16,6 +16,12 @@ Or import `CleverAdsSolutions.unitypackage` from releases.
 - A new method `IMediationManager.DisposeAd(AdType)` has been introduced for freeing up memory from loaded ads. After calling this method, use `IMediationManager.LoadAd(AdType)` to reload ads or to continue automatic ad loading.
 - `AdType.AppOpen` can now be disabled like other formats. It is disabled by default, so make sure to enable it if you plan to use it.
 
+### RC 4
+- Fixed a rare issue blocking interstitial loading due to the rewarded extra fill feature.
+- Fixed some minor errors in the mediation logic.
+- [iOS] Fixed auto-collection of IRLD to Firebase.
+- [iOS] Fixed game sound loss after Google Ads fullscreen ads.
+- [iOS] Fixed banner ad position issue in landscape orientation after fullscreen ads.
 
 ### RC 3
 - Improved performance of loading multiple ads simultaneously.
