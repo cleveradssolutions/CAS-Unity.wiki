@@ -1,16 +1,4 @@
 
-> [!NOTE]  
-> Please note that the new CAS 4.0.0 version is available as an early release and may have issues.
-
-## Integration
-
-Add package from git URL
-```
-https://github.com/cleveradssolutions/CAS-Unity.git#4.0.1-rc5
-```
-
-Or import `CleverAdsSolutions.unitypackage` from releases.
-
 ## Changes
 - `AdError` is now a struct instead of an enum, and its message field provides more detailed error information. There can be multiple detailed messages for a single error code. New errors have been added: AdError.Timeout and AdError.NotInitialized.
 - A new method `IMediationManager.DisposeAd(AdType)` has been introduced for freeing up memory from loaded ads. After calling this method, use `IMediationManager.LoadAd(AdType)` to reload ads or to continue automatic ad loading.
@@ -67,7 +55,6 @@ CAS.MobileAds.BuildManager()
 - Fixed a tracking issues for YsoNetwork and Yandex Ads impressions.
 
 ### Beta 8
-- Fixed an issue where Native Ads did not trigger loading callbacks.
 - Fixed a rare issue where AppOpen Ads could appear on top of Interstitial Ads.
 - Fixed a rare issue where fullscreen ads were not shown due to `AdError.AlreadyDisplayed`.
 - Fixed display issues with CASExchange.

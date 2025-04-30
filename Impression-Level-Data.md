@@ -118,19 +118,15 @@ To measure ad revenue, CAS SDK log [`ad_impression` events](https://firebase.g
 #### Tenjin
 If you haven't already, make sure to complete the following tasks:
 1. Set up your project and app as described in [Get Started with Analytics](https://docs.tenjin.com/docs/unity-sdk#sdk-integration).
-2. Make sure that you've [initialize tenjin session](https://docs.tenjin.com/docs/unity-sdk#app-initialization).
+2. Make sure that you've [initialize tenjin session](https://docs.tenjin.com/docs/unity-sdk#app-initialization). Or provide `TENJIN_SDK_KEY` with CAS SDK initialization to allow CAS initialize Tenjin SDK automatically. 
+   `builder.WithMediationExtras("tenjin_key", <TENJIN_SDK_KEY>)`
 3. Ensure that you've included in your app the CAS SDK 3.7.2+.
 
 ## Custom collect ad revenue
 The following code shows an implementation example for log `AD_IMPRESSION` event to Google Analytics.
 ```csharp
 void CollectImpression(AdMetaData impression)
-{
-    if (impression.priceAccuracy == PriceAccuracy.Undisclosed) 
-    { 
-        return;
-    }
-    
+{   
     Firebase.Analytics.Parameter[] AdParameters = {
         new Firebase.Analytics.Parameter("ad_platform", "CAS"),
         new Firebase.Analytics.Parameter("ad_source", impression.network.ToString()),

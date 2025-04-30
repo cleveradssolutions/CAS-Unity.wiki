@@ -14,16 +14,6 @@ CAS.MobileAds.settings.isDebugMode = enabled;
 > [!NOTE]  
 > If you have discovered the problem in the work of the SDK, please provide us with a description of the problem along with the full log of your device.
 
-## Trial ad-free interval
-Set the time interval during which users can enjoy an ad-free experience while retaining access
-to Rewarded Ads and App Open Ads formats. This interval is defined from the moment of the initial
-app installation, in seconds. Within this interval, users enjoy privileged access to the
-application's features without intrusive advertisements.
-
-```csharp
-int secondsIn7Days = 604800;
-CAS.MobileAds.settings.trialAdFreeInterval = secondsIn7Days;
-```
 ## Loading mode
 Managing ad availability is not easy. Keeping a balance between maximum ad availability while minimizing waste (network calls - which may affect user experience and data usage - and calls to mediated networks APIs - which may negatively impact eCPM if their inventory never gets to be shown to a user) can turn out to be harder than expected. In fact, often, it is simply guess work as you cannot predict ahead of time when a user will reach a moment in your application or game where it makes sense to show an Interstitial or offer the possibility to watch a Rewarded ad.
 
@@ -46,12 +36,6 @@ However, you can choose to disable auto-request when you set `Manual` loading mo
 |   HighPerformance  |  Auto  |            Low            |      Low     |       Possible loss      |
 | HighestPerformance |  Auto  |          Very low         |      Low     |       Possible loss      |
 |       Manual      | Manual<sup>[*3](#manual-f-3)</sup> |          Very low         |      Low     | Depends on the frequency |
-
-<b id="load-f-1">^1</b>: Auto control load mediation ads starts immediately after initialization and will prepare displays automatically.  
-
-<b id="actual-f-2">^2</b>: Potential increase in revenue by increasing the frequency of ad requests. At the same time, it greatly affects the performance of the application.  
-
-<b id="manual-f-3">^3</b>: Manual control loading mediation ads requires manual preparation of advertising content for display. Use ad loading methods before trying to show: `CAS.MobileAds.manager.LoadAd()`. 
 
 Change the Waterfall loading mode using the following method:
 ```c#

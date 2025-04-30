@@ -20,10 +20,6 @@ Also you can change any properties of the asset using `CAS.MobileAds.BuildManage
 
 Here's an example of how to call `Build()` within the `Start()` method of a script attached to a GameObject:
 
-> [!WARNING]  
->  Do not initialize mediated advertising SDKs (CAS does that for you).  
-> Not following this step will result in noticeable integration issues.
-
 ```c#
 using CAS;
 
@@ -40,15 +36,28 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
         return MobileAds.BuildManager()
            // Optional initialize listener
            .WithCompletionListener((config) => {
-              string initErrorOrNull = config.error;
-              string userCountryISO2OrNull = config.countryCode;
-              bool protectionApplied = config.isConsentRequired;
-              IMediationManager manager = config.manager;
+                // The CAS SDK initializes if the error is `null`
+                string initErrorOrNull = config.error;
+                string userCountryISO2OrNull = config.countryCode;
+                IMediationManager manager = config.manager;
+                
+                // True if the user is protected by GDPR or other regulations
+                bool protectionApplied = config.isConsentRequired;
+                
+                // The user completes the consent flow
+                int consentFlowStatus = config.consentFlowStatus;
            })
            .Build();
     }
 }
 ```
+
+The `WithCompletionListener` may be called with an error. In this case, the SDK will attempt to reinitialize and the listener will be called again until the error is resolved.
+
+> [!IMPORTANT]  
+> Do not initialize mediated advertising SDKs (CAS does that for you).  
+> Not following this step will result in noticeable integration issues.
+
 
 > [!NOTE]  
 > If you are using Assembly Definition for scripts and see the following  
@@ -73,6 +82,17 @@ To programmatically retrieve the Unity Plugin and the native SDK version number 
 ```cs
 string pluginVersion = CAS.MobileAds.wrapperVersion;
 string nativeSDKVersion = CAS.MobileAds.GetSDKVersion();
+```
+
+## (optional) Trial ad-free interval
+Set the time interval during which users can enjoy an ad-free experience while retaining access
+to Rewarded Ads and App Open Ads formats. This interval is defined from the moment of the initial
+app installation, in seconds. Within this interval, users enjoy privileged access to the
+application's features without intrusive advertisements.
+
+```csharp
+int secondsIn7Days = 604800;
+CAS.MobileAds.settings.trialAdFreeInterval = secondsIn7Days;
 ```
 
 ***

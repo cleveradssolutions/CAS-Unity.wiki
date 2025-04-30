@@ -1,10 +1,10 @@
 
 | Prerequisites       |         |
 | ------------------- | ------- |
-| Unity Editor        | 2018.4+ |
-| Android Minimum API | 21      |
-| Android Target API  | 34      |
-| iOS Target Minimum  | 13.0    |
+| Unity Editor        | 2021.3+ |
+| Android Minimum API | 23+     |
+| Android Target API  | 34+     |
+| iOS Target Minimum  | 13.0+   |
 | iOS XCode           | 16.1+   |
 
 ## Add the CAS package to Your Project
@@ -49,7 +49,7 @@ In your open Unity project, navigate to `Window -> Package Manager -> + -> Add p
 
 3. Enter the CAS Git URL in the text box and click **Add**:
 ```
-https://github.com/cleveradssolutions/CAS-Unity.git#3.9.10
+https://github.com/cleveradssolutions/CAS-Unity.git#4.0.2
 ```
 The CAS Git URL end with the tag name after `#`.
 
