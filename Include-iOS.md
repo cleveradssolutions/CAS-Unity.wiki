@@ -27,14 +27,6 @@ In Unity, use `Assets > Clever Ads Solutions > iOS Settings` menu to check:
 And fill table for every language yon want with the [ISO-639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) in the first column and localized description in second column.  
 If you want to use the description in English only, remove the rest of the languages.  
 
-## Link frameworks statically
-In the Unity editor, open `Assets > External Dependency Manager > iOS Resolver > Settings` menu. 
-- [x] `Add use_frameworks!`
-- [x] `Link frameworks statically`  
-
-The Unity External Dependency Manager will add `use_frameworks! :linkage => :static` to your Podfile.  
-Failing to do this step may result in undefined behavior of the plugin.
-
 ## Application pause on background
 Indicates if the Unity app should be automatically paused when a full screen ad (Interstitial or Rewarded video ad) is displayed.  
 Enabled by default.  
