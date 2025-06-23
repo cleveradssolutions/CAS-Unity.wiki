@@ -45,7 +45,7 @@ class CleverAdsSolutionsDemoScript : MonoBehaviour
                 bool protectionApplied = config.isConsentRequired;
                 
                 // The user completes the consent flow
-                int consentFlowStatus = config.consentFlowStatus;
+                ConsentFlow.Status consentFlowStatus = config.consentFlowStatus;
            })
            .Build();
     }
