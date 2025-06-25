@@ -1,24 +1,5 @@
 [Apple Kids Category]: https://github.com/cleveradssolutions/CAS-iOS/wiki/Apple-Kids-Category
 
-[CAS Base]: https://cleveradssolutions.com
-[Google Ads]: https://admob.google.com/home
-[Unity Ads]: https://unity.com/solutions/unity-ads
-[IronSource]: https://www.ironsrc.com
-[Kidoz]: https://kidoz.net
-[SuperAwesome]: https://www.superawesome.com
-[LiftoffMonetize]: https://vungle.com
-[AppLovin]: https://www.applovin.com
-[InMobi]: https://www.inmobi.com
-[AudienceNetwork]: https://www.facebook.com/business/marketing/audience-network
-[MyTarget]: https://target.my.com
-[Mintegral]: https://www.mintegral.com
-[Pangle]: https://www.pangleglobal.com
-[Yandex Ads]: https://yandex.com/dev/mobile-ads
-[Chartboost]: https://www.chartboost.com
-[DTEchange]: https://www.digitalturbine.com
-[Bigo]: https://www.adsbigo.com
-[BidMachine]: https://bidmachine.io
-
 > :zap: Before you start  
 > Make sure you have correctly [setup project](Home).  
 
@@ -66,25 +47,6 @@ Clever Ads Solutions provide ready-made solutions for you to choose from.
   - For iOS, solution is NOT intended for apps in [Apple Kids Category].
 
 In the following table, you can see all the ad networks supported by Clever Ads Solutions. And a list of partners that are included in the Optimal and Families Ads solutions.  
-
-|      Network      |       Optimal Ads       |      Families Ads       |
-| :---------------: | :---------------------: | :---------------------: |
-|   [Google Ads]    | :ballot_box_with_check: | :ballot_box_with_check: |
-|    [Unity Ads]    | :ballot_box_with_check: | :ballot_box_with_check: |
-|   [IronSource]    | :ballot_box_with_check: | :ballot_box_with_check: |
-| [LiftoffMonetize] | :ballot_box_with_check: | :ballot_box_with_check: |
-|     [InMobi]      | :ballot_box_with_check: | :ballot_box_with_check: |
-|   [Chartboost]    | :ballot_box_with_check: | :ballot_box_with_check: |
-|    [DTEchange]    | :ballot_box_with_check: | :ballot_box_with_check: |
-|    [Mintegral]    | :ballot_box_with_check: |        iOS Only         |
-|   [Yandex Ads]    | :ballot_box_with_check: |        iOS Only         |
-|    [AppLovin]     | :ballot_box_with_check: |   :heavy_minus_sign:    |
-|     [Pangle]      | :ballot_box_with_check: |   :heavy_minus_sign:    |
-| [AudienceNetwork] | :ballot_box_with_check: |   :heavy_minus_sign:    |
-|      [Bigo]       | :ballot_box_with_check: |   :heavy_minus_sign:    |
-|      [Kidoz]      |   :heavy_minus_sign:    | :ballot_box_with_check: |
-|  [SuperAwesome]   |   :heavy_minus_sign:    | :ballot_box_with_check: |
-
 
 > [!WARNING]  
 > Some ad networks require you to do Additional integration steps: [Meta AudienceNetwork](Additional-Meta-AudienceNetwork-steps)

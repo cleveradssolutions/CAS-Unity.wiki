@@ -47,6 +47,24 @@ You will also need to use `CAS.EventExecutor.Add(Action)` to access Unity Engine
 > [!NOTE]  
 > isExecuteEventsOnUnityThread property used Android runtime only.
 
+## (Optional) Override Gradle versions
+CAS have option to override Gradle Wrapper and Android Gradle Plugin versions in CAS Other Settings. The specified versions will be pre-set for the Android Studio project without requiring manual project export. 
+
+Leave the fields empty to use unity original Gradle versions.
+
+#### Gradle Wrapper version
+Supported strings with full https url or just version number, for example `7.2` or full url:
+```
+https\://services.gradle.org/distributions/gradle-7.2-bin.zip
+```
+
+#### Android Gradle Plugin version
+Supported version strings only, for example `4.2.2`.
+
+
+> [!NOTE]  
+> Please ensure compatibility of all build components when using this option. See official Gradle and Android Gradle Plugin [compatibility table here](https://developer.android.com/build/releases/gradle-plugin#updating-gradle)
+
 ***
 > 🔗 **Done! What’s Next?**  
 >
