@@ -1,10 +1,3 @@
-> :zap: Before you start  
-> Make sure you have correctly [Configuring SDK](Configuring-SDK).
-
-- [Configure Gradle](#configure-gradle)
-- [Configure EDM4U](#configure-edm4u)
-- [Execute events on Unity Thread](#execute-events-on-unity-thread)
-***
 The Clever Ads Solutions Unity plugin is distributed with the [EDM4U](https://github.com/googlesamples/unity-jar-resolver) library. This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.  
 
 ## Configure Gradle
@@ -16,7 +9,6 @@ To enable this process, follow these steps:
   You can read more about fix Gradle plugin with support Android 11 on the [Android Deleveloper page](https://android-developers.googleblog.com/2020/07/preparing-your-build-for-package-visibility-in-android-11.html).  
 - [x] `Custom Gradle Properties Template` to use Jetfier by EDM4U.
 - [x] `Custom Main Manifest` to modify application manifest.
-- Unity 2022.2+
 - [x] `Custom Gradle Settings Template` to include maven repositories  
   Support Android Gradle Plugin version 7.1.0+
 
@@ -26,10 +18,6 @@ To enable this process, follow these steps:
 - Go to: `Assets > External Dependency Manager > Android > Settings`  
 - [x] `Patch mainTemplate.gradle`  
   The mainTemplate.gradle file will be patched with dependencies managed by the Android Resolver.
-- [x] `Use Jetfier`  
-  Legacy Android support libraries and references to them from other libraries will be rewritten to use Jetpack using the Jetifier tool.
-- [x] `Patch gradleTemplate.properties`  
-  For Unity 2019.3 and above, it is recommended to enable Jetfier and AndroidX via gradleTemplate.properties. This has no effect in older versions of Unity.
 - Save your changes, by pressing `OK`
 
 In the Unity editor, select `Assets > External Dependency Manager > Android Resolver > Resolve`. The Unity External Dependency Manager library will append dependencies to `mainTemplate.gradle` of your Unity app.
@@ -45,7 +33,7 @@ CAS.MobileAds.settings.isExecuteEventsOnUnityThread = false;
 You will also need to use `CAS.EventExecutor.Add(Action)` to access Unity Engine components, where Action will be executed during the next `Update()` cycle.
 
 > [!NOTE]  
-> isExecuteEventsOnUnityThread property used Android runtime only.
+> isExecuteEventsOnUnityThread property used Android runtime only and enabled by default.
 
 ## (Optional) Override Gradle versions
 CAS have option to override Gradle Wrapper and Android Gradle Plugin versions in CAS Other Settings. The specified versions will be pre-set for the Android Studio project without requiring manual project export. 
